@@ -1,0 +1,61 @@
+/* The 80px document slot stays constant while the visible navigation contracts. */
+.navigation-slot { height: 80px; flex: none; pointer-events: none; }
+.gallery-home .hero.hero-split { --gallery-header-height: 80px; }
+
+.site-header.gallery-header[data-sticky-ready] {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-sizing: border-box;
+  height: 80px;
+  min-height: 0;
+  margin-block: 0 -80px;
+  padding-block: 0;
+  overflow: visible;
+  isolation: isolate;
+  background: transparent !important;
+  box-shadow: 0 4px 18px rgb(55 78 111 / 0);
+  backdrop-filter: blur(0px) !important;
+  -webkit-backdrop-filter: blur(0px) !important;
+  transition: height 200ms ease-out, margin-bottom 200ms ease-out,
+    background-color 200ms ease-out, box-shadow 200ms ease-out,
+    backdrop-filter 200ms ease-out, -webkit-backdrop-filter 200ms ease-out;
+}
+.site-header.gallery-header[data-sticky-ready]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--navigation-rest-color, transparent);
+  background-image: var(--navigation-rest-image, none);
+  opacity: 1;
+  transition: opacity 200ms ease-out;
+}
+.site-header.gallery-header[data-sticky-ready][data-compact] {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 64px;
+  margin-bottom: -64px;
+  background: rgb(255 255 255 / .76) !important;
+  box-shadow: 0 4px 18px rgb(55 78 111 / .10);
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+}
+.site-header.gallery-header[data-sticky-ready][data-compact]::before { opacity: 0; }
+
+@media (max-width: 700px) {
+  .site-header.gallery-header[data-sticky-ready] .primary-nav { top: calc(100% + 4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header.gallery-header[data-sticky-ready],
+  .site-header.gallery-header[data-sticky-ready]::before { transition: none; }
+}
+@media print {
+  .navigation-slot { display: none; }
+  .site-header.gallery-header[data-sticky-ready] {
+    position: static;
+    height: 80px;
+    margin-bottom: 0;
+  }
+}

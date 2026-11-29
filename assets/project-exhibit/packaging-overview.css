@@ -1,0 +1,105 @@
+.project-page .coffee-top h1.packaging-brand-title {
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.coffee-top .project-topline + .packaging-brand-title {
+  margin-block-start: var(--page-entry-heading-gap, 18px);
+}
+
+.project-page .coffee-top .project-subtitle.packaging-project-name {
+  display: block;
+  color: #45607e;
+  font-size: clamp(15px, 1.25vw, 19px);
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: .01em;
+}
+
+.packaging-project-name .packaging-title-part {
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: top;
+}
+
+.coffee-top .packaging-tagline {
+  margin: 4px 0 0;
+  color: #657992;
+  font-size: clamp(12px, 1vw, 14px);
+  line-height: 1.5;
+}
+
+.packaging-overview {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: min(1156px, calc(100% - 96px));
+  margin: 10px auto 18px;
+  padding: 24px clamp(24px, 3vw, 36px) 26px;
+  color: #354e71;
+  background: linear-gradient(110deg, rgba(255, 255, 255, .55), rgba(255, 255, 255, .3));
+  border: 1px solid rgba(255, 255, 255, .84);
+  border-radius: 18px;
+}
+
+.packaging-overview h2 {
+  margin: 0 0 18px;
+  font-size: clamp(17px, 1.4vw, 21px);
+  line-height: 1.35;
+}
+
+.packaging-overview dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  margin: 0;
+}
+
+.packaging-overview dl > div {
+  position: relative;
+  min-width: 0;
+  padding-inline-start: 15px;
+}
+
+.packaging-overview dl > div::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 7px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #8ca9c8;
+}
+
+.packaging-overview dt {
+  color: #586b86;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.packaging-overview dd {
+  margin: 6px 0 0;
+  font-size: clamp(13px, .98vw, 14px);
+  font-weight: 450;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 760px) {
+  .project-page .coffee-top h1.packaging-brand-title {
+    font-size: clamp(20px, 5.15vw, 26px);
+  }
+
+  .packaging-overview {
+    width: calc(100% - 40px);
+    margin: 8px auto 14px;
+    padding: 20px 20px 22px;
+    border-radius: 15px;
+  }
+
+  .packaging-overview h2 { margin-bottom: 16px; }
+  .packaging-overview dl { gap: 18px; }
+}

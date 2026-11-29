@@ -6,7 +6,7 @@
 
   document.body.classList.add('project-detail-chrome');
   titleRow.classList.add('story-title-row--info-button');
-  if (document.body.classList.contains('project-exhibition')) {
+  if (document.body.classList.contains('project-exhibition') || root.querySelector('.coffee-information[data-rationale]')) {
     const subtitle = titleRow.parentElement.querySelector('.project-subtitle');
     if (subtitle) titleRow.append(subtitle);
   }
@@ -14,7 +14,8 @@
   const arrow = document.createElement('span');
   arrow.setAttribute('aria-hidden', 'true');
   arrow.textContent = '↓';
-  jump.replaceChildren('先看项目资料', arrow);
+  const destination = root.querySelector('.coffee-information[data-rationale] h2');
+  jump.replaceChildren(destination ? '先看' + destination.textContent : '先看项目资料', arrow);
 
   for (const intro of root.querySelectorAll('.curated-intro')) {
     const gallery = intro.closest('.coffee-design-gallery');

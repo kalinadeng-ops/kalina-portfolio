@@ -39,7 +39,7 @@
   });grouped.append(row);
  });
  const indexPanel=document.createElement('section');indexPanel.className='study-index';indexPanel.setAttribute('aria-label','主展位与作品索引');
- indexPanel.innerHTML='<div class="study-main"><div class="study-main-stage"><button type="button" class="study-main-open" aria-label="细看当前作品" aria-haspopup="dialog"><img decoding="async" draggable="false"></button><div class="study-index-notice" role="status" aria-live="polite"><div class="gallery-end-notice" hidden><span aria-hidden="true">✦</span><span>已经是最后一张啦~</span></div></div></div><div class="study-main-controls"><button type="button" class="reader-arrow reader-prev study-prev" aria-label="上一个展品"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.1 21 12 4.5 19.9 10.2 12Z"/></svg></button><span class="study-active-count" aria-live="polite" aria-atomic="true"><strong>01</strong><span aria-hidden="true">/</span><span>'+pad(items.length-1)+'</span></span><button type="button" class="reader-arrow study-next" aria-label="下一个展品"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.1 21 12 4.5 19.9 10.2 12Z"/></svg></button></div><p class="study-main-hint">点击大图细看，或从右侧选择作品。</p></div><aside class="study-index-rail" aria-label="完整作品索引"><h3 class="study-index-heading">作品索引<small>INDEX / 10</small></h3><div class="study-index-grid"></div></aside>';
+ indexPanel.innerHTML='<div class="study-main"><div class="study-main-stage"><button type="button" class="study-main-open" aria-label="细看当前作品" aria-haspopup="dialog"><img decoding="async" draggable="false"></button><div class="study-index-notice" role="status" aria-live="polite"><div class="gallery-end-notice" hidden><span aria-hidden="true">✦</span><span>已经是最后一张啦~</span></div></div></div><div class="study-main-controls"><button type="button" class="reader-arrow reader-prev study-prev" aria-label="上一个展品"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.1 21 12 4.5 19.9 10.2 12Z"/></svg></button><span class="study-active-count" aria-live="polite" aria-atomic="true"><strong>01</strong><span aria-hidden="true">/</span><span>'+pad(items.length-1)+'</span></span><button type="button" class="reader-arrow study-next" aria-label="下一个展品"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.1 21 12 4.5 19.9 10.2 12Z"/></svg></button></div><p class="study-main-hint">点击大图细看，或从右侧选择作品。</p></div><aside class="study-index-rail" aria-label="完整作品索引"><h3 class="study-index-heading">作品索引<small>INDEX / '+items.length+'</small></h3><div class="study-index-grid"></div></aside>';
  const mainOpen=indexPanel.querySelector('.study-main-open');
  const mainImage=mainOpen.querySelector('img');
  const previous=indexPanel.querySelector('.study-prev');
@@ -48,7 +48,7 @@
  const notice=indexPanel.querySelector('.gallery-end-notice');
  const rail=indexPanel.querySelector('.study-index-grid');
  const thumbs=[];
- const sourceLabels=['单品包装特写','提袋组合展示','包装高低陈列','包装平铺总览','袋装错落组合','礼盒与手提袋','盒装竖向叠放','三款袋装并列','多款包装组合','盒装横向陈列'];
+ const sourceLabels=['单品包装特写','提袋组合展示','包装高低陈列','包装平铺总览','袋装错落组合','礼盒与手提袋','盒装竖向叠放','三款袋装并列','多款包装组合','盒装横向陈列','品牌字标展示','品牌理念','标识标准制图'];
  const labels=items.map((item,index)=>sourceLabels[Number(item.dataset.sourceNumber)-1]||sourceLabels[index]);
  images.forEach((img,index)=>{
   const button=document.createElement('button');button.type='button';button.className='study-index-thumb';button.setAttribute('aria-label',`选择第 ${index+1} 张作品：${labels[index]}`);button.setAttribute('aria-pressed','false');

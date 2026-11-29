@@ -1,0 +1,7 @@
+/* Content is visible by default. Only the supported JS enhancement arms it. */
+.scroll-reveal-waiting { opacity: 0; pointer-events: none; }
+.scroll-reveal-playing { will-change: opacity, transform; pointer-events: auto; }
+@media (prefers-reduced-motion: reduce), print {
+  .scroll-reveal-waiting { opacity: 1 !important; pointer-events: auto; }
+  .scroll-reveal-playing { will-change: auto; }
+}

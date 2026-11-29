@@ -138,14 +138,20 @@
   cursor:zoom-in;
   touch-action:pan-y pinch-zoom;
   -webkit-tap-highlight-color:transparent;
+  transform:translateX(100%);
   transition:none;
  }
+ body.gallery-curated-page[data-mobile-exhibit="album"] .album-art.is-before { transform:translateX(-100%); }
+ body.gallery-curated-page[data-mobile-exhibit="album"] .album-art.is-departing { visibility:visible; opacity:1; }
  body.gallery-curated-page[data-mobile-exhibit="album"] .album-art.is-current {
   z-index:1;
   opacity:1;
   visibility:visible;
   pointer-events:auto;
-  transition:opacity .2s ease;
+  transform:translateX(0);
+ }
+ @media (prefers-reduced-motion:no-preference) {
+  body.gallery-curated-page[data-mobile-exhibit="album"] .is-sliding .album-art:is(.is-current,.is-departing) { transition:transform .32s cubic-bezier(.25,.72,.25,1); }
  }
  body.gallery-curated-page[data-mobile-exhibit="album"] .album-art>img {
   display:block;

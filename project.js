@@ -124,51 +124,281 @@ const projects = {
       info: ["海报以「奋斗百年添华彩　续写时代新征程」为题，右上角并列1921与2021，以年份点明百年主题。", "长城从青山间盘下，云雾和飞鸟穿过山脊，下方以殿宇、华表、云纹和水波层层收束，构成由远及近的纪念画面。"]
     }
   },
+  'orion-kit': {
+  "title": "猎户星域集",
+  "english": "ORION KIT COFFEE",
+  "category": "包装设计",
+  "categoryKey": "packaging",
+  "type": "太空咖啡探索礼盒包装设计",
+  "cover": "/assets/projects/orion-kit/001.webp",
+  "coverAlt": "猎户星域集黑色咖啡礼盒与手提袋，星轨图形与白色错位字标组成品牌识别",
+  "coverDetails": {
+    "preview": "/assets/projects/orion-kit/preview/001.webp",
+    "thumb": "/assets/projects/orion-kit/thumb/001.webp",
+    "width": 2000,
+    "height": 1321
+  },
+  "next": "hanging-coffee",
+  "nextName": "Emotional Hanging Coffee",
+  "exhibit": {
+    "heading": "「猎户星域集」太空咖啡探索礼盒",
+    "note": "走近一点，看看星轨里的咖啡灵感。",
+    "number": "06",
+    "coverCaption": "礼盒与手提袋 · 系列主视觉",
+    "noFilm": true,
+    "intro": {
+      "brand": "ORION KIT COFFEE",
+      "task": "围绕太空探索主题，完成三款咖啡的系列包装，并统合礼盒、罐身、内袋与手提袋的识别。",
+      "style": "黑白高对比、青紫星轨、错位字标、分区信息排版"
+    },
+    "labels": [
+      [
+        "以风味探索组织礼盒体验",
+        "Gift Concept"
+      ],
+      [
+        "让图形参与单品区分",
+        "Series Identification"
+      ],
+      [
+        "按载体分配识别层级",
+        "Packaging Hierarchy"
+      ]
+    ],
+    "info": [
+      "以愿意尝试不同风味、关注礼赠呈现的咖啡消费者为设计对象，将「星云滴萃」「日耀浓缩」「彗星冲击」组织为同一探索系列。外盒突出「太空咖啡探索礼盒」与三款组合信息，让宇宙主题与实际选购内容对应。",
+      "三款单品沿用黑底白字，通过青紫细线的弧度、走向与疏密形成各自的星轨图形。盒面左侧呈现图形，右侧集中中英文品名与产品信息；统一信息位置，同时保留图形差异，使系列并排陈列时便于辨认与比较。",
+      "礼盒以中文主题、ORION KIT 字标和旋涡星点建立视觉重心，手提袋延续字标与星图组合。窄罐将字标分为两行，品名安排在下方；独立小袋收去大面积星轨，保留字标和必要信息。以少量青色与品红错位强化字标，让不同包装面积形成一致的品牌印象。"
+    ]
+  }
+},
+  'monet-impressions': {
+    title: '莫奈印象', english: 'Lotus Dawn Essence', category: '包装设计', categoryKey: 'packaging',
+    type: '植萃香薰系列包装设计', cover: '/assets/projects/monet-impressions/001.webp',
+    coverAlt: '莫奈印象品牌字标与两款蓝绿睡莲肌理香薰包装',
+    coverDetails: { preview: '/assets/projects/monet-impressions/preview/001.webp', thumb: '/assets/projects/monet-impressions/thumb/001.webp', width: 2422, height: 3200 },
+    next: 'orion-kit', nextName: '猎户星域集',
+    exhibit: {
+      heading: '「晨曦睡莲之韵」植萃香薰系列包装',
+      note: '走近一点，看看睡莲池里的色彩。', number: '05', coverCaption: '莫奈印象 · 品牌与包装',
+      noFilm: true,
+      intro: {
+        brand: '莫奈印象 Lotus Dawn Essence',
+        task: '以「晨曦睡莲之韵」统合植萃香薰系列，建立适用于多种扩香产品的包装识别。',
+        style: '蓝绿水景肌理、白色宋体字、舒展的英文斜体'
+      },
+      labels: [
+        ['将水光转为香气联想', 'Colour and Atmosphere'],
+        ['在绘画中建立阅读层级', 'Type Hierarchy'],
+        ['同一幅水景，多种包装', 'Across Formats']
+      ],
+      info: [
+        '以莫奈《睡莲》为视觉起点，从画面提取水蓝、灰绿、浅黄、灰紫与深蓝，并以肌理插画重新组织水面与花影。蓝绿构成主体，黄紫点缀其间，用明暗交叠和疏松笔触呼应「晨曦」主题，让包装在选购与居家陈列中传达宁静的感受。',
+        '小盒正面以「莫奈印象」建立第一识别层，下一行标明空间香珠、扩香石、扩香片或扩香棒，帮助消费者在相近的蓝绿包装中区分品类。白色宋体字与背景拉开明度，英文斜体沿盒底舒展，让品牌、品类与装饰文字各有位置。',
+        '以同一幅水景肌理统合方盒、长盒与瓶标，通过截取范围和文字比例适配不同幅面。方盒呈现较完整的水面，长盒横向延展花影与倒影，无火香薰瓶则将画面收进长方形标签，让系列从外包装延续到使用时的陈列。'
+      ]
+    }
+  },
   'cloud-chanson': {
     title: '云端香颂', english: 'Celestial Chantelle', category: '包装设计', categoryKey: 'packaging',
     type: '系列香氛包装设计', cover: '/assets/projects/cloud-chanson/010.webp',
     coverAlt: '云端香颂 · 品牌提案扉页',
     coverDetails: { preview: '/assets/projects/cloud-chanson/preview/010.webp', thumb: '/assets/projects/cloud-chanson/thumb/010.webp', width: 3200, height: 1800 },
-    next: 'hanging-coffee', nextName: 'Emotional Hanging Coffee',
+    next: 'monet-impressions', nextName: '莫奈印象',
     exhibit: {
-      heading: '云端香颂', kicker: '系列香氛 · 包装设计', subtitle: 'Celestial Chantelle · 梅兰竹菊',
+      heading: '「梅兰竹菊」无火香薰系列包装',
       note: '跟我一起，看看这四款草木香。', number: '04', coverCaption: '品牌提案扉页',
       noFilm: true,
-      labels: [['品牌故事', 'Brand story'], ['产品介绍', 'Product introduction'], ['包装视觉', 'Packaging vision']],
+      intro: {
+        brand: "云端香颂 Celestial Chantelle",
+        style: "东方花木图形、同色系层次、中英文字排",
+        task: "让人在闻到香气之前，也能从梅、兰、竹、菊四款家居香薰中挑出合意的一款。"
+      },
+      labels: [
+        ["隔着包装选香","Choosing a Scent"],
+        ["四款花木的识别","Four Botanical Motifs"],
+        ["从外盒到居家陈列","From Carton to Display"]
+      ],
       info: [
-        '在遥远的东方，云雾缭绕的仙境中，云端香颂的故事悄然展开。数十年前，云梦旅人在一次探险中，偶然间发现了生长在云端之上的奇异花卉，其香气独特，令人心旷神怡。深受触动的他，决定将这份来自自然的恩赐带回人间，于是创立了云端香颂品牌。',
-        '云端香颂以自然之名，携古典之魂，匠心呈现——梅香傲雪、兰馨幽谷、竹影清风、菊韵秋实，四大雅韵，凝聚于这一系列无火香薰之中。每一缕香气，不仅是一次嗅觉的盛宴，更是心灵与自然、古典与现代的一次深刻对话。',
-        '梅香傲雪 · 梅之傲骨<br>兰馨幽谷 · 兰之幽芳<br>竹影清风 · 竹之清逸<br>菊韵秋实 · 菊之淡泊'
+        "盒面底部把前调、中调、后调分成三栏。以「竹影清风」为例，前调栏写柠檬与薄荷，中调栏列出竹香和绿茶。并排拿起两盒，对照同一栏就能比较香调。",
+        "梅枝的转折、兰叶的长弧、分明的竹节和层叠的菊瓣，分别成为四款盒面的主图。远看先以绛红、深蓝、灰绿与赭金分款，近看再读枝叶。即使几款摆得很近，也有颜色和轮廓两层线索可辨。",
+        "竖盒将字标放在上方，给向上生长的枝叶留出高度。横盒则让同一图形沿长边舒展。扩香瓶保留与外盒对应的颜色，外盒收起后，摆在家里的瓶身仍能提示是哪一款香。"
       ]
     }
   },
   'voyager-coffee': {
     title: 'VOYAGER COFFEE ROASTERS', english: 'Brand Identity', category: '品牌设计', categoryKey: 'branding',
-    type: '咖啡品牌与包装设计', cover: '/assets/projects/voyager-coffee/001.webp',
-    coverAlt: 'VOYAGER COFFEE ROASTERS 黑白咖啡品牌包装展示',
-    next: 'probiotic-lozenges', nextName: 'Probiotic Lozenges'
+    type: '咖啡品牌与包装设计', cover: '/assets/projects/voyager-coffee/011.webp',
+    coverAlt: 'VOYAGER COFFEE ROASTERS 黑白字标与字体视觉语言',
+    coverDetails: { width: 3200, height: 1800 },
+    next: 'probiotic-lozenges', nextName: 'Probiotic Lozenges',
+    exhibit: {
+      "heading": "咖啡品牌识别与系列包装",
+      "note": "跟我一起，看看这组咖啡品牌设计。",
+      "number": "05",
+      "discipline": "BRAND IDENTITY",
+      "coverCaption": "VOYAGER COFFEE ROASTERS · 品牌设计封面",
+      "noFilm": true,
+      "film": null,
+      "labels": [
+        [
+          "将风味探索转为系列架构",
+          "A Framework for Exploration"
+        ],
+        [
+          "以文字形成品牌记忆",
+          "A Typographic Identity"
+        ],
+        [
+          "按载体调整阅读重点",
+          "Information Across Formats"
+        ]
+      ],
+      "info": [
+        "「风土本源」「百年拼配」「发酵实验室」分别从产地、拼配与处理方式组织产品内容。系列名称与咖啡名称成组出现，使消费者可以沿着同一套信息结构比较不同选择，也让品牌的探索主题落实到具体产品。",
+        "VOYAGER COFFEE ROASTERS 以笔画厚重、对比鲜明的衬线字标，在白色包装上形成视觉重心。单品罐采用纵向叠排，礼盒与手提袋根据宽度横向展开，借助稳定的字形与黑白关系，建立跨载体的品牌识别。",
+        "罐身以品牌字标为中心，将产地与烘焙程度分置上方两侧，系列和净含量收在下方。外盒突出咖啡名称与产品线，独立袋保留必要识别信息。通过调整信息主次，让不同面积的包装都能清楚传达购买与饮用所需内容。"
+      ],
+      "intro": {
+        "brand": "VOYAGER COFFEE ROASTERS",
+        "task": "围绕风味探索建立咖啡品牌识别，将三条产品线及不同包装规格组织成清晰一致的视觉体系。",
+        "style": "黑白对比、粗体衬线字标、留白与信息分区"
+      }
+    }
   },
   'hanging-coffee': {
     title: 'Emotional Hanging Coffee', english: '挂耳咖啡', category: '包装设计', categoryKey: 'packaging',
     type: '包装设计效果图', cover: '/assets/projects/coffee-cover.lossless.webp',
     coverAlt: '挂耳咖啡系列纸盒与杯装包装效果图',
-    next: 'craft-beer', nextName: '巨喜 JU XI'
+    next: 'craft-beer', nextName: '巨喜 JU XI',
+    exhibit: {
+      heading: "风味挂耳咖啡混合装",
+      subtitle: "情绪可以被看见",
+      note: "跟我一起，打开这包情绪。",
+      number: "01",
+      coverCaption: "系列包装总览",
+      film: {"duration":24,"poster":"/assets/emotional-hanging-coffee-film-poster.jpg","src":"/assets/emotional-hanging-coffee-film-1080p.mp4"},
+      intro: {
+        brand: "Emotional Hanging Coffee",
+        style: "几何表情插画、鲜明撞色、错位字排",
+        task: "为三种风味的挂耳咖啡设计混合装，把每天拆一包、冲一杯的习惯变成表达心情的机会。"
+      },
+      labels: [
+        ["一盒里的三种口味","Choosing a Blend"],
+        ["把语气画成表情","Drawing a Mood"],
+        ["从整盒到一杯","From Box to Cup"]
+      ],
+      info: [
+        "盒面上最大的是「挂耳咖啡」四个黑字，三款口味集中列在一侧。想换着喝的人先看大字认出品类，再扫一眼口味清单，就能知道一盒里有哪些选择。",
+        "眉眼决定表情，标点补上语气。收紧的眉毛配上问号，和瞪大的眼睛配上叹号，读出来是两种心情。倾斜的黑字与四周的角色互相呼应，包装也有了像人开口说话的节奏。",
+        "手提袋面积大，可以让一群角色围住品名。到了独立袋，就把视线集中在一两个表情上，给小字留出空间。从拎走整盒到撕开一袋，同一组角色在不同尺寸上各有主次。"
+      ]
+    }
   },
   'craft-beer': {
     title: '巨喜 JU XI｜绵酿奇遇系列精酿啤酒', english: 'JU XI · Craft Beer Series', category: '包装设计', categoryKey: 'packaging',
     type: '系列包装效果图', cover: '/assets/projects/juxi/001.lossless.webp',
     coverAlt: '巨喜 JU XI 绵酿奇遇系列，小羊角色与五款风味主题封面',
-    next: 'prismora', nextName: 'PRISMORA'
+    next: 'prismora', nextName: 'PRISMORA',
+    exhibit: {
+      heading: "「绵酿奇遇」精酿啤酒系列包装",
+      note: "跟我一起，走进绵酿奇遇。",
+      number: "02",
+      coverCaption: "绵酿奇遇 · 系列封面",
+      film: null,
+      intro: {
+        brand: "巨喜 JU XI",
+        style: "立体角色插画、马卡龙配色",
+        task: "应巨喜的需求，以羊咪 IP 串联五款精酿，让消费者从角色造型中辨认不同风味。"
+      },
+      labels: [
+        ["羊咪的识别特征","Character Identity"],
+        ["把风味写进角色造型","Character and Flavour"],
+        ["从罐身选味到礼盒辨认","Can and Gift Box"]
+      ],
+      info: [
+        "卷毛、圆脸和五官比例是羊咪最稳定的特征。五款罐身都保留这组轮廓，把变化集中在服饰和道具上。即使换了帽子、遮住一部分头发，羊咪仍然认得出来。",
+        "「石榴茉莉」让羊咪戴上白色花冠、提起花篮，脚边切开的石榴补全另一味原料。「冰镇可乐」则换上护目镜、踩着滑板，手举可乐杯，让人联想到冰饮的清爽。服饰、动作和手持物都参与讲述口味，每款羊咪因此有了自己的性格。",
+        "1 L 罐身细长，正面上方固定排列「CRAFT BEER」和中文口味名，把中段最完整的视野留给羊咪。五款并排时，可以先凭主题色和角色挑选，再读文字确认风味。配套礼盒沿用同款角色与配色，送礼时也容易辨认盒内是哪一款。"
+      ]
+    }
   },
   'probiotic-lozenges': {
     title: 'Probiotic Lozenges', english: 'Brand Identity', category: '品牌设计', categoryKey: 'branding',
     type: '品牌设计', cover: '/assets/projects/probiotic-lozenges/001.webp', coverAlt: 'Probiotic Lozenges 品牌设计封面',
-    next: 'miaoxing-tea', nextName: '喵星茶事'
+    next: 'miaoxing-tea', nextName: '喵星茶事',
+    exhibit: {
+      "heading": "益生菌含片糖果系列视觉设计",
+      "note": "跟我一起，看看这组设计。",
+      "number": "03",
+      "discipline": "BRAND IDENTITY",
+      "coverCaption": "Probiotic Lozenges · 品牌设计封面",
+      "noFilm": true,
+      "film": null,
+      "labels": [
+        [
+          "用轮廓区分口味",
+          "Flavour Codes"
+        ],
+        [
+          "让图形有表情",
+          "Graphic Character"
+        ],
+        [
+          "把方格展开成环带",
+          "Format Adaptation"
+        ]
+      ],
+      "info": [
+        "苏打葡萄味用紫底衬出粉红星芒，苏打金桔味用橙圈围住四瓣圆形，苏打青提味用绿色配八角形。每款同时改变主色和外轮廓，形成颜色与形状两种识别线索，让消费者能在同系列中快速区分口味。",
+        "图案区右下角的一双眼睛，是三款包装共同的角色特征。花形、星形和细条纹随口味替换，让抽象图形带上表情。下方留出白色信息区，集中排列中文品名、英文名与口味标签，兼顾趣味表达和产品阅读。",
+        "纸盒利用完整的正面集中展示主图，圆罐则把几何模块排成连续的横带。转动罐身时，主图与眼睛交替出现；下方的白色文字带保持同一高度，使两种容器共享稳定的图形规则和信息层级。"
+      ],
+      "intro": {
+        "brand": "Probiotic Lozenges",
+        "task": "为三种苏打果味含片建立统一且易于区分的系列视觉，将几何图形延展至盒装与罐装。",
+        "style": "几何拼块、鲜明撞色、拟人双眼"
+      }
+    }
   },
   'miaoxing-tea': {
     title: '喵星茶事', english: 'Tea Brand Identity', category: '品牌设计', categoryKey: 'branding',
     type: '茶饮品牌形象设计', cover: '/assets/projects/miaoxing-tea/001.webp', coverAlt: '喵星茶事茶饮品牌设计封面，猫咪吉祥物与茶饮杯',
-    next: 'luminaere', nextName: 'LUMINAERE 雾光星眸'
+    next: 'luminaere', nextName: 'LUMINAERE 雾光星眸',
+    exhibit: {
+      "heading": "猫主题茶饮品牌形象设计",
+      "subtitle": "一家可爱的奶茶店",
+      "note": "跟我一起，走进喵星茶事。",
+      "number": "02",
+      "discipline": "BRAND IDENTITY",
+      "coverCaption": "喵星茶事 · 茶饮品牌设计",
+      "noFilm": true,
+      "film": null,
+      "labels": [
+        [
+          "让猫成为招牌",
+          "Mascot Identity"
+        ],
+        [
+          "建立一致的插画语言",
+          "Illustration System"
+        ],
+        [
+          "按传播场景安排重点",
+          "Brand Applications"
+        ]
+      ],
+      "info": [
+        "眯眼微笑的猫与外带茶杯并置，红项圈和圆铃铛成为角色的识别细节。猫与茶杯直接呼应店名，将「吸猫茶室」的亲切感落实为可重复使用的品牌图形。在杯垫等小尺寸载体上，圆润轮廓也能独立作为标记。",
+        "西瓜、蜜桃、甜筒与冰棒沿用猫咪的弯眼和笑脸，黑色轮廓中留出断点，搭配星花与小圆点。通过统一的表情、描边与配色，将角色延展为一组辅助图形，让不同产品和周边都保有相同的品牌气质。",
+        "茶杯、杯垫和提袋将角色带入日常使用。产品海报用「茉莉花茶」的绿字、花枝与茶汤突出单品，活动海报则放大折扣信息。根据传播目的调整主次，同时保留店名和猫咪标记，使日常接触与促销传播形成连续识别。"
+      ],
+      "intro": {
+        "brand": "喵星茶事",
+        "task": "将猫咪与茶饮的相遇转化为亲切的品牌形象，并贯穿饮品包装、日常周边与门店宣传。",
+        "style": "圆润猫咪插画、断点描边、明亮糖果色"
+      }
+    }
   },
   'guanyi-blossoms': {
     title: '莞邑花开｜东莞城市符号插画展', english: 'Illustration Exhibition', category: '插画设计', categoryKey: 'illustration',
@@ -183,18 +413,108 @@ const projects = {
   'lumirose-atoll': {
     title: 'LUMIROSE ATOLL 肤屿玫瑰', english: 'Skincare Packaging', category: '包装设计', categoryKey: 'packaging',
     type: '护肤系列包装设计', cover: '/assets/projects/lumirose-atoll/001.jpg', coverAlt: 'LUMIROSE ATOLL 肤屿玫瑰粉色护肤系列包装与玫瑰场景',
-    next: 'cloud-chanson', nextName: '云端香颂'
+    next: 'cloud-chanson', nextName: '云端香颂',
+    exhibit: {
+      heading: "玫瑰系列护肤包装",
+      note: "跟我一起，走进肤屿玫瑰。",
+      number: "03",
+      coverCaption: "肤屿玫瑰 · 系列包装组合",
+      noFilm: true,
+      film: null,
+      intro: {
+        brand: "LUMIROSE ATOLL 肤屿玫瑰",
+        style: "玫瑰线描、粉白渐变、衬线字排",
+        task: "为关注敏感肌日常护理的人设计一套包装，让面霜、精华和安瓶摆在一起时既成系列，也容易分辨。"
+      },
+      labels: [
+        ["先认品牌，再选品类","Choosing a Product"],
+        ["一枝玫瑰的分量","The Rose Motif"],
+        ["三种容器的排版","Design Across Formats"]
+      ],
+      info: [
+        "外盒上方统一放置中英文字标，具体品名独立成行，与容量等小字拉开字号差距。几只粉色盒子并排时，视线可以沿着相同的阅读顺序逐盒比较。",
+        "玫瑰既是品牌名的一部分，也是盒面的识别图形。细线勾出花瓣和叶片，将大块浅色留给字标与品名。柔和感来自线条的粗细和图文间距，小面积的花也能被看见。",
+        "面霜罐低而宽，品名沿罐身横向铺开。透明滴管瓶把玫瑰和中英文字标组合在正面中央，瓶底只留品名和容量。单支安瓶更细，成排收进托盘后，由外盒承担整组产品的识别。"
+      ]
+    }
   },
   luminaere: {
     title: 'LUMINAERE 雾光星眸', english: 'Brand Identity', category: '品牌设计', categoryKey: 'branding',
     type: '品牌视觉与包装设计', cover: '/assets/projects/luminaere/001.lossless.webp', coverAlt: 'LUMINAERE 雾光星眸，星辰系列美瞳礼盒品牌封面',
-    next: 'prismora', nextName: 'PRISMORA'
+    next: 'prismora', nextName: 'PRISMORA',
+    exhibit: {
+      "heading": "星辰美瞳品牌识别与礼盒设计",
+      "subtitle": "眼中之光，恰如银河",
+      "note": "跟我一起，走进雾光星眸。",
+      "number": "01",
+      "discipline": "BRAND IDENTITY",
+      "coverCaption": "雾光星眸 · 星辰系列美瞳礼盒",
+      "noFilm": true,
+      "film": null,
+      "labels": [
+        [
+          "用字标画出光的弧线",
+          "Wordmark"
+        ],
+        [
+          "用光晕区分四个系列",
+          "Series Identification"
+        ],
+        [
+          "把开盒延展为品牌体验",
+          "Gift Set Design"
+        ]
+      ],
+      "info": [
+        "深蓝色英文衬线字以粗细对比建立轮廓，L 的底部与 R 的尾笔向外延展，两处弧线彼此呼应。标识规范进一步明确最小使用尺寸与四周留白，使字标在手提袋、单盒和小包装上保持清晰辨识。",
+        "晨雾、暮光、星云与极光共用浅色盒面，以光晕的大小、位置和冷暖区分。系列名称排在字标下方，镜片参数集中到盒底一行。统一阅读顺序，让消费者先识别系列，再沿相同位置核对产品规格。",
+        "手提袋以大字标和大面积渐变建立第一眼印象，开盒后四只小盒以两行两列呈现。镜片小包装延续雾化色斑与字标，使外包装、内盒与单片包装层层对应，将星辰主题贯穿携带、开启与取用的过程。"
+      ],
+      "intro": {
+        "brand": "LUMINAERE 雾光星眸",
+        "task": "将「眼中之光，恰如银河」转化为品牌识别，统合四款星辰系列在单盒、镜片小包装与礼盒上的视觉表达。",
+        "style": "深蓝衬线字标、雾化光晕、粉紫渐变"
+      }
+    }
   },
   prismora: {
     title: 'PRISMORA', english: 'Brand Identity', category: '品牌设计', categoryKey: 'branding',
     type: '品牌视觉与系列应用', cover: '/assets/projects/prismora-cover.webp',
     coverAlt: 'PRISMORA 系列包装并列展示的效果图',
-    next: 'voyager-coffee', nextName: 'VOYAGER COFFEE ROASTERS'
+    next: 'voyager-coffee', nextName: 'VOYAGER COFFEE ROASTERS',
+    exhibit: {
+      "heading": "香氛品牌视觉与系列应用",
+      "note": "跟我一起，看看这组品牌设计。",
+      "number": "04",
+      "discipline": "BRAND IDENTITY",
+      "coverCaption": "PRISMORA · 品牌视觉与系列应用",
+      "noFilm": true,
+      "film": null,
+      "labels": [
+        [
+          "用四幅风景讲述香气",
+          "Landscape and Scent"
+        ],
+        [
+          "让字标贯穿整个系列",
+          "A Consistent Identity"
+        ],
+        [
+          "让画面适应不同载体",
+          "Identity Across Formats"
+        ]
+      ],
+      "info": [
+        "月下睡莲、林间白鹿、晨光樱花与金色麦田构成四种视觉情境。用光线、季节与景物唤起对香气的想象，油画感笔触将四幅画面联系起来，让消费者在阅读具体品名之前，先感受到不同款式的氛围。",
+        "斜体 PRISMORA 字标固定在画面上方，系列名称与产品说明集中在底部。深蓝、紫色、橙色和粉色围合各款插画，星芒与细线重复出现，让不同风景拥有共同的品牌识别，也便于并排陈列时比较选择。",
+        "扩香长盒保留纵向风景，让视线由字标经过插画落到品名。蜡烛罐将同款图案收进正面的矩形区域，沿用对应底色与文字顺序。通过调整图文比例，保持品牌在不同产品形态中的连续性。"
+      ],
+      "intro": {
+        "brand": "PRISMORA",
+        "task": "以「分一束光，藏万卷香」为线索，为四款香氛建立可延展至扩香与蜡烛的品牌视觉体系。",
+        "style": "油画肌理插画、斜体字标、分系列色彩"
+      }
+    }
   }
 };
 
@@ -206,9 +526,11 @@ if (root && project) {
   const groups = window.KALINA_PROJECT_GALLERY?.[key] ?? [];
   const imageCount = groups.reduce((count, group) => count + group.items.length, 1);
   const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
-  document.title = `${project.title}｜KALINA 作品集`;
+  const projectIntro = project.exhibit?.intro;
+  const pageTitle = projectIntro ? `${projectIntro.brand}｜${project.exhibit.heading}` : project.title;
+  document.title = `${pageTitle}｜KALINA 作品集`;
   if (project.exhibit || key === 'prismora' || key === 'hanging-coffee' || key === 'craft-beer' || key === 'luminaere' || key === 'lumirose-atoll' || key === 'tianjingsha' || key === 'miaoxing-tea' || key === 'probiotic-lozenges' || key === 'guanyi-blossoms' || key === 'voyager-coffee') {
-    const exhibit = project.exhibit || {"coffee":{"heading":"Emotional Hanging Coffee","kicker":"挂耳咖啡 · 包装设计","subtitle":"情绪可以被看见","note":"跟我一起，打开这包情绪。","number":"01","coverCaption":"系列包装总览","info":["挂耳咖啡（Emotional Hanging Coffee）以“情绪可以被看见”为创意核心，将不同心情化作鲜明的色彩、表情角色和带有语气的文字。大胆跳跃的包装画面，让每一包咖啡都像在表达一种当下的心声，也让冲泡咖啡成为一次轻松、坦率的自我对话。","有时候，心情比我们先开口。它可能是一句不服气的话、一个大大的问号，也可能是藏不住的惊叹。挂耳咖啡把这些情绪画成鲜亮的色块、会说话的眼睛和跳出来的标点，让包装上的每个角色都有自己的脾气。撕开一包，挂上杯沿，等咖啡慢慢滴落，也给此刻的自己一点时间：开心、烦躁、犹豫或倔强，都可以如实存在。一杯咖啡，一口情绪。","本项目以“情绪的视觉转译”为核心，将抽象的心理感受提炼为角色表情、标点符号和具有语气感的短句。设计采用高对比色彩与错位编排，强化情绪的即时感和画面张力；同时保持品牌标识与产品信息的清晰层级。通过统一的视觉规则延展至外盒、独立包装、罐身和手提袋，形成具有辨识度的系列包装体系。"],"film":{"duration":24,"poster":"/assets/emotional-hanging-coffee-film-poster.jpg","src":"/assets/emotional-hanging-coffee-film-1080p.mp4"},"labels":[["品牌介绍","BRAND INTRODUCTION"],["品牌故事","BRAND STORY"],["设计理念","DESIGN CONCEPT"]]},"beer":{"heading":"巨喜 JU XI","kicker":"小羊的果味精酿之旅 · 包装设计","subtitle":"绵酿奇遇系列精酿啤酒","note":"跟我一起，走进绵酿奇遇。","number":"02","coverCaption":"绵酿奇遇 · 系列封面","info":["巨喜「绵酿奇遇」系列精酿啤酒，以五种特色风味为灵感，推出石榴茉莉、冰冻酸奶、甜心芭乐、黄油凤梨及冰镇可乐五款产品。采用1L罐装与配套礼盒设计，满足日常饮用、社交分享及礼赠需求。","以可爱治愈的羊咪IP为核心，将不同风味与角色形象相结合，通过专属服饰、道具及水果元素展现产品特色。采用清新马卡龙配色与立体3D插画，营造年轻、活泼且富有趣味性的视觉氛围。","以「统一风格、差异化表达」为原则，统一字体、版式结构与IP形象风格，通过五种主题色彩及不同角色造型区分产品口味，并延展至罐身与礼盒包装，形成协调且具有品牌辨识度的系列视觉体系。"],"film":null,"labels":[["产品介绍","PRODUCT INTRODUCTION"],["设计理念","DESIGN CONCEPT"],["系列视觉统一性","SERIES VISUAL CONSISTENCY"]]},"luminaere":{"heading":"LUMINAERE","kicker":"雾光星眸 · 品牌设计","subtitle":"眼中之光，恰如银河","note":"跟我一起，走进雾光星眸。","number":"01","discipline":"BRAND IDENTITY","coverCaption":"雾光星眸 · 星辰系列美瞳礼盒","noFilm":true,"film":null,"labels":[["品牌介绍","BRAND INTRODUCTION"],["品牌故事","BRAND STORY"],["设计理念","DESIGN CONCEPT"]],"info":["LUMINAERE 雾光星眸为软性亲水接触镜品牌。本项目展示星辰系列美瞳礼盒的品牌标识、视觉系统及包装应用。","以银河为灵感，Luminaere将宇宙中的晨雾、星云、极光化为可佩戴的「眼中之光」，用科技复刻自然光晕的诗意流动。每一片美瞳都是精密计算与感性美学的结合，在虹膜上演绎星际浪漫，让佩戴者成为自我宇宙的发光体。","【LUMINAERE雾光星眸】以“眼中之光，恰如银河”为概念，将镜片的柔润通透转化为雾化光晕、星点与粉紫渐变。包装以品牌、系列和产品参数建立清晰的信息层级，并用统一的视觉语言串联四个系列、单盒与礼盒，呈现从产品识别到赠礼场景的完整品牌体验。"]},"lumirose-atoll":{"heading":"LUMIROSE ATOLL","kicker":"肤屿玫瑰 · 包装设计","subtitle":"敏感肌的自愈群岛","note":"跟我一起，走进肤屿玫瑰。","number":"03","coverCaption":"肤屿玫瑰 · 系列包装组合","noFilm":true,"film":null,"labels":[["品牌介绍","BRAND INTRODUCTION"],["品牌理念","BRAND CONCEPT"],["视觉呈现","VISUAL DESIGN"]],"info":["LUMIROSE ATOLL 肤屿玫瑰，以玫瑰与环礁岛屿为品牌意象的护肤系列包装。本项目展示安瓶、面霜、滴管瓶及配套外盒的包装视觉与系列场景。","以“敏感不是缺陷，而是肌肤觉醒的潮汐信号”为品牌理念，用环礁、玫瑰与潮汐构建“肌肤生态岛”的叙事意象，传达温和呵护与自我修护的品牌愿景。","粉色渐变与玫瑰图形贯穿瓶身及外盒，植物、光影与水面共同构成包装展示场景。一致的品牌标识与配色连接安瓶、面霜、滴管瓶及系列组合，保持不同包装形式之间的视觉连续性。"]},"tianjingsha":{"heading":"天净沙文创","kicker":"白朴《天净沙》四季诗词 · 插画设计","subtitle":"寓情于景，绘景抒情","note":"跟我一起，走进诗中的四季。","number":"01","discipline":"ILLUSTRATION","coverCaption":"白朴《天净沙》系列 · 诗词文创礼盒","noFilm":true,"film":null,"labels":[["项目介绍","PROJECT INTRODUCTION"],["设计理念","DESIGN CONCEPT"],["文创延展","CULTURAL APPLICATIONS"]],"info":["本套文创礼盒设计以白朴《天净沙》四首小令为灵感，围绕诗中描绘的春、夏、秋、冬四季之景展开插画创作，并延伸至系列文创产品，将诗词意境融入日常使用场景。","提取诗中具有代表性的景物元素，以国潮风格再现四季之景。通过花鸟、植物、建筑、人物与山水的组合，连接传统诗词之美与现代插画表达，寓情于景，绘景抒情。","四季主视觉延伸至杯垫、徽章、帆布袋、便利贴、鼠标垫、信封、信纸、U盘、书签及邮票等文创设计，以统一的系列插画连接不同载体，让诗中的四季进入生活。"]},"miaoxing-tea":{"heading":"喵星茶事","kicker":"猫咪与茶饮的相遇 · 品牌设计","subtitle":"一家可爱的奶茶店","note":"跟我一起，走进喵星茶事。","number":"02","discipline":"BRAND IDENTITY","coverCaption":"喵星茶事 · 茶饮品牌设计","noFilm":true,"film":null,"labels":[["品牌介绍","BRAND INTRODUCTION"],["设计理念","DESIGN CONCEPT"],["品牌应用","BRAND APPLICATIONS"]],"info":["喵星茶事将猫咪文化与茶饮文化相结合，构建可爱、轻松的“吸猫茶室”品牌形象。以“一家可爱的奶茶店，一群可爱的猫咪，一群可爱的人，在喝可爱的饮品”为品牌表达，营造亲切而有趣的茶饮氛围。","整体采用高饱和度、高明度的MBE设计风格，在描边图形中加入间断线条处理，增强画面的呼吸感。通过明亮的配色、圆润的猫咪形象与活泼的装饰图形，呈现生动可爱的品牌视觉。","设计围绕猫咪吉祥物展开，延伸至周边产品、不同类型茶饮的包装，以及店内活动和产品宣传海报。以统一的角色形象、配色与图形元素连接各类品牌触点，形成系列化的品牌应用。"]},"probiotic-lozenges":{"heading":"Probiotic Lozenges","kicker":"品牌设计","subtitle":"Brand Identity","note":"跟我一起，看看这组设计。","number":"03","discipline":"BRAND IDENTITY","coverCaption":"Probiotic Lozenges · 品牌设计封面","noFilm":true,"film":null,"labels":[["项目概述","PROJECT OVERVIEW"],["设计策略","DESIGN STRATEGY"],["视觉体系与应用","VISUAL SYSTEM & APPLICATIONS"]],"info":["本项目围绕益生菌含片糖果，构建兼具品类识别与口味区分的系列包装。以鲜明配色和模块化图形呈现轻松、活泼的产品气质，将统一视觉语言延展至盒装与圆罐等不同包装形态，形成协调的系列包装体系。","设计以活力、趣味与易识别为表达方向，将几何图形与拟人化双眼组合成可延展的视觉模块。通过高对比配色和疏密交替的图形节奏强化记忆点，同时保留清晰的白色信息区，在视觉吸引力与产品阅读效率之间建立平衡。","系列采用“图形主视觉＋产品信息”的上下分区，以中英文品名、口味标签和规格信息建立稳定层级。不同口味沿用同一网格规则，通过主色与核心图形变化形成区分，并适配包装正面、盒体侧面及罐身环绕的不同阅读方式。"]},"guanyi-blossoms":{"heading":"莞邑花开","kicker":"城市文化的插画表达 · 插画设计","subtitle":"东莞城市符号插画展 · 展览设计方案","note":"跟我一起，发现城市里的灵感。","number":"02","discipline":"ILLUSTRATION","coverCaption":"莞邑花开 · 展览设计方案封面","noFilm":true,"film":null,"labels":[["项目介绍","PROJECT INTRODUCTION"],["设计理念","DESIGN CONCEPT"],["展览视觉体系","EXHIBITION VISUAL SYSTEM"]],"info":["「莞邑花开」东莞城市符号插画展以东莞的城市文化为创作主题，将城市记忆转化为插画语言。本项目为展览设计方案，围绕城市符号展开主视觉、宣传物料、导视、空间效果图与文创应用的整体设计。","以插画艺术对东莞城市符号进行「有形转有形」的视觉语言转化，将艺术、文化与空间相结合。画面采用扁平风格与分镜插画组合，选取纽带雕塑、玉兰花、虎门大桥、龙舟、金鳌洲塔等城市元素，以明艳活泼的色彩呈现轻松有趣的视觉效果。","以统一的主视觉、标准色彩和城市插画贯穿展览各类触点，延展至海报、门票、证件、导视、展区地图及互动打卡装置，并通过空间效果图呈现应用方式。明信片、台历与徽章等文创设计进一步连接展览主题与日常生活。"]},"prismora":{"heading":"PRISMORA","kicker":"品牌视觉与系列应用","subtitle":"Brand Identity","note":"跟我一起，看看这组品牌设计。","number":"04","discipline":"BRAND IDENTITY","coverCaption":"PRISMORA · 品牌视觉与系列应用","noFilm":true,"film":null,"labels":[["项目概述","PROJECT OVERVIEW"],["设计策略","DESIGN STRATEGY"],["视觉体系与应用","VISUAL SYSTEM & APPLICATIONS"]],"info":["本项目围绕 PRISMORA 香氛系列展开品牌视觉与包装设计，以“分一束光，藏万卷香”为表达线索，将月夜睡莲、星林白鹿、晨光樱花与金色麦田转化为四组视觉主题，并延展至扩香与香薰蜡烛的包装呈现。","以香气的可视化表达为切入点，通过风景叙事建立不同款式的情绪联想，再以分区色彩强化系列识别。在统一的标识与版式框架内保留插画差异，兼顾产品区分、信息阅读与跨包装形式的延展。","以斜体字标、油画感笔触、星芒符号与细线分隔构成共同语言，利用大幅插画、系列名称和说明文字建立阅读层级。长盒、方盒与蜡烛罐共享配色及图形规则，随包装比例调整布局，形成连贯的系列应用。"]},"voyager-coffee":{"heading":"VOYAGER COFFEE ROASTERS","kicker":"咖啡品牌与包装设计","subtitle":"Brand Identity","note":"跟我一起，看看这组咖啡品牌设计。","number":"05","discipline":"BRAND IDENTITY","coverCaption":"VOYAGER COFFEE ROASTERS · 品牌设计封面","noFilm":true,"film":null,"labels":[["项目概述","PROJECT OVERVIEW"],["设计策略","DESIGN STRATEGY"],["视觉体系与应用","VISUAL SYSTEM & APPLICATIONS"]],"info":["VOYAGER COFFEE ROASTERS 围绕咖啡品牌识别与系列包装展开设计，以“风土本源、百年拼配、发酵实验室”构建三条产品线索，并延展至外盒、袋装与手提袋，形成以文字识别为核心的品牌呈现。","以“探索不同风味”串联产地、拼配与处理方式，将产品差异转化为系列架构。通过统一的品牌字标与可复用的信息分区，让品牌识别先于细节阅读，同时为不同系列保留清晰的表达位置。","采用克制的黑白关系，以粗体衬线字标、留白和细线分隔建立视觉秩序。将系列、产区、风味与规格按层级编排，并随包装比例调整模块位置与字号，保持品牌和产品信息的主次关系，兼顾辨识度与系列延展。"]}}[{'hanging-coffee':'coffee','craft-beer':'beer'}[key] || key];
+    const exhibit = project.exhibit || {"tianjingsha":{"heading":"天净沙文创","kicker":"白朴《天净沙》四季诗词 · 插画设计","subtitle":"寓情于景，绘景抒情","note":"跟我一起，走进诗中的四季。","number":"01","discipline":"ILLUSTRATION","coverCaption":"白朴《天净沙》系列 · 诗词文创礼盒","noFilm":true,"film":null,"labels":[["项目介绍","PROJECT INTRODUCTION"],["设计理念","DESIGN CONCEPT"],["文创延展","CULTURAL APPLICATIONS"]],"info":["本套文创礼盒设计以白朴《天净沙》四首小令为灵感，围绕诗中描绘的春、夏、秋、冬四季之景展开插画创作，并延伸至系列文创产品，将诗词意境融入日常使用场景。","提取诗中具有代表性的景物元素，以国潮风格再现四季之景。通过花鸟、植物、建筑、人物与山水的组合，连接传统诗词之美与现代插画表达，寓情于景，绘景抒情。","四季主视觉延伸至杯垫、徽章、帆布袋、便利贴、鼠标垫、信封、信纸、U盘、书签及邮票等文创设计，以统一的系列插画连接不同载体，让诗中的四季进入生活。"]},"guanyi-blossoms":{"heading":"莞邑花开","kicker":"城市文化的插画表达 · 插画设计","subtitle":"东莞城市符号插画展 · 展览设计方案","note":"跟我一起，发现城市里的灵感。","number":"02","discipline":"ILLUSTRATION","coverCaption":"莞邑花开 · 展览设计方案封面","noFilm":true,"film":null,"labels":[["项目介绍","PROJECT INTRODUCTION"],["设计理念","DESIGN CONCEPT"],["展览视觉体系","EXHIBITION VISUAL SYSTEM"]],"info":["「莞邑花开」东莞城市符号插画展以东莞的城市文化为创作主题，将城市记忆转化为插画语言。本项目为展览设计方案，围绕城市符号展开主视觉、宣传物料、导视、空间效果图与文创应用的整体设计。","以插画艺术对东莞城市符号进行「有形转有形」的视觉语言转化，将艺术、文化与空间相结合。画面采用扁平风格与分镜插画组合，选取纽带雕塑、玉兰花、虎门大桥、龙舟、金鳌洲塔等城市元素，以明艳活泼的色彩呈现轻松有趣的视觉效果。","以统一的主视觉、标准色彩和城市插画贯穿展览各类触点，延展至海报、门票、证件、导视、展区地图及互动打卡装置，并通过空间效果图呈现应用方式。明信片、台历与徽章等文创设计进一步连接展览主题与日常生活。"]}}[key];
     const slides = [
       { src: project.cover, alt: project.coverAlt, caption: exhibit.coverCaption, ...project.coverDetails },
       ...groups.flatMap(group => group.items)
@@ -221,14 +543,42 @@ if (root && project) {
       const thumb = slide.thumb ? `data-thumb-src="${window.kalinaSiteURL(slide.thumb)}"` : '';
       return `<figure class="coffee-slide" aria-hidden="${!first}"><a href="${slide.src}" target="_blank" rel="noopener" aria-label="查看第 ${index + 1} 张设计图大图" tabindex="${first ? 0 : -1}"><img src="${slide.preview || slide.src}" alt="${escapeHTML(alt)}" ${dimensions} ${thumb} loading="${first ? 'eager' : 'lazy'}" decoding="async"></a></figure>`;
     }).join('');
+    const seriesTitle = projectIntro && /^(「[^」]+」)(.+)$/.exec(exhibit.heading);
+    const projectName = seriesTitle
+      ? seriesTitle.slice(1).map(part => `<span class="packaging-title-part">${escapeHTML(part)}</span>`).join('')
+      : escapeHTML(exhibit.heading);
+    const subtitle = Array.isArray(exhibit.subtitle)
+      ? exhibit.subtitle.map(part => `<span>${escapeHTML(part)}</span>`).join(' | ')
+      : exhibit.subtitle;
+    const heroTitles = projectIntro ? `
+      <h1 class="packaging-brand-title">${escapeHTML(projectIntro.brand)}</h1>
+      <p class="project-subtitle packaging-project-name">${projectName}</p>
+      ${subtitle ? `<p class="packaging-tagline">${subtitle}</p>` : ''}` : `
+      <p class="project-kicker">${exhibit.kicker}</p>
+      <h1>${exhibit.heading}</h1>
+      ${subtitle ? `<p class="project-subtitle">${subtitle}</p>` : ''}`;
+    const introCard = projectIntro ? `
+      <section class="packaging-overview" aria-labelledby="packaging-overview-title">
+        <h2 id="packaging-overview-title">项目介绍</h2>
+        <dl>
+          <div class="packaging-task"><dt>设计任务</dt><dd>${escapeHTML(projectIntro.task)}</dd></div>
+          <div class="packaging-style"><dt>视觉风格</dt><dd>${escapeHTML(projectIntro.style)}</dd></div>
+        </dl>
+      </section>` : '';
+    const information = `
+      <section class="coffee-information" ${projectIntro ? 'id="project-information" tabindex="-1" data-rationale' : ''} aria-labelledby="coffee-information-title">
+        <div class="coffee-information-inner">
+          <div class="coffee-information-heading">${projectIntro ? '' : '<span>ABOUT THE PROJECT / 01</span>'}<div class="coffee-title-stack"><h2 id="coffee-information-title">${projectIntro ? '设计阐述' : '项目资料'}</h2><small${projectIntro ? ' lang="en"' : ''}>${projectIntro ? 'Design Rationale' : 'Project Information'}</small></div></div>
+          ${exhibit.info.map((text, index) => `<article class="coffee-information-row"><div class="coffee-information-label"><span>${String(index + 1).padStart(2, '0')} / ${String(exhibit.info.length).padStart(2, '0')}</span><h3>${exhibit.labels[index][0]}</h3><small>${exhibit.labels[index][1]}</small></div><p>${text}</p></article>`).join('')}
+        </div>
+      </section>`;
+    const projectNav = `<nav class="project-next" aria-label="项目导航"><a href="${directoryHref}">← ${project.category}目录</a><a href="/projects/${project.next}/">下一项目：${project.nextName} ↗</a></nav>`;
     root.innerHTML = window.kalinaSiteHTML(`
       <div class="coffee-top-band">
         <div class="coffee-top-scenery" aria-hidden="true"><i class="coffee-orbit"></i><i class="coffee-bubble coffee-bubble-one"></i><i class="coffee-bubble coffee-bubble-two"></i><i class="coffee-spark coffee-spark-one"></i><i class="coffee-spark coffee-spark-two"></i></div>
         <section class="project-top coffee-top">
         <div class="project-topline"><a href="${directoryHref}">← 返回${project.category}</a><span>${exhibit.discipline || 'PACKAGING DESIGN'} / ${exhibit.number}</span></div>
-        <p class="project-kicker">${exhibit.kicker}</p>
-        <h1>${exhibit.heading}</h1>
-        <p class="project-subtitle">${Array.isArray(exhibit.subtitle) ? exhibit.subtitle.map(part => `<span>${escapeHTML(part)}</span>`).join(' | ') : exhibit.subtitle}</p>
+        ${heroTitles}
         <figure class="coffee-guide" data-ip-motion>
           <img class="ip-motion-poster" src="/assets/kalina-opening-poster-v4.png" alt="KALINA 画家 IP 举起画笔，为设计项目作介绍" width="480" height="480">
           <canvas class="ip-motion-canvas" width="480" height="480" role="img" aria-label="KALINA 画家 IP 挥动画笔、小跳并洒落星星的动画"></canvas>
@@ -238,12 +588,7 @@ if (root && project) {
         </figure>
         </section>
       </div>
-      <section class="coffee-information" aria-labelledby="coffee-information-title">
-        <div class="coffee-information-inner">
-          <div class="coffee-information-heading"><span>ABOUT THE PROJECT / 01</span><div class="coffee-title-stack"><h2 id="coffee-information-title">项目资料</h2><small>Project Information</small></div></div>
-          ${exhibit.info.map((text, index) => `<article class="coffee-information-row"><div class="coffee-information-label"><span>${String(index + 1).padStart(2, '0')} / ${String(exhibit.info.length).padStart(2, '0')}</span><h3>${exhibit.labels[index][0]}</h3><small>${exhibit.labels[index][1]}</small></div><p>${text}</p></article>`).join('')}
-        </div>
-      </section>
+      ${projectIntro ? introCard : information}
       <section class="coffee-design-gallery" aria-labelledby="coffee-gallery-title">
         <div class="coffee-design-inner">
           <div class="coffee-design-heading"><span>DESIGN GALLERY / ${slides.length} ${slides.length === 1 ? 'IMAGE' : 'IMAGES'}</span><div class="coffee-title-stack"><h2 id="coffee-gallery-title">设计图</h2><small>Design Gallery</small></div><p>${slides.length === 1 ? '点击海报，放大查看。' : '使用左右箭头切换图片，点击图片查看大图。'}</p></div>
@@ -257,9 +602,10 @@ if (root && project) {
             <div class="coffee-motion-heading"><span>MOTION FILM / ${exhibit.film ? exhibit.film.duration+' SEC' : 'COMING SOON'}</span><div class="coffee-title-stack"><h2 id="coffee-motion-title">品牌包装展示短片</h2><small>Brand Packaging Showcase Film</small></div><p>${exhibit.film ? '点击播放 · 含配乐' : '展示短片待补充'}</p></div>
             ${exhibit.film ? `<video class="coffee-motion-player" controls playsinline preload="metadata" poster="${exhibit.film.poster}" aria-label="${project.title} 品牌包装展示短片"><source src="${exhibit.film.src}" type="video/mp4">浏览器无法播放时，<a href="${exhibit.film.src}">打开短片文件</a>。</video>` : '<div class="project-film-pending"><span aria-hidden="true">▷</span><p>绵酿奇遇，下一幕待续。</p><small>Packaging film coming soon</small></div>'}
           </section>`}
-          <nav class="project-next" aria-label="项目导航"><a href="${directoryHref}">← ${project.category}目录</a><a href="/projects/${project.next}/">下一项目：${project.nextName} ↗</a></nav>
+          ${projectIntro ? '' : projectNav}
         </div>
       </section>
+      ${projectIntro ? information + projectNav : ''}
     `);
 
   } else {

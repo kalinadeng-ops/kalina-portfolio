@@ -1,14 +1,17 @@
 (() => {
   const original = document.querySelector('.coffee-carousel');
   if (!original) return;
-  // Two landscape images, six portraits, then two landscapes: two orientation changes.
-  const exhibitionOrder = [5,1,4,8,2,3,9,7,10,6];
+  const exhibitionOrder = [11,12,13,5,1,4,8,2,3,9,7,10,6];
   const sourceNumber = figure => Number(figure.querySelector('img').getAttribute('src').match(/\/(\d+)\.webp$/)?.[1]);
   const sourceFigures = [...original.querySelectorAll('.coffee-slide')].sort((a,b)=>exhibitionOrder.indexOf(sourceNumber(a))-exhibitionOrder.indexOf(sourceNumber(b)));
-  const sources = sourceFigures.map((figure,index)=>{
+  const sources = sourceFigures.map(figure=>{
     const img=figure.querySelector('img');
-    const number=sourceNumber(figure),landscape=[1,5,6,10].includes(number);
-    return {src:img.getAttribute('src'),alt:img.getAttribute('alt'),number,width:landscape?2000:1514,height:landscape?1321:2000};
+    const number=sourceNumber(figure);
+    const legacyLandscape=[1,5,6,10].includes(number);
+    const defaultSize = [11,12,13].includes(number) ? [3200,1800] : legacyLandscape ? [2000,1321] : [1514,2000];
+    return {src:img.getAttribute('src'),alt:img.alt,number,
+      width:Number(img.getAttribute('width')) || defaultSize[0],
+      height:Number(img.getAttribute('height')) || defaultSize[1]};
   });
   if(!sources.length)return;
   document.body.classList.add('gallery-curated-page');
@@ -18,7 +21,7 @@
   section.className='curated-gallery';
   section.id='curated-gallery';
   section.setAttribute('aria-label','VOYAGER 策展总览墙');
-  section.innerHTML=window.kalinaSiteHTML('<svg class="curated-light" viewBox="0 0 1440 1300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="curated-thread"><stop stop-color="#99c6ed"/><stop offset=".5" stop-color="#b7afe1"/><stop offset="1" stop-color="#e7abc8"/></linearGradient></defs><path class="curated-thread-base" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-flow" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-thread-base" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/><path class="curated-flow" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/></svg><div class="curated-intro"><div class="curated-guide"><img src="/assets/character-3d-v2.png" alt="KALINA 画家 IP 为你导览作品" width="100" height="100"><p>走近一点，看看设计的细节。</p></div><div><p class="curated-count">10 件作品 <span>／ 策展总览</span></p></div></div><div class="curated-overview"></div>');
+  section.innerHTML=window.kalinaSiteHTML('<svg class="curated-light" viewBox="0 0 1440 1300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="curated-thread"><stop stop-color="#99c6ed"/><stop offset=".5" stop-color="#b7afe1"/><stop offset="1" stop-color="#e7abc8"/></linearGradient></defs><path class="curated-thread-base" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-flow" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-thread-base" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/><path class="curated-flow" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/></svg><div class="curated-intro"><div class="curated-guide"><img src="/assets/character-3d-v2.png" alt="KALINA 画家 IP 为你导览作品" width="100" height="100"><p>走近一点，看看设计的细节。</p></div><div><p class="curated-count">' + sources.length + ' 件作品 <span>／ 策展总览</span></p></div></div><div class="curated-overview"></div>');
   const grid=section.querySelector('.curated-overview');
   const openers=[];
   sources.forEach((source,index)=>{
@@ -38,10 +41,12 @@
     button.addEventListener('click',()=>openReader(index,button));
   });
   const overviewItems=[...grid.children];
-  [[0,1,2],[3,4,5],[6,7,8,9]].forEach((indices,index)=>{
-    const row=document.createElement('div');row.className=`curated-row curated-row-${index+1}`;
-    indices.forEach(i=>row.append(overviewItems[i]));grid.append(row);
-  });
+  for(let start=0;start<overviewItems.length;start+=3){
+    const row=document.createElement('div');
+    row.className=`curated-row curated-row-${Math.floor(start/3)+1}`;
+    row.append(...overviewItems.slice(start,start+3));
+    grid.append(row);
+  }
   const meta=original.nextElementSibling;
   original.replaceWith(section);meta?.remove();
   const description=document.querySelector('.coffee-design-heading>p');

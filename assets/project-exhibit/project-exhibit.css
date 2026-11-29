@@ -78,3 +78,37 @@ body.story-first .story-title-row--info-button .story-information-jump span {
  body.project-exhibition[data-desktop-layout="depth"] .depth-thumb{flex:0 0 64px}
 }
 @media(max-width:640px){.project-exhibition .coffee-motion{width:calc(100% - 40px)}}
+
+/* Shared title scale and breathing room across project detail entries. */
+body.project-page #project-root .project-top h1 {
+  font-size: clamp(22px, 2.2vw, 30px);
+  line-height: 1.4;
+}
+body.project-page.story-first #project-root .coffee-top {
+  padding-bottom: 24px;
+}
+body.project-page.story-first #project-root .story-title-row--info-button {
+  margin-top: 24px;
+  row-gap: 12px;
+}
+body.project-page #project-root .coffee-top .project-subtitle {
+  line-height: 1.55;
+}
+@media(max-width:760px) {
+  body.project-page #project-root .project-top h1 {
+    font-size: clamp(15px, 4.3vw, 20px);
+  }
+  body.project-page #project-root .project-top h1.packaging-brand-title {
+    font-size: clamp(18px, 4.6vw, 22px);
+  }
+  body.project-page[data-project="graduation-exhibition-posters"] #project-root .project-top h1 {
+    font-size: clamp(15px, 3.85vw, 19px);
+  }
+  body.project-page.story-first #project-root .coffee-top {
+    padding-bottom: 18px;
+  }
+  body.project-page.story-first #project-root .story-title-row--info-button {
+    margin-top: 20px;
+    row-gap: 12px;
+  }
+}

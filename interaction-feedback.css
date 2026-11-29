@@ -1,0 +1,117 @@
+/* Shared gallery feedback. Artwork and reader gestures keep their own motion. */
+.exhibit-feedback-ink { display: none; }
+
+@media (hover: hover) and (pointer: fine) {
+  body {
+    cursor: url("./assets/cursors/gallery-brush-3d.png?v=20261129-palette-4") 2 2, auto;
+    cursor: image-set(url("./assets/cursors/gallery-brush-3d.png?v=20261129-palette-4") 1x, url("./assets/cursors/gallery-brush-3d@2x.png?v=20261129-palette-4") 2x) 2 2, auto;
+  }
+  :where(a[href], button:not(:disabled):not([aria-disabled="true"]), summary,
+    [role="button"]:not([aria-disabled="true"])) {
+    cursor: url("./assets/cursors/gallery-brush-3d-active.png?v=20261129-palette-4") 2 2, pointer;
+    cursor: image-set(url("./assets/cursors/gallery-brush-3d-active.png?v=20261129-palette-4") 1x, url("./assets/cursors/gallery-brush-3d-active@2x.png?v=20261129-palette-4") 2x) 2 2, pointer;
+  }
+  .exhibit-feedback:is(a[href], button, [role="button"]):not(:disabled):not([aria-disabled="true"]) {
+    cursor: url("./assets/cursors/gallery-brush-3d-active.png?v=20261129-palette-4") 2 2, pointer !important;
+    cursor: image-set(url("./assets/cursors/gallery-brush-3d-active.png?v=20261129-palette-4") 1x, url("./assets/cursors/gallery-brush-3d-active@2x.png?v=20261129-palette-4") 2x) 2 2, pointer !important;
+  }
+  /* Keep the functional cursors for typing, zooming, and dragging. */
+  input, textarea, [contenteditable="true"] { cursor: text; }
+  input:is([type="range"], [type="checkbox"], [type="radio"]), select, video { cursor: auto; }
+
+  .exhibit-feedback {
+    isolation: isolate;
+    filter: drop-shadow(0 5px 9px rgb(62 82 119 / 0));
+    transition: translate 150ms ease-out, transform 150ms ease-out,
+      box-shadow 150ms ease-out, filter 150ms ease-out,
+      background-color 150ms ease-out, border-color 150ms ease-out !important;
+  }
+  .exhibit-feedback-positioned { position: relative; }
+  .exhibit-feedback > .exhibit-feedback-ink {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    /* Lighten the card surface without tinting its artwork or lettering. */
+    background: rgb(255 255 255 / .14);
+    opacity: 0;
+    pointer-events: none;
+    user-select: none;
+    transition: opacity 150ms ease-out;
+  }
+  .exhibit-feedback:is(:hover, .exhibit-feedback-hover):not(:disabled):not([aria-disabled="true"]):not([inert]) {
+    filter: drop-shadow(0 5px 9px rgb(62 82 119 / .16));
+  }
+  .exhibit-feedback:is(:hover, .exhibit-feedback-hover):not(:disabled):not([aria-disabled="true"]):not([inert]) > .exhibit-feedback-ink {
+    opacity: 1;
+  }
+  .exhibit-feedback-move { translate: 0 0 !important; }
+  .exhibit-feedback-move:is(:hover, .exhibit-feedback-hover):not(:disabled):not([aria-disabled="true"]):not([inert]) {
+    translate: 0 -2px !important;
+  }
+
+  /* These cards already drift using translate; use their separate transform layer. */
+  .gallery-home .inspiration-stage .category-card.exhibit-feedback {
+    --lift: 0px;
+    --tilt-x: 0deg !important;
+    --tilt-y: 0deg !important;
+    box-shadow: inset 0 3px 7px #fff, 0 12px 22px #538acb24;
+  }
+  .gallery-home .inspiration-stage .category-card.exhibit-feedback:hover { --lift: -2px; }
+  .exhibition-rooms .photo-card .photo-panel.exhibit-feedback {
+    box-shadow: inset 0 2px 2px #fff, 0 10px 22px #718caf20, 0 3px 5px #899ab315;
+  }
+  .exhibition-rooms .photo-card:is(:hover, :focus-visible) { scale: 1; }
+  .exhibition-rooms .photo-card.is-lit .photo-panel.exhibit-feedback {
+    box-shadow: inset 0 2px 2px #fff, 0 17px 27px #6a88b533, 0 0 0 3px #ffffff66;
+  }
+  .hall-project-link.exhibit-feedback {
+    transform: translateY(0);
+    box-shadow: inset 0 2px 3px #fff, 0 14px 27px #7d94b522;
+  }
+  .hall-project-link.exhibit-feedback:hover {
+    transform: translateY(-2px);
+    animation-play-state: paused;
+  }
+  .exhibition-rooms .contact-ticket.exhibit-feedback {
+    --ticket-rest-y: 0px;
+    --ticket-rest-angle: -2deg;
+    --ticket-hover-y: 0px;
+    transform: translateY(calc(var(--ticket-rest-y) + var(--ticket-hover-y))) rotate(var(--ticket-rest-angle));
+  }
+  .exhibition-rooms .ticket-xiaohongshu.exhibit-feedback { --ticket-rest-y: 13px; --ticket-rest-angle: 1.7deg; }
+  .exhibition-rooms .ticket-zcool.exhibit-feedback { --ticket-rest-angle: -1.1deg; }
+  .exhibition-rooms .contact-ticket.exhibit-feedback:hover { --ticket-hover-y: -2px; animation-play-state: paused; }
+
+  /* Remove older extra lifts/hover fills, retaining selected and open states. */
+  .gallery-header .primary-nav a.exhibit-feedback,
+  .exhibition-rooms .work-card:hover .work-panel.exhibit-feedback { transform: none; }
+  .gallery-header .primary-nav > a.exhibit-feedback,
+  .gallery-header .work-menu-trigger.exhibit-feedback:not([aria-expanded="true"]),
+  .gallery-header .work-menu-option.exhibit-feedback:not(.is-current) {
+    background: transparent;
+    box-shadow: none;
+  }
+  .exhibit-feedback:is(.depth-thumb, .album-thumb, .reader-thumb):not([aria-pressed="true"]) { background-color: transparent; }
+  body.story-first .story-title-row--info-button .story-information-jump.exhibit-feedback {
+    background: linear-gradient(135deg,#ffffffbf,#eaf2ff9c 57%,#f9e7f1ad);
+  }
+  .reader-scale-option.exhibit-feedback { background: none; }
+  .reader-scale-option.exhibit-feedback[aria-selected="true"] { background: #dfebfa; }
+  .site-recap-open.exhibit-feedback { background: #ffffff81; }
+  .ip-motion-replay.exhibit-feedback { background: rgba(255,250,253,.95); }
+
+  @media (max-width: 760px) {
+    .exhibition-rooms .contact-ticket.exhibit-feedback { --ticket-rest-y: 0px; --ticket-rest-angle: -1.6deg; }
+    .exhibition-rooms .ticket-xiaohongshu.exhibit-feedback { --ticket-rest-y: 0px; --ticket-rest-angle: 1.5deg; }
+    .exhibition-rooms .ticket-zcool.exhibit-feedback { --ticket-rest-angle: -1deg; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .exhibit-feedback { transition: box-shadow 150ms ease-out, filter 150ms ease-out, background-color 150ms ease-out !important; }
+    .exhibit-feedback-move:is(:hover, .exhibit-feedback-hover):not(:disabled):not([aria-disabled="true"]) { translate: 0 0 !important; }
+    .gallery-home .inspiration-stage .category-card.exhibit-feedback:hover { --lift: 0px; }
+    .hall-project-link.exhibit-feedback:hover { transform: translateY(0); }
+    .exhibition-rooms .contact-ticket.exhibit-feedback:hover { --ticket-hover-y: 0px; }
+  }
+}

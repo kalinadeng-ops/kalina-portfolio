@@ -1,11 +1,22 @@
 const workMenu = document.querySelector('.work-menu');
 const workMenuButton = document.querySelector('.work-menu-trigger');
 const workMenuPanel = document.querySelector('.work-menu-panel');
+let workMenuOpenTimer = 0;
+let workMenuCloseTimer = 0;
+let workMenuOpenedBy = null;
+const cancelWorkMenuTimers = () => {
+  clearTimeout(workMenuOpenTimer);
+  clearTimeout(workMenuCloseTimer);
+  workMenuOpenTimer = workMenuCloseTimer = 0;
+};
 const closeWorkMenu = (restoreFocus = false) => {
+  cancelWorkMenuTimers();
   if (!workMenuButton || !workMenuPanel) return;
   const wasOpen = !workMenuPanel.hidden;
   workMenuButton.setAttribute('aria-expanded', 'false');
   workMenuPanel.hidden = true;
+  workMenu.classList.remove('is-menu-open');
+  workMenuOpenedBy = null;
   if (restoreFocus && wasOpen) workMenuButton.focus();
 };
 if (workMenu && workMenuButton && workMenuPanel) {
@@ -19,15 +30,47 @@ if (workMenu && workMenuButton && workMenuPanel) {
       link.setAttribute('aria-current', currentCategory ? 'page' : 'location');
     }
   });
-  const openWorkMenu = () => {
+  const openWorkMenu = (source = 'click') => {
+    cancelWorkMenuTimers();
+    workMenuOpenedBy = source;
+    // The narrow layout anchors the panel to the whole navigation, so bridge
+    // only the space directly under this button, without covering About/Contact.
+    workMenu.style.setProperty('--work-menu-trigger-left', `${workMenuButton.offsetLeft}px`);
+    workMenu.style.setProperty('--work-menu-trigger-width', `${workMenuButton.offsetWidth}px`);
     workMenuPanel.hidden = false;
     workMenuButton.setAttribute('aria-expanded', 'true');
+    workMenu.classList.add('is-menu-open');
   };
-  workMenuButton.addEventListener('click', () => workMenuPanel.hidden ? openWorkMenu() : closeWorkMenu());
+  workMenuButton.addEventListener('click', () => {
+    // A click following hover keeps the menu open; the next click toggles it.
+    if (workMenuPanel.hidden || workMenuOpenedBy === 'hover') openWorkMenu('click');
+    else closeWorkMenu();
+  });
+  workMenu.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'mouse') return;
+    clearTimeout(workMenuCloseTimer);
+    workMenuCloseTimer = 0;
+    if (workMenuPanel.hidden && !workMenuOpenTimer) {
+      workMenuOpenTimer = window.setTimeout(() => openWorkMenu('hover'), 120);
+    }
+  });
+  workMenu.addEventListener('pointerleave', event => {
+    if (event.pointerType !== 'mouse') return;
+    clearTimeout(workMenuOpenTimer);
+    clearTimeout(workMenuCloseTimer);
+    workMenuOpenTimer = workMenuCloseTimer = 0;
+    if (!workMenuPanel.hidden) {
+      workMenuCloseTimer = window.setTimeout(() => {
+        workMenuCloseTimer = 0;
+        // Do not hide a link while someone is navigating the panel by keyboard.
+        if (!workMenuPanel.contains(document.activeElement)) closeWorkMenu();
+      }, 300);
+    }
+  });
   workMenuButton.addEventListener('keydown', event => {
     if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
     event.preventDefault();
-    openWorkMenu();
+    openWorkMenu('keyboard');
     const links = [...workMenuPanel.querySelectorAll('a')];
     links[event.key === 'ArrowDown' ? 0 : links.length - 1]?.focus();
   });
@@ -47,10 +90,14 @@ if (workMenu && workMenuButton && workMenuPanel) {
     if (!workMenu.contains(event.target)) closeWorkMenu();
   });
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && !workMenuPanel.hidden) {
-      event.preventDefault();
-      closeWorkMenu(true);
+    if (event.key === 'Escape') {
+      const wasOpen = !workMenuPanel.hidden;
+      if (wasOpen) event.preventDefault();
+      closeWorkMenu(wasOpen);
     }
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) closeWorkMenu();
   });
 }
 
@@ -81,20 +128,6 @@ if (menuButton && nav) {
 }
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if (!reducedMotion && 'IntersectionObserver' in window) {
-  const revealTargets = document.querySelectorAll('.section-title, .feature-item, .about-side, .about-copy, .more-list a, .contact-list > div, .case-hero, .case-info-grid > div, .case-story-item, .case-asset-slot, .case-outro');
-  revealTargets.forEach(el => el.classList.add('reveal'));
-  document.documentElement.classList.add('motion-ready');
-  const observer = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
-    }
-  }, { rootMargin: '0px 0px -36px 0px', threshold: 0.08 });
-  revealTargets.forEach(el => observer.observe(el));
-}
 
 if (!reducedMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
   document.querySelectorAll('.collage-sheet, .feature-art, .case-cover').forEach(el => {

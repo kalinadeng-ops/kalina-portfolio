@@ -34,9 +34,7 @@ function createReader(sources, title, id, group, selectTerm) {
   } else if (id > 1) reader.querySelector('svg').remove();
   reader.querySelector('.reader-project').textContent = title;
   document.body.append(reader);
-  const image=reader.querySelector('.reader-image');
   const imageViewport=reader.querySelector('.reader-image-viewport');
-  const zoom=reader.querySelector('.reader-zoom');
   const close=reader.querySelector('.reader-close');
   const previous=reader.querySelector('.reader-prev');
   const next=reader.querySelector('.reader-next');
@@ -45,6 +43,9 @@ function createReader(sources, title, id, group, selectTerm) {
   const notice=reader.querySelector('.gallery-end-notice');
   const thumbs=reader.querySelector('.reader-thumbnails');
   let active=0,noticeTimer,opener,bodyOverflow='',bodyPadding='',rootOverflow='';
+  const zoomController = window.KalinaImageZoom.attach(reader, sources.length > 1 ? {onStep: delta => show(active + delta)} : {});
+  const viewLabel = group?.showViewLabels ? reader.querySelector('.reader-help').cloneNode(false) : null;
+  if (viewLabel) reader.querySelector('.reader-help').before(viewLabel);
   const thumbButtons=[];
   sources.forEach((source,index)=>{
     const button=document.createElement('button');button.type='button';button.className='reader-thumb';button.setAttribute('aria-label',`切换到第 ${index+1} 张作品`);button.setAttribute('aria-pressed','false');
@@ -55,16 +56,14 @@ function createReader(sources, title, id, group, selectTerm) {
     const img=document.createElement('img');Object.assign(img,{src:source.thumb || source.src,alt:'',loading:'lazy',draggable:false});
     button.append(img);thumbs.append(button);thumbButtons.push(button);button.addEventListener('click',()=>show(index));
   });
-  function resetZoom(){
-    reader.dataset.zoomed='false';zoom.setAttribute('aria-pressed','false');zoom.querySelector('span').textContent='放大细节';imageViewport.scrollTop=0;imageViewport.scrollLeft=0;
-  }
   function show(index){
     if(index>=sources.length){if(sources.length>1 && notice.hidden){notice.hidden=false;noticeTimer=setTimeout(()=>{notice.hidden=true;},1500);}return;}
     clearTimeout(noticeTimer);notice.hidden=true;
-    active=Math.max(0,index);resetZoom();
+    active=Math.max(0,index);
     const source=sources[active];
-    image.width=source.width;image.height=source.height;image.alt=source.alt;image.src=source.src;
-    if (group?.showViewLabels) reader.querySelector('.reader-help').textContent = source.label;
+    reader.dataset.activeIndex=String(active);
+    zoomController.showImage(source, active);
+    if (viewLabel) viewLabel.textContent = source.label;
     current.textContent=pad(active);count.style.setProperty('--reader-progress',String((active+1)/sources.length));
     setPageLabel(count, active, sources.length, selectTerm && source.label);
     selectTerm?.(active, 'reader');
@@ -80,30 +79,17 @@ function createReader(sources, title, id, group, selectTerm) {
     if(gutter>0)document.body.style.paddingRight=`${gutter}px`;
     document.body.style.overflow='hidden';document.documentElement.style.overflow='hidden';
     show(index);reader.showModal();
-    requestAnimationFrame(()=>show(index));
-  }
-  function toggleZoom(){
-    if(reader.dataset.zoomed==='true'){resetZoom();return;}
-    const width=Math.min(sources[active].width,Math.max(imageViewport.clientWidth,image.getBoundingClientRect().width*1.8));
-    reader.style.setProperty('--reader-zoom-width',`${width}px`);reader.dataset.zoomed='true';zoom.setAttribute('aria-pressed','true');zoom.querySelector('span').textContent='适应屏幕';imageViewport.focus({preventScroll:true});
+    requestAnimationFrame(()=>{ if (reader.open) zoomController.reset(); });
   }
   close.addEventListener('click',()=>reader.close());
   reader.addEventListener('close',()=>{
-    clearTimeout(noticeTimer);notice.hidden=true;resetZoom();document.body.style.overflow=bodyOverflow;document.body.style.paddingRight=bodyPadding;document.documentElement.style.overflow=rootOverflow;opener?.focus({preventScroll:true});
+    clearTimeout(noticeTimer);notice.hidden=true;zoomController.reset();document.body.style.overflow=bodyOverflow;document.body.style.paddingRight=bodyPadding;document.documentElement.style.overflow=rootOverflow;opener?.focus({preventScroll:true});
   });
-  zoom.addEventListener('click',toggleZoom);image.addEventListener('click',toggleZoom);
   previous.addEventListener('click',()=>show(active-1));next.addEventListener('click',()=>show(active+1));
   reader.addEventListener('keydown',event=>{
     if(reader.dataset.zoomed==='true'||sources.length===1)return;
     if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();show(active+(event.key==='ArrowRight'?1:-1));}
   });
-  let touch;
-  imageViewport.addEventListener('touchstart',event=>{touch=event.touches.length===1?{x:event.touches[0].clientX,y:event.touches[0].clientY}:null;},{passive:true});
-  imageViewport.addEventListener('touchend',event=>{
-    if(!touch||sources.length===1||reader.dataset.zoomed==='true')return;
-    const dx=event.changedTouches[0].clientX-touch.x,dy=event.changedTouches[0].clientY-touch.y;touch=null;
-    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){event.preventDefault();show(active+(dx<0?1:-1));}
-  },{passive:false});
 
   return {reader, openReader};
 }
@@ -238,6 +224,7 @@ function createAlbum(gallery, sources, reader, openReader, id, selectTerm) {
   const number = album.querySelector('.album-stage-number');
   const notice = album.querySelector('.gallery-end-notice');
   const artButtons = [], thumbButtons = [];
+  const showAlbumArt = window.KalinaArtworkMotion.albumSlide(area, artButtons);
 
   sources.forEach((source, index) => {
     const button = document.createElement('button');
@@ -300,7 +287,6 @@ function createAlbum(gallery, sources, reader, openReader, id, selectTerm) {
     active = Math.max(0, index);
     artButtons.forEach((button, i) => {
       const current = i === active;
-      button.classList.toggle('is-current', current);
       button.setAttribute('aria-hidden', String(!current));
       button.tabIndex = current ? 0 : -1;
       thumbButtons[i].setAttribute('aria-pressed', String(current));
@@ -310,6 +296,7 @@ function createAlbum(gallery, sources, reader, openReader, id, selectTerm) {
         if (!art.hasAttribute('src')) art.src = sources[i].getAttribute('src');
       }
     });
+    showAlbumArt(active, smooth);
     number.textContent = pad(active);
     count.querySelector('strong').textContent = pad(active);
     setPageLabel(count, active, sources.length, selectTerm && sources[active].dataset.label);

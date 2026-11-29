@@ -10,7 +10,9 @@ const cases = {
       { slug: 'lumirose-atoll', name: 'LUMIROSE ATOLL 肤屿玫瑰', en: 'Skincare Packaging', type: '护肤系列包装设计', cover: '/assets/projects/lumirose-atoll/001.jpg', alt: 'LUMIROSE ATOLL 肤屿玫瑰粉色护肤系列包装' },
       { slug: 'hanging-coffee', name: 'Emotional Hanging Coffee', en: '挂耳咖啡', type: '包装设计效果图', cover: '/assets/projects/coffee-cover.lossless.webp', alt: '挂耳咖啡系列包装与杯装产品效果图' },
       { slug: 'craft-beer', name: '巨喜 JU XI｜绵酿奇遇', en: 'JU XI · Craft Beer Series', type: '系列包装设计', cover: '/assets/projects/juxi/001.lossless.webp', alt: '巨喜 JU XI 绵酿奇遇系列封面，小羊的果味精酿之旅' },
-      { slug: 'cloud-chanson', name: '云端香颂', en: 'Celestial Chantelle', type: '系列香氛包装设计', cover: '/assets/projects/cloud-chanson/preview/001.webp', alt: '云端香颂梅兰竹菊系列香氛包装全景' }
+      { slug: 'cloud-chanson', name: '云端香颂', en: 'Celestial Chantelle', type: '系列香氛包装设计', cover: '/assets/projects/cloud-chanson/preview/001.webp', alt: '云端香颂梅兰竹菊系列香氛包装全景' },
+      { slug: 'monet-impressions', name: '莫奈印象', en: 'Lotus Dawn Essence', type: '植萃香薰系列包装设计', cover: '/assets/projects/monet-impressions/preview/001.webp', alt: '莫奈印象蓝绿睡莲肌理香薰系列包装' },
+      { slug: 'orion-kit', name: '猎户星域集', en: 'ORION KIT COFFEE', type: '太空咖啡探索礼盒包装设计', cover: '/assets/projects/orion-kit/preview/001.webp', alt: '猎户星域集黑色咖啡礼盒与手提袋，青紫星轨与错位字标' }
     ]
   },
   branding: {
@@ -32,7 +34,8 @@ const cases = {
     evidence: ['活动背景与传播目标', '主视觉与各物料原稿', '现场照片与本人职责'],
     application: '海报、邀请物、指引、空间与数字传播物料',
     projects: [
-      { slug: 'songshanhu-qingma', name: '松山湖青马班', en: 'Event Visual Design', type: '活动视觉与物料设计', cover: '/assets/projects/songshanhu-qingma/001.webp', alt: '松山湖青马班活动视觉设计方案' }
+      { slug: 'songshanhu-qingma', name: '松山湖青马班', en: 'Event Visual Design', type: '活动视觉与物料设计', cover: '/assets/projects/songshanhu-qingma/001.webp', alt: '松山湖青马班活动视觉设计方案' },
+      { slug: 'graduation-exhibition-space', name: '毕业展主题空间设计', en: 'Exhibition Design', type: '主题展览空间设计', cover: '/assets/projects/graduation-exhibition-space/cover.webp', alt: '文化产业管理专业毕业设计展的展厅空间总览' }
     ]
   },
   illustration: {
