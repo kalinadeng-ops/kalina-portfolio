@@ -25,3 +25,18 @@ html:has(.hall-project-link:target) {
     grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   }
 }
+
+/* Desktop exhibition rows keep the same card scale in every hall. */
+@media (min-width: 1100px) and (hover: hover) and (pointer: fine) {
+  .category-exhibit .hall-project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 38px 26px;
+  }
+  .category-exhibit .hall-project-image {
+    height: 275px;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  }
+  .category-exhibit .hall-project h3 { font-size: 17px; }
+  .category-exhibit .hall-project-meta { font-size: 8px; }
+  .category-exhibit .hall-project-meta small { font-size: 7px; }
+}

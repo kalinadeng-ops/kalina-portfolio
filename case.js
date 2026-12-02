@@ -6,11 +6,11 @@ const cases = {
     evidence: ['包装原稿与准确文字', '成品照片或渲染图', '设计过程与版本取舍'],
     application: '包装正面、侧面、系列与实际展示场景',
     projects: [
-      { slug: 'hulu-xiaozao', name: '呼噜小灶', en: 'Hulu Xiaozao', type: '猫粮品牌与包装设计', cover: '/projects/hulu-xiaozao/media/shot-01-sm.webp', alt: '呼噜小灶猫粮包装正面，杏色袋身印有蓝色猫咪与猫爬架插画' },
-      { slug: 'lumirose-atoll', name: 'LUMIROSE ATOLL 肤屿玫瑰', en: 'Skincare Packaging', type: '护肤系列包装设计', cover: '/assets/projects/lumirose-atoll/001.jpg', alt: 'LUMIROSE ATOLL 肤屿玫瑰粉色护肤系列包装' },
-      { slug: 'hanging-coffee', name: 'Emotional Hanging Coffee', en: '挂耳咖啡', type: '包装设计效果图', cover: '/assets/projects/coffee-cover.lossless.webp', alt: '挂耳咖啡系列包装与杯装产品效果图' },
+      { slug: 'hulu-xiaozao', name: '呼噜小灶', en: 'Hulu Xiaozao', type: '猫粮品牌与包装设计', cover: "/projects/hulu-xiaozao/media/project-cover.webp?v=3", alt: "呼噜小灶项目封面，左侧为猫粮包装正面渲染图，右侧为豆沙色原版标志，猫耳饭碗居中在上，「呼噜小灶」四字横排在下" },
+      { slug: 'lumirose-atoll', name: 'LUMIROSE ATOLL 肤屿玫瑰', en: 'Skincare Packaging', type: '护肤系列包装设计', cover: '/assets/projects/lumirose-atoll/009.webp', alt: 'LUMIROSE ATOLL 肤屿玫瑰品牌介绍与品牌理念' },
+      { slug: 'hanging-coffee', name: 'Emotional Hanging Coffee', en: '挂耳咖啡', type: '包装设计效果图', cover: "/assets/projects/coffee-graphics-white.jpg", alt: "挂耳咖啡白底主视觉" },
       { slug: 'craft-beer', name: '巨喜 JU XI｜绵酿奇遇', en: 'JU XI · Craft Beer Series', type: '系列包装设计', cover: '/assets/projects/juxi/001.lossless.webp', alt: '巨喜 JU XI 绵酿奇遇系列封面，小羊的果味精酿之旅' },
-      { slug: 'cloud-chanson', name: '云端香颂', en: 'Celestial Chantelle', type: '系列香氛包装设计', cover: '/assets/projects/cloud-chanson/preview/001.webp', alt: '云端香颂梅兰竹菊系列香氛包装全景' },
+      { slug: 'cloud-chanson', name: '云端香颂', en: 'Celestial Chantelle', type: '系列香氛包装设计', cover: "/assets/projects/cloud-chanson/preview/010.webp", alt: "云端香颂 · 品牌提案扉页" },
       { slug: 'monet-impressions', name: '莫奈印象', en: 'Lotus Dawn Essence', type: '植萃香薰系列包装设计', cover: '/assets/projects/monet-impressions/preview/001.webp', alt: '莫奈印象蓝绿睡莲肌理香薰系列包装' },
       { slug: 'orion-kit', name: '猎户星域集', en: 'ORION KIT COFFEE', type: '太空咖啡探索礼盒包装设计', cover: '/assets/projects/orion-kit/preview/001.webp', alt: '猎户星域集黑色咖啡礼盒与手提袋，青紫星轨与错位字标' }
     ]
@@ -21,11 +21,11 @@ const cases = {
     evidence: ['品牌背景与设计目标', 'Logo 与视觉系统原稿', '品牌应用与过程资料'],
     application: '标志、色彩、字体、图形与真实应用触点',
     projects: [
-      { slug: 'probiotic-lozenges', name: 'Probiotic Lozenges', en: 'Brand Identity', type: '品牌设计', cover: '/assets/projects/probiotic-lozenges/001.webp', alt: 'Probiotic Lozenges 品牌设计封面' },
+      { slug: 'probiotic-lozenges', name: 'Probiotic Lozenges', en: 'Brand Identity', type: '品牌设计', cover: "/assets/projects/probiotic-lozenges/006.webp", alt: "Probiotic Lozenges 品牌设计，源文件 06.jpg" },
       { slug: 'miaoxing-tea', name: '喵星茶事', en: 'Tea Brand Identity', type: '茶饮品牌形象设计', cover: '/assets/projects/miaoxing-tea/001.webp', alt: '喵星茶事猫咪吉祥物与茶饮品牌封面' },
-      { slug: 'luminaere', name: 'LUMINAERE 雾光星眸', en: 'Brand Identity', type: '品牌视觉与包装设计', cover: '/assets/projects/luminaere/001.lossless.webp', alt: 'LUMINAERE 雾光星眸星辰系列美瞳礼盒品牌封面' },
+      { slug: 'luminaere', name: 'LUMINAERE 雾光星眸', en: 'Brand Identity', type: '品牌视觉与包装设计', cover: "/assets/projects/luminaere/005.jpg", alt: "LUMINAERE 雾光星眸，3.jpg" },
       { slug: 'prismora', name: 'PRISMORA', en: 'Brand Identity', type: '品牌视觉与系列应用', cover: '/assets/projects/prismora-cover.webp', alt: 'PRISMORA 系列包装并列展示的效果图' },
-      { slug: 'voyager-coffee', name: 'VOYAGER COFFEE ROASTERS', en: 'Brand Identity', type: '咖啡品牌与包装设计', cover: '/assets/projects/voyager-coffee/001.webp', alt: 'VOYAGER COFFEE ROASTERS 黑白咖啡品牌包装' }
+      { slug: 'voyager-coffee', name: 'VOYAGER COFFEE ROASTERS', en: 'Brand Identity', type: '咖啡品牌与包装设计', cover: "/assets/projects/voyager-coffee/011.webp", alt: "VOYAGER COFFEE ROASTERS 黑白字标与字体视觉语言" }
     ]
   },
   'event-materials': {
@@ -35,7 +35,7 @@ const cases = {
     application: '海报、邀请物、指引、空间与数字传播物料',
     projects: [
       { slug: 'songshanhu-qingma', name: '松山湖青马班', en: 'Event Visual Design', type: '活动视觉与物料设计', cover: '/assets/projects/songshanhu-qingma/001.webp', alt: '松山湖青马班活动视觉设计方案' },
-      { slug: 'graduation-exhibition-space', name: '毕业展主题空间设计', en: 'Exhibition Design', type: '主题展览空间设计', cover: '/assets/projects/graduation-exhibition-space/cover.webp', alt: '文化产业管理专业毕业设计展的展厅空间总览' }
+      { slug: 'graduation-exhibition-space', name: '毕业展主题空间设计', en: 'Exhibition Design', type: '主题展览空间设计', cover: "/assets/projects/graduation-exhibition-space/boards/preview/key-visual.webp", alt: "主题主视觉：毕业展竖版主海报" }
     ]
   },
   illustration: {
@@ -44,7 +44,11 @@ const cases = {
     evidence: ['创作主题与用途', '草图与完整原稿', '系列及应用场景'],
     application: '完整插画、局部细节、不同媒介的应用',
     projectNote: '城市记忆、饮食文化与四季诗意，在插画中展开。',
-    projects: [{ slug: 'heritage-food', name: '一味一传 · 非遗美食插画', en: 'A Taste of Heritage', type: '传统饮食文化插画系列', cover: '/assets/projects/heritage-food/cover.webp', alt: '南翔小笼制作场景，新工笔淡彩非遗美食插画' }, { slug: 'guanyi-blossoms', name: '莞邑花开｜东莞城市符号插画展', en: 'Illustration Exhibition', type: '插画与展览视觉设计', cover: '/assets/projects/guanyi-blossoms/001.webp', alt: '莞邑花开 东莞城市符号插画展展览设计方案封面' }, { slug: 'tianjingsha', name: '天净沙文创', en: 'Seasonal Illustration', type: '四季插画与诗词文创', cover: '/assets/projects/tianjingsha/001.webp', alt: '白朴天净沙系列诗词文创礼盒封面' }, { slug: 'wanjiang-bookmarks', name: '万江党校文创书签', en: 'Cultural Bookmarks', type: '插画与文创设计', cover: '/assets/projects/wanjiang-bookmarks/cover.webp', alt: '万江印象书签礼盒设计方案封面' }]
+    projects: [{ slug: 'heritage-food', name: '一味一传 · 非遗美食插画', en: 'A Taste of Heritage', type: '传统饮食文化插画系列', cover: '/assets/projects/heritage-food/cover.webp', alt: '南翔小笼制作场景，新工笔淡彩非遗美食插画' }, { slug: 'guanyi-blossoms', name: '莞邑花开｜东莞城市符号插画展', en: 'Illustration Exhibition', type: '插画与展览视觉设计', cover: '/assets/projects/guanyi-blossoms/001.webp', alt: '莞邑花开 东莞城市符号插画展展览设计方案封面' }, { slug: 'tianjingsha', name: '天净沙文创', en: 'Seasonal Illustration', type: '四季插画与诗词文创', cover: '/assets/projects/tianjingsha/001.webp', alt: '白朴天净沙系列诗词文创礼盒封面' }, { slug: 'wanjiang-bookmarks', name: '万江党校文创书签', en: 'Cultural Bookmarks', type: '插画与文创设计', cover: '/assets/projects/wanjiang-bookmarks/cover.webp', alt: '万江印象书签礼盒设计方案封面' },
+      {"slug":"medical-health","name":"医疗与卫生","en":"Health & Care","type":"全民抗疫主题插画","cover":"/assets/projects/medical-health/preview/medical-poster.webp","alt":"全民抗疫主题海报，医护人物与放大的药板、试剂瓶和时钟组成蓝绿医疗场景"},
+      {"slug":"new-energy-life","name":"新能源生活","en":"New Energy Living","type":"绿色能源主题插画与文创应用","cover":"/assets/projects/new-energy-life/preview/final.webp","alt":"新能源生活主题插画，以蓝绿色串联风机、光伏板、住宅、轨道交通与能源设备"},
+      {"slug":"dongguan-impressions","name":"东莞印象","en":"Dongguan Impressions","type":"城市主题插画与文创应用","cover":"/assets/projects/dongguan-impressions/preview/final.webp","alt":"东莞城市主题插画，以橙粉与蓝紫串联现代楼宇、传统建筑、科研与生活人物"},
+      {"slug":"toward-a-greener-future","name":"向绿而生","en":"Toward a Greener Future","type":"能源转型主题插画与场景应用","cover":"/assets/projects/toward-a-greener-future/preview/original-illustration.webp","alt":"向绿而生原创插画，蓝绿色卷曲带状结构连接工业设施、光伏板、植物与水中生命，粉色花朵点缀其间"}]
   },
   posters: {
     number: '05', name: '海报设计', en: 'Poster Design', next: 'packaging', nextName: '包装设计',
@@ -53,7 +57,7 @@ const cases = {
     application: '单张海报、系列编排、印刷与场景呈现',
     projects: [
       { slug: 'bike8-asian-championship', name: '2024 年 bike8 亚洲锦标赛', en: 'bike8 Asian Championship', type: '赛事海报设计', cover: '/assets/projects/bike8-asian-championship/preview/001.webp', alt: 'bike8 亚洲锦标赛横版海报，骑手沿彩色赛道入弯' },
-      { slug: 'graduation-exhibition-posters', name: '文化产业管理毕业设计展', en: 'Graduation Design Exhibition', type: '展览海报与开幕式展板', cover: '/assets/projects/graduation-exhibition-posters/preview/003.webp', alt: '「美美与共　虚实相生」横版展览海报，深蓝底色上的书法展题与龙舟' },
+      { slug: 'graduation-exhibition-posters', name: '文化产业管理毕业设计展', en: 'Graduation Design Exhibition', type: '展览海报与开幕式展板', cover: "/assets/projects/graduation-exhibition-posters/preview/001.webp", alt: "文化产业管理毕业设计展 · 竖排「美美与共　虚实相生」展题，龙舟、飞鸟和古塔环绕展讯" },
       { slug: 'lotus-in-bloom-posters', name: "菡萏吐秀", en: "Poster Variations", type: "同题海报方案", cover: '/assets/projects/lotus-in-bloom-posters/preview/001.webp', alt: "菡萏吐秀青绿版海报，黑色书法题字置于留白中央，琴与荷、书案和竹叶环绕四角。" },
       { slug: 'art-market-yiqu', name: "艺趣", en: "Market Poster", type: "文创市集海报", cover: '/assets/projects/art-market-yiqu/preview/001.webp', alt: "蓝色星空中，白色「艺趣」二字上下错落，右侧沿曲线竖排市集名称，左下列出活动时间和地点。" },
       { slug: 'womens-day-food-festival', name: "三八美食节", en: "Festival Posters", type: "美食节系列海报", cover: '/assets/projects/womens-day-food-festival/preview/001.webp', alt: "三八美食节活动海报，浅杏色底上排列粉色标题和糖果连饰，两侧的饮品、草莓与甜甜圈围住展讯。" },
@@ -63,3 +67,46 @@ const cases = {
     ]
   }
 };
+
+// BEGIN TONGXIN DREAM DIRECTORY
+cases.branding.projects.push({"slug":"tongxin-dream","name":"童心筑梦","en":"Brand Identity","type":"儿童文创与亲子体验品牌视觉设计","cover":"/assets/projects/tongxin-dream/preview/01.webp","alt":"童心筑梦 VI 手册 · 品牌定位 · 璀璨童心，筑梦未来。"});
+// END TONGXIN DREAM DIRECTORY
+
+// BEGIN FUJIA BAYAREA DIRECTORY
+cases.illustration.projects.push({"slug":"fujia-bayarea","name":"富甲湾区","en":"Fujia Bay Area","type":"粤港澳文旅桌游与整体视觉设计","tags":["原创插画","文创策划","桌游设计"],"cover":"/assets/projects/fujia-bayarea/preview/01.webp","alt":"富甲湾区设计手册 · 整套展示 · 富甲湾区"});
+// END FUJIA BAYAREA DIRECTORY
+
+// BEGIN HENGLI MOONCAKE DIRECTORY
+cases.packaging.projects.push({"slug":"hengli-mooncake","name":"嫦娥“犇”月","en":"Hengli Mid-Autumn Gift Box","type":"横沥镇团委中秋月饼礼盒包装设计","cover":"/assets/projects/hengli-mooncake/preview/cover.webp","alt":"嫦娥“犇”月月饼礼盒原设计主画面，蓝色背景中完整呈现牛、圆月、月饼与花草插画。"});
+// END HENGLI MOONCAKE DIRECTORY
+
+// BEGIN COMPLETED PACKAGING PREVIEW DIRECTORY
+[
+  {
+    "slug": "aetheria",
+    "name": "Aetheria 栖云集",
+    "en": "Aetheria",
+    "type": "植萃无火香薰系列包装",
+    "cover": "/previews/aetheria-v1/originals/cover-original.png",
+    "alt": "Aetheria 栖云集 · 品牌视觉"
+  },
+  {
+    "slug": "huajianyi-tea",
+    "name": "花间逸 · 花茶三味",
+    "en": "HUAJIANYI",
+    "type": "三味花茶系列包装",
+    "cover": "/previews/huajianyi-tea-v1/preview/1.webp",
+    "alt": "花间逸 · 花茶三味"
+  },
+  {
+    "slug": "juxi-poetry",
+    "name": "巨喜 JU XI｜酿景成诗",
+    "en": "Bottled Poetry",
+    "type": "风味精酿啤酒包装设计",
+    "cover": "/previews/juxi-poetry-v1/manual/preview/01.webp",
+    "alt": "巨喜 JU XI「酿景成诗」包装设计：巨喜 JU XI｜酿景成诗"
+  }
+].forEach(project => {
+  if (!cases.packaging.projects.some(item => item.slug === project.slug)) cases.packaging.projects.push(project);
+});
+// END COMPLETED PACKAGING PREVIEW DIRECTORY

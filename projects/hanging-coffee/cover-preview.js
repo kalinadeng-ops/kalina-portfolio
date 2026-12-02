@@ -1,0 +1,1 @@
+(()=>{const image=document.querySelector('a[href*="/projects/hanging-coffee/"] .hall-project-image img');if(!image)return;image.src="/previews/coffee-manual-v2/preview/01.webp";image.removeAttribute('srcset');image.alt="Emotional Hanging Coffee｜情绪可以被看见";image.width=1920;image.height=1080;})();

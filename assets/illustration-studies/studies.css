@@ -1,0 +1,44 @@
+/* Drawing studies share the established gallery, with a quieter process exhibit. */
+body.illustration-study .illustration-process-gallery .curated-light { display: none; }
+body.illustration-study .illustration-process-gallery { padding-top: 32px; }
+body.illustration-study .coffee-information-label {
+  grid-template-columns: minmax(0, 1fr) minmax(60px, 30%);
+  column-gap: 14px;
+}
+body.illustration-study .coffee-information-label h3 {
+  min-width: 0;
+  max-width: none;
+  font-size: 17px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+body.illustration-study .coffee-information-label small { min-width: 0; overflow-wrap: anywhere; }
+@media (min-width: 761px) and (max-width: 1023px) {
+  body.illustration-study .coffee-information-inner { grid-template-columns: 1fr; }
+  body.illustration-study .coffee-information-row { padding: 24px 28px; transform: none; }
+  body.illustration-study .coffee-information-label { min-height: 0; margin-bottom: 14px; }
+  body.illustration-study .coffee-information-row p { font-size: 13px; }
+}
+@media (min-width: 1024px) {
+  body.illustration-study.project-exhibition[data-desktop-layout="depth"] .illustration-process-gallery .study-depth {
+    width: min(100%, 760px);
+  }
+  body.illustration-study.project-exhibition[data-desktop-layout="depth"] .illustration-process-gallery .depth-stage {
+    --depth-stage-height: 320px;
+    --depth-main-width: min(60cqw, calc(246px * var(--depth-current-ratio, 1.414)));
+    --depth-reveal: 72px;
+    height: var(--depth-stage-height);
+  }
+  body.illustration-study.project-exhibition[data-desktop-layout="depth"] .illustration-process-gallery .depth-card {
+    --depth-card-width: min(60cqw, calc(246px * var(--depth-ratio, 1.414)));
+    bottom: 42px;
+    left: 50%;
+  }
+  body.illustration-study.project-exhibition[data-desktop-layout="depth"] .illustration-process-gallery .depth-stage::before { left: 50%; bottom: 8px; }
+}
+@media (max-width: 1023px) {
+  body.illustration-study.project-exhibition[data-mobile-exhibit="album"] .illustration-process-gallery .mobile-album {
+    width: min(100%, 340px);
+  }
+  body.illustration-study.project-exhibition[data-mobile-exhibit="album"] .illustration-process-gallery .album-stage { aspect-ratio: 1.35; }
+}

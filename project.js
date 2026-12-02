@@ -518,6 +518,170 @@ const projects = {
   }
 };
 
+// BEGIN TONGXIN DREAM PROJECT
+projects['tongxin-dream'] = {
+  "title": "童心筑梦",
+  "english": "Brand Identity",
+  "category": "品牌设计",
+  "categoryKey": "branding",
+  "type": "儿童文创与亲子体验品牌视觉设计",
+  "cover": "/assets/projects/tongxin-dream/full/01.webp",
+  "coverAlt": "童心筑梦 VI 手册 · 品牌定位 · 璀璨童心，筑梦未来。",
+  "coverDetails": {
+    "width": 1920,
+    "height": 1080,
+    "preview": "/assets/projects/tongxin-dream/preview/01.webp",
+    "thumb": "/assets/projects/tongxin-dream/thumb/01.webp"
+  },
+  "next": "probiotic-lozenges",
+  "nextName": "Probiotic Lozenges",
+  "exhibit": {
+    "heading": "儿童文创与亲子体验品牌视觉设计",
+    "note": "让童心，在每一次探索中生长。",
+    "number": "06",
+    "discipline": "BRAND IDENTITY",
+    "coverCaption": "璀璨童心，筑梦未来。",
+    "noFilm": true,
+    "film": null,
+    "labels": [
+      [
+        "标志概念",
+        "Logo Concept"
+      ],
+      [
+        "识别系统",
+        "Visual Identity"
+      ],
+      [
+        "跨媒介应用",
+        "Identity in Use"
+      ]
+    ],
+    "info": [
+      "将城堡轮廓与笑脸、掌印组合为亲和的标志形象，把探索、陪伴和动手创造融入视觉表达。稳定的建筑轮廓与轻松的表情相互补充，让品牌既有清晰的记忆点，也保留儿童自由想象的空间。",
+      "保留原有四色字标，并以烟花图形串联系列画面。珊瑚粉、湖蓝、橙黄与天蓝形成鲜明的色彩节奏，通过统一的图文组合和留白规则，在不同画幅中兼顾童趣与信息清晰度。",
+      "将标志、字标和烟花元素延展至文具、礼品与亲子空间，根据观看距离和使用方式调整图形比例及信息层级。以连续的色彩与图形线索连接日常用品和现场体验，使不同触点保持统一识别。"
+    ],
+    "intro": {
+      "brand": "童心筑梦",
+      "task": "为儿童文创与亲子体验建立统一品牌识别，将标志、文具礼品和空间触点组织为连续的品牌体验。",
+      "style": "拟人城堡、童趣字标、珊瑚粉／湖蓝／橙黄／天蓝"
+    }
+  }
+};
+// END TONGXIN DREAM PROJECT
+
+// BEGIN FUJIA BAYAREA PROJECT
+projects['fujia-bayarea'] = {
+  "title": "富甲湾区",
+  "english": "Fujia Bay Area",
+  "category": "插画设计",
+  "categoryKey": "illustration",
+  "type": "粤港澳文旅桌游与整体视觉设计",
+  "tags": [
+    "原创插画",
+    "文创策划",
+    "桌游设计"
+  ],
+  "cover": "/assets/projects/fujia-bayarea/full/01.webp",
+  "coverAlt": "富甲湾区设计手册 · 整套展示 · 富甲湾区",
+  "coverDetails": {
+    "width": 1920,
+    "height": 1080,
+    "preview": "/assets/projects/fujia-bayarea/preview/01.webp",
+    "thumb": "/assets/projects/fujia-bayarea/thumb/01.webp"
+  },
+  "next": "heritage-food",
+  "nextName": "一味一传 · 非遗美食插画",
+  "exhibit": {
+    "heading": "粤港澳文旅桌游与整体视觉设计",
+    "note": "2023 毕业设计｜文旅桌游 · 插画系统 · 包装设计",
+    "number": "09",
+    "discipline": "ILLUSTRATION",
+    "coverCaption": "富甲湾区",
+    "noFilm": true,
+    "film": null,
+    "labels": [
+      [
+        "把城市串成可探索的地图",
+        "A Playable Bay Area"
+      ],
+      [
+        "让文化内容参与游戏",
+        "Culture in Play"
+      ],
+      [
+        "让整套产品讲同一个故事",
+        "One Connected Visual System"
+      ]
+    ],
+    "info": [
+      "以湾区地图为基础组织 11 座城市，将地标与文化遗产景点转化为可辨认的建筑节点，并以路径连接移动、解锁和贸易区域。城市卡进一步放大各地的景观特色，让地图承担行动指引，也为每一次停留建立具体的文化印象。",
+      "把地方美食转化为可交易的商品，以城市物价变化和四格货仓构成行商取舍；非遗卡、文化问答与粤语事件穿插其中。四款粤剧脸谱成为玩家角色，使建筑、饮食、语言与戏曲分别进入游戏行动，形成有层次的文化体验。",
+      "从城市全景中提取建筑、海浪、飞鹤与装饰纹样，以不同色彩和版式区分卡牌功能，同时延续至纸币、说明书与礼盒。双面导览折页把城市画面和路线信息对应起来，将桌面上的探索延伸为现实游览的查阅入口。"
+    ],
+    "intro": {
+      "brand": "富甲湾区",
+      "task": "以粤港澳大湾区文化遗产游径为内容基础，设计结合行商玩法与文化导览的桌游产品，统筹棋盘、卡牌、角色、包装及导览折页的整体视觉。",
+      "style": "新国风插画、湾区城市景观、蓝绿海湾色系、暖色建筑与金色装饰纹样。"
+    }
+  }
+};
+// END FUJIA BAYAREA PROJECT
+
+// BEGIN HENGLI MOONCAKE PROJECT
+projects['hengli-mooncake'] = {
+  "title": "嫦娥“犇”月",
+  "english": "Hengli Mid-Autumn Gift Box",
+  "category": "包装设计",
+  "categoryKey": "packaging",
+  "type": "横沥镇团委中秋月饼礼盒包装设计",
+  "cover": "/assets/projects/hengli-mooncake/full/cover.webp",
+  "coverAlt": "嫦娥“犇”月月饼礼盒原设计主画面，蓝色背景中完整呈现牛、圆月、月饼与花草插画。",
+  "coverDetails": {
+    "width": 1920,
+    "height": 1080,
+    "preview": "/assets/projects/hengli-mooncake/preview/cover.webp",
+    "thumb": "/assets/projects/hengli-mooncake/thumb/cover.webp"
+  },
+  "next": "hanging-coffee",
+  "nextName": "Emotional Hanging Coffee",
+  "exhibit": {
+    "heading": "横沥镇团委 · 中秋月饼礼盒包装设计",
+    "note": "把横沥的中秋心意，装进礼盒。",
+    "number": "08",
+    "discipline": "PACKAGING DESIGN",
+    "coverCaption": "包装主画面",
+    "noFilm": true,
+    "film": null,
+    "intro": {
+      "brand": "嫦娥“犇”月",
+      "task": "为横沥镇团委设计中秋月饼礼盒包装，将其 IP 吉祥物“犇犇”融入节日主题，形成具有地方辨识度的礼赠形象。",
+      "style": "月蓝与暖黄配色、卡通 IP 叙事、圆形月景构图、云纹与花草装饰。"
+    },
+    "labels": [
+      [
+        "犇犇的奔月故事",
+        "IP Story"
+      ],
+      [
+        "圆景构图层级",
+        "Composition"
+      ],
+      [
+        "节日配色与礼赠",
+        "Colour"
+      ]
+    ],
+    "info": [
+      "以“嫦娥奔月”为叙事线索，将“奔”替换为吉祥物名字中的“犇”，让横沥镇团委 IP 吉祥物“犇犇”成为奔向月亮的主角。通过名称谐音与角色演绎，把熟悉的中秋典故转化为犇犇的节日故事，建立主题与吉祥物之间的记忆关联。",
+      "盒面以圆形月景收拢插画：圆月位于上方，犇犇的腾跃姿态与飘带引导视线，月饼和花草在下方承接画面。右侧竖向标题与插画分区，先识别主题，再阅读合作名称；云纹和星点延伸至外围，让装饰与主体保持层次。",
+      "以月蓝铺陈夜空，用暖黄圆月、橙色角色与米黄色文字建立冷暖对比。在中秋赠礼与团聚分享的场景中，卡通角色传达亲近感，完整的月景表达节日仪式感；盒侧延续蓝底与浅色文字，使正面陈列和手持赠礼时都能保持统一识别。"
+    ]
+  }
+};
+// END HENGLI MOONCAKE PROJECT
+
 const key = document.body.dataset.project;
 const project = projects[key];
 const root = document.getElementById('project-root');

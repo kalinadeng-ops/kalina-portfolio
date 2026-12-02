@@ -1,0 +1,2 @@
+/* Only the new all-landscape VI booklet; shared website styling is unchanged. */
+body.gallery-curated-page[data-project="tongxin-dream"][data-mobile-exhibit="album"] .album-stage { aspect-ratio: 3 / 2; }

@@ -120,3 +120,1355 @@ window.KALINA_PROJECT_GALLERY['hulu-xiaozao'] = [
     ]
   }
 ];
+
+// BEGIN TONGXIN DREAM GALLERY
+window.KALINA_PROJECT_GALLERY['tongxin-dream'] = [
+  {
+    "title": "品牌视觉识别手册",
+    "items": [
+      {
+        "src": "/assets/projects/tongxin-dream/full/02.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/02.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/02.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "让孩子愿意参与，让家长轻松陪伴",
+        "alt": "童心筑梦 VI 手册 · 品牌定位 · 让孩子愿意参与，让家长轻松陪伴"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/03.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/03.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/03.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "把想象变成可参与的体验",
+        "alt": "童心筑梦 VI 手册 · 品牌定位 · 把想象变成可参与的体验"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/04.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/04.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/04.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "把“筑梦”画成一座会微笑的城堡",
+        "alt": "童心筑梦 VI 手册 · 基础规范 · 把“筑梦”画成一座会微笑的城堡"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/05.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/05.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/05.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "标志标准制图",
+        "alt": "童心筑梦 VI 手册 · 基础规范 · 标志标准制图"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/06.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/06.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/06.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "用同一个标志，适应不同的版面",
+        "alt": "童心筑梦 VI 手册 · 基础规范 · 用同一个标志，适应不同的版面"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/07.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/07.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/07.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "为标志留出呼吸的空间",
+        "alt": "童心筑梦 VI 手册 · 基础规范 · 为标志留出呼吸的空间"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/08.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/08.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/08.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "四色共同组成童趣的语气",
+        "alt": "童心筑梦 VI 手册 · 基础规范 · 四色共同组成童趣的语气"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/09.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/09.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/09.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "字标负责个性，信息负责清晰",
+        "alt": "童心筑梦 VI 手册 · 基础规范 · 字标负责个性，信息负责清晰"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/10.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/10.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/10.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "主题海报：让快乐先被看见",
+        "alt": "童心筑梦 VI 手册 · 文创应用 · 主题海报：让快乐先被看见"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/11.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/11.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/11.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "把品牌带进每一次记录",
+        "alt": "童心筑梦 VI 手册 · 文创应用 · 把品牌带进每一次记录"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/12.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/12.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/12.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "让一次相遇，留下可以收藏的记忆",
+        "alt": "童心筑梦 VI 手册 · 文创应用 · 让一次相遇，留下可以收藏的记忆"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/13.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/13.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/13.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "用一封信，延续共同创作的故事",
+        "alt": "童心筑梦 VI 手册 · 文创应用 · 用一封信，延续共同创作的故事"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/14.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/14.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/14.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "把童趣穿在身上，带在路上",
+        "alt": "童心筑梦 VI 手册 · 文创应用 · 把童趣穿在身上，带在路上"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/15.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/15.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/15.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "从活动现场，走进日常陪伴",
+        "alt": "童心筑梦 VI 手册 · 文创应用 · 从活动现场，走进日常陪伴"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/16.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/16.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/16.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "将品牌识别延伸到建筑界面",
+        "alt": "童心筑梦 VI 手册 · 体验空间 · 将品牌识别延伸到建筑界面"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/17.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/17.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/17.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "远处看见主题，近处读懂品牌",
+        "alt": "童心筑梦 VI 手册 · 体验空间 · 远处看见主题，近处读懂品牌"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/18.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/18.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/18.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "让城堡成为可以一起完成的作品",
+        "alt": "童心筑梦 VI 手册 · 体验空间 · 让城堡成为可以一起完成的作品"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/19.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/19.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/19.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "让产品、空间与品牌讲同一个故事",
+        "alt": "童心筑梦 VI 手册 · 体验空间 · 让产品、空间与品牌讲同一个故事"
+      },
+      {
+        "src": "/assets/projects/tongxin-dream/full/20.webp",
+        "preview": "/assets/projects/tongxin-dream/preview/20.webp",
+        "thumb": "/assets/projects/tongxin-dream/thumb/20.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "统一的，是每一次相遇的感受",
+        "alt": "童心筑梦 VI 手册 · 体验空间 · 统一的，是每一次相遇的感受"
+      }
+    ]
+  }
+];
+// END TONGXIN DREAM GALLERY
+
+// BEGIN FUJIA BAYAREA GALLERY
+window.KALINA_PROJECT_GALLERY['fujia-bayarea'] = [
+  {
+    "title": "整套成品",
+    "exhibitGroup": "overview",
+    "isArchive": false,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/02.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/02.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/02.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "整套组合",
+        "alt": "富甲湾区设计手册 · 整套展示 · 整套组合"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/03.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/03.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/03.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "游戏组件总览",
+        "alt": "富甲湾区设计手册 · 整套展示 · 游戏组件总览"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/04.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/04.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/04.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "桌游体验全景",
+        "alt": "富甲湾区设计手册 · 体验全景 · 桌游体验全景"
+      }
+    ]
+  },
+  {
+    "title": "创意与玩法",
+    "exhibitGroup": "concept",
+    "isArchive": false,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/05.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/05.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/05.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "文化导览的游戏化",
+        "alt": "富甲湾区设计手册 · 设计构思 · 文化导览的游戏化"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/06.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/06.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/06.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "行商体验结构",
+        "alt": "富甲湾区设计手册 · 玩法与信息 · 行商体验结构"
+      }
+    ]
+  },
+  {
+    "title": "城市与非遗插画",
+    "exhibitGroup": "illustration",
+    "isArchive": false,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/07.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/07.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/07.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "城市卡组合",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 城市卡组合"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/08.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/08.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/08.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "城市地标与识别",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 城市地标与识别"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/09.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/09.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/09.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "非遗卡细节",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 非遗卡细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/10.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/10.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/10.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "非遗卡版式",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 非遗卡版式"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/11.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/11.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/11.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "美食插画系统",
+        "alt": "富甲湾区设计手册 · 贸易系统 · 美食插画系统"
+      }
+    ]
+  },
+  {
+    "title": "插画细节展示",
+    "exhibitGroup": "illustration-details",
+    "isArchive": false,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/12.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/12.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/12.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "广州建筑插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 广州建筑插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/13.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/13.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/13.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "东莞城景插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 东莞城景插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/14.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/14.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/14.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "深圳城景层次插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 深圳城景层次插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/15.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/15.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/15.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "惠州门楼插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 惠州门楼插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/16.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/16.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/16.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "肇庆牌楼装饰插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 肇庆牌楼装饰插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/17.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/17.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/17.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "珠海海浪纹样插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 珠海海浪纹样插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/18.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/18.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/18.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "佛山屋檐纹样插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 佛山屋檐纹样插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/19.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/19.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/19.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "澳门建筑与莲花插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 澳门建筑与莲花插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/20.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/20.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/20.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "香港街景插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 香港街景插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/21.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/21.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/21.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "江门碉楼山水插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 江门碉楼山水插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/22.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/22.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/22.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "中山建筑装饰插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 中山建筑装饰插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/23.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/23.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/23.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "醒狮插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 醒狮插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/24.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/24.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/24.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "粤剧插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 粤剧插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/25.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/25.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/25.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "岭南古琴插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 岭南古琴插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/26.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/26.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/26.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "木刻年画插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 木刻年画插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/27.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/27.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/27.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "广东剪纸插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 广东剪纸插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/28.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/28.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/28.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "广式宫灯插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 广式宫灯插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/29.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/29.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/29.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "赛龙舟插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 赛龙舟插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/30.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/30.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/30.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "饮早茶插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 饮早茶插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/31.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/31.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/31.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "广东凉茶插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 广东凉茶插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/32.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/32.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/32.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "杏仁饼插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 杏仁饼插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/33.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/33.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/33.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "裹蒸粽插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 裹蒸粽插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/34.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/34.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/34.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "云片糕插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 云片糕插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/35.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/35.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/35.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "横琴生蚝插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 横琴生蚝插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/36.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/36.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/36.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "九江煎堆插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 九江煎堆插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/37.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/37.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/37.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "盆菜插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 盆菜插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/38.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/38.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/38.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "钵仔糕插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 钵仔糕插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/39.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/39.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/39.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "鸡仔饼插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 鸡仔饼插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/40.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/40.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/40.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "烧腊插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 烧腊插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/41.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/41.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/41.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "麻陂肉丸插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 麻陂肉丸插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/42.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/42.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/42.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "牛油糕插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 牛油糕插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/43.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/43.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/43.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "湾区建筑层次插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 湾区建筑层次插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/44.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/44.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/44.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "湾区街景与装饰插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 湾区街景与装饰插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/45.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/45.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/45.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "棋盘建筑群插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 棋盘建筑群插画细节"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/46.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/46.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/46.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "棋盘海湾桥梁插画细节",
+        "alt": "富甲湾区设计手册 · 插画细节展示 · 棋盘海湾桥梁插画细节"
+      }
+    ]
+  },
+  {
+    "title": "游戏组件设计",
+    "exhibitGroup": "components",
+    "isArchive": false,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/47.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/47.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/47.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "湾区棋盘设计",
+        "alt": "富甲湾区设计手册 · 棋盘与角色 · 湾区棋盘设计"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/48.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/48.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/48.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "棋盘应用",
+        "alt": "富甲湾区设计手册 · 棋盘与角色 · 棋盘应用"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/49.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/49.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/49.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "粤剧脸谱角色",
+        "alt": "富甲湾区设计手册 · 棋盘与角色 · 粤剧脸谱角色"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/50.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/50.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/50.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "脸谱立牌",
+        "alt": "富甲湾区设计手册 · 棋盘与角色 · 脸谱立牌"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/51.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/51.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/51.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "资源管理组件",
+        "alt": "富甲湾区设计手册 · 贸易系统 · 资源管理组件"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/52.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/52.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/52.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易商品卡",
+        "alt": "富甲湾区设计手册 · 贸易系统 · 贸易商品卡"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/53.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/53.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/53.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "商品与物价识别",
+        "alt": "富甲湾区设计手册 · 贸易系统 · 商品与物价识别"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/54.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/54.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/54.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "四格货仓",
+        "alt": "富甲湾区设计手册 · 贸易系统 · 四格货仓"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/55.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/55.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/55.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "钱币与牌背",
+        "alt": "富甲湾区设计手册 · 互动与识别 · 钱币与牌背"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/56.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/56.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/56.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "四色牌背系统",
+        "alt": "富甲湾区设计手册 · 互动与识别 · 四色牌背系统"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/57.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/57.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/57.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡与运气卡",
+        "alt": "富甲湾区设计手册 · 互动与识别 · 互动卡与运气卡"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/58.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/58.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/58.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "问答与粤语事件",
+        "alt": "富甲湾区设计手册 · 互动与识别 · 问答与粤语事件"
+      }
+    ]
+  },
+  {
+    "title": "包装设计",
+    "exhibitGroup": "packaging",
+    "isArchive": false,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/59.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/59.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/59.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "包装与组件",
+        "alt": "富甲湾区设计手册 · 包装与导览 · 包装与组件"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/60.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/60.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/60.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "盒体与棋盘",
+        "alt": "富甲湾区设计手册 · 包装与导览 · 盒体与棋盘"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/61.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/61.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/61.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "包装视觉设计",
+        "alt": "富甲湾区设计手册 · 包装与导览 · 包装视觉设计"
+      }
+    ]
+  },
+  {
+    "title": "导览与说明书",
+    "exhibitGroup": "guide",
+    "isArchive": false,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/62.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/62.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/62.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "导览与游戏说明",
+        "alt": "富甲湾区设计手册 · 包装与导览 · 导览与游戏说明"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/63.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/63.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/63.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "导览印刷物组合",
+        "alt": "富甲湾区设计手册 · 包装与导览 · 导览印刷物组合"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/64.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/64.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/64.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "湾区全景导览",
+        "alt": "富甲湾区设计手册 · 包装与导览 · 湾区全景导览"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/65.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/65.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/65.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "文化游径编排",
+        "alt": "富甲湾区设计手册 · 包装与导览 · 文化游径编排"
+      }
+    ]
+  },
+  {
+    "title": "城市卡完整图录",
+    "exhibitGroup": "city-archive",
+    "isArchive": true,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/66.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/66.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/66.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "城市卡设计 · 01",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 城市卡设计 · 01"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/67.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/67.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/67.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "城市卡设计 · 02",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 城市卡设计 · 02"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/68.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/68.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/68.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "城市卡设计 · 03",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 城市卡设计 · 03"
+      }
+    ]
+  },
+  {
+    "title": "非遗卡完整图录",
+    "exhibitGroup": "heritage-archive",
+    "isArchive": true,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/69.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/69.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/69.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "非遗卡设计 · 01",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 非遗卡设计 · 01"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/70.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/70.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/70.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "非遗卡设计 · 02",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 非遗卡设计 · 02"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/71.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/71.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/71.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "非遗卡设计 · 03",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 非遗卡设计 · 03"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/72.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/72.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/72.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "非遗卡设计 · 04",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 非遗卡设计 · 04"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/73.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/73.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/73.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "非遗卡设计 · 05",
+        "alt": "富甲湾区设计手册 · 城市与非遗 · 非遗卡设计 · 05"
+      }
+    ]
+  },
+  {
+    "title": "贸易卡完整图录",
+    "exhibitGroup": "trade-archive",
+    "isArchive": true,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/74.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/74.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/74.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 01",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 01"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/75.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/75.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/75.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 02",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 02"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/76.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/76.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/76.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 03",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 03"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/77.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/77.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/77.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 04",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 04"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/78.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/78.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/78.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 05",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 05"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/79.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/79.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/79.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 06",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 06"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/80.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/80.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/80.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 07",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 07"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/81.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/81.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/81.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 08",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 08"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/82.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/82.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/82.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 09",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 09"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/83.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/83.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/83.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 10",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 10"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/84.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/84.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/84.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "贸易卡图录 · 11",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 贸易卡图录 · 11"
+      }
+    ]
+  },
+  {
+    "title": "互动卡完整图录",
+    "exhibitGroup": "question-archive",
+    "isArchive": true,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/85.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/85.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/85.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 01",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 01"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/86.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/86.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/86.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 02",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 02"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/87.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/87.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/87.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 03",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 03"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/88.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/88.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/88.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 04",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 04"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/89.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/89.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/89.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 05",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 05"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/90.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/90.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/90.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 06",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 06"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/91.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/91.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/91.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 07",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 07"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/92.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/92.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/92.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 08",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 08"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/93.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/93.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/93.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 09",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 09"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/94.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/94.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/94.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 10",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 10"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/95.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/95.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/95.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 11",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 11"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/96.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/96.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/96.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 12",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 12"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/97.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/97.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/97.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 13",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 13"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/98.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/98.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/98.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "互动卡图录 · 14",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 互动卡图录 · 14"
+      }
+    ]
+  },
+  {
+    "title": "运气卡完整图录",
+    "exhibitGroup": "chance-archive",
+    "isArchive": true,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/99.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/99.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/99.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "运气卡图录 · 01",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 运气卡图录 · 01"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/100.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/100.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/100.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "运气卡图录 · 02",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 运气卡图录 · 02"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/101.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/101.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/101.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "运气卡图录 · 03",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 运气卡图录 · 03"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/102.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/102.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/102.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "运气卡图录 · 04",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 运气卡图录 · 04"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/103.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/103.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/103.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "运气卡图录 · 05",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 运气卡图录 · 05"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/104.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/104.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/104.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "运气卡图录 · 06",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 运气卡图录 · 06"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/105.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/105.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/105.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "运气卡图录 · 07",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 运气卡图录 · 07"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/106.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/106.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/106.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "运气卡图录 · 08",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 运气卡图录 · 08"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/107.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/107.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/107.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "运气卡图录 · 09",
+        "alt": "富甲湾区设计手册 · 卡牌全览 · 运气卡图录 · 09"
+      }
+    ]
+  },
+  {
+    "title": "包装结构图录",
+    "exhibitGroup": "structure-archive",
+    "isArchive": true,
+    "isClosing": false,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/108.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/108.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/108.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "包装印刷展开",
+        "alt": "富甲湾区设计手册 · 结构全览 · 包装印刷展开"
+      },
+      {
+        "src": "/assets/projects/fujia-bayarea/full/109.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/109.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/109.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "包装结构刀线",
+        "alt": "富甲湾区设计手册 · 结构全览 · 包装结构刀线"
+      }
+    ]
+  },
+  {
+    "title": "结语",
+    "exhibitGroup": "closing",
+    "isArchive": false,
+    "isClosing": true,
+    "items": [
+      {
+        "src": "/assets/projects/fujia-bayarea/full/110.webp",
+        "preview": "/assets/projects/fujia-bayarea/preview/110.webp",
+        "thumb": "/assets/projects/fujia-bayarea/thumb/110.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": "一桌之间，遇见湾区。",
+        "alt": "富甲湾区设计手册 · 结语 · 一桌之间，遇见湾区。"
+      }
+    ]
+  }
+];
+// END FUJIA BAYAREA GALLERY
+
+// BEGIN HENGLI MOONCAKE GALLERY
+window.KALINA_PROJECT_GALLERY['hengli-mooncake'] = [
+  {
+    "title": "包装设计与场景展示",
+    "items": [
+      {
+        "src": "/assets/projects/hengli-mooncake/full/hero-photo.webp",
+        "preview": "/assets/projects/hengli-mooncake/preview/hero-photo.webp",
+        "thumb": "/assets/projects/hengli-mooncake/thumb/hero-photo.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "嫦娥“犇”月蓝色月饼礼盒整盒展示，呈现顶面插画与盒身正面。",
+        "caption": "整盒展示"
+      },
+      {
+        "src": "/assets/projects/hengli-mooncake/full/tea-photo.webp",
+        "preview": "/assets/projects/hengli-mooncake/preview/tea-photo.webp",
+        "thumb": "/assets/projects/hengli-mooncake/thumb/tea-photo.webp",
+        "width": 1671,
+        "height": 941,
+        "alt": "嫦娥“犇”月蓝色月饼礼盒摆放在自然窗光下的茶席，旁有茶壶、茶杯与切开的月饼。",
+        "caption": "茶席场景"
+      },
+      {
+        "src": "/assets/projects/hengli-mooncake/full/gifting-photo.webp",
+        "preview": "/assets/projects/hengli-mooncake/preview/gifting-photo.webp",
+        "thumb": "/assets/projects/hengli-mooncake/thumb/gifting-photo.webp",
+        "width": 1671,
+        "height": 941,
+        "alt": "双手托起嫦娥“犇”月蓝色月饼礼盒，暖色灯光背景中的节日礼赠展示。",
+        "caption": "节日礼赠"
+      },
+      {
+        "src": "/assets/projects/hengli-mooncake/full/display-photo.webp",
+        "preview": "/assets/projects/hengli-mooncake/preview/display-photo.webp",
+        "thumb": "/assets/projects/hengli-mooncake/thumb/display-photo.webp",
+        "width": 1671,
+        "height": 941,
+        "alt": "嫦娥“犇”月礼盒以立放与平放组合陈列，展示主画面、盒身侧面与整体视觉。",
+        "caption": "组合陈列"
+      },
+      {
+        "src": "/assets/projects/hengli-mooncake/full/top-photo.webp",
+        "preview": "/assets/projects/hengli-mooncake/preview/top-photo.webp",
+        "thumb": "/assets/projects/hengli-mooncake/thumb/top-photo.webp",
+        "width": 1675,
+        "height": 939,
+        "alt": "从上方俯视嫦娥“犇”月月饼礼盒，完整观察顶面插画与文字编排。",
+        "caption": "俯视展示"
+      },
+      {
+        "src": "/assets/projects/hengli-mooncake/full/detail-photo.webp",
+        "preview": "/assets/projects/hengli-mooncake/preview/detail-photo.webp",
+        "thumb": "/assets/projects/hengli-mooncake/thumb/detail-photo.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "嫦娥“犇”月礼盒顶面插画近景，展示牛、圆月、月饼、花草和蓝色纹样细节。",
+        "caption": "插画近景"
+      },
+      {
+        "src": "/assets/projects/hengli-mooncake/full/dieline.webp",
+        "preview": "/assets/projects/hengli-mooncake/preview/dieline.webp",
+        "thumb": "/assets/projects/hengli-mooncake/thumb/dieline.webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "按原稿比例整理的嫦娥“犇”月盒盖展开与线位，虚线为推定折位、实际尺寸待核实，并非匹配当前效果图的完整成品结构。",
+        "caption": "盒盖展开与线位"
+      }
+    ]
+  }
+];
+// END HENGLI MOONCAKE GALLERY

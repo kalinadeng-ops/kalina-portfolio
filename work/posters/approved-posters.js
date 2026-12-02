@@ -117,3 +117,7 @@
   const existing = new Set(projects.map(project => project.slug));
   projects.push(...additions.filter(project => !existing.has(project.slug)));
 })();
+
+// BEGIN BEYOND STARS PREVIEW
+(() => { if (!cases.posters.projects.some(project => project.slug === 'poster-beyond-stars')) cases.posters.projects.push({"slug":"poster-beyond-stars","name":"星空之上，还有远方","en":"Beyond the Stars","type":"中国航天日 · 主题海报","cover":"/assets/projects/poster-beyond-stars/thumb/001.webp","alt":"星空之上，还有远方：中国航天日海报，以深蓝星空、月球与航天器呈现航天探索主题。"}); })();
+// END BEYOND STARS PREVIEW
