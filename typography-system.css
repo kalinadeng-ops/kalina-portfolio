@@ -1,0 +1,138 @@
+/* Shared type scale: keep the site's editorial hierarchy while making equivalent roles consistent. */
+:root {
+  --type-display: clamp(24px, 2.35vw, 32px);
+  --type-section: clamp(21px, 2vw, 28px);
+  --type-subsection: clamp(17px, 1.45vw, 21px);
+  --type-body: 14px;
+  --type-small: 12px;
+  --type-label: 10px;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--sans, "Kalina Sans", "Noto Sans SC", "Microsoft YaHei", sans-serif);
+}
+
+body {
+  font-weight: var(--weight-regular);
+}
+
+/* Project titles have one scale across packaging, branding, illustration and poster pages. */
+body.project-page #project-root h1 {
+  font-size: var(--type-display) !important;
+  font-weight: var(--weight-semibold) !important;
+  line-height: 1.28 !important;
+  letter-spacing: -0.025em !important;
+}
+
+body.project-page #project-root :is(
+  .project-gallery-heading h2,
+  .coffee-title-stack h2,
+  .project-information h2,
+  .packaging-overview h2,
+  .manual-archives-heading h2
+) {
+  font-size: var(--type-section) !important;
+  font-weight: var(--weight-semibold) !important;
+  line-height: 1.38 !important;
+  letter-spacing: -0.018em !important;
+}
+
+body.project-page #project-root :is(
+  .project-gallery-group-heading h3,
+  .coffee-information-label h3,
+  .manual-archive-title
+) {
+  font-size: var(--type-subsection) !important;
+  font-weight: var(--weight-semibold) !important;
+  line-height: 1.45 !important;
+}
+
+body.project-page #project-root :is(.project-subtitle, .coffee-top .project-subtitle) {
+  font-size: 15px !important;
+  font-weight: var(--weight-medium) !important;
+  line-height: 1.65 !important;
+}
+
+body.project-page #project-root :is(
+  .project-information p,
+  .coffee-information-row p,
+  .packaging-overview dd,
+  .project-gallery-heading p
+) {
+  font-size: var(--type-body) !important;
+  font-weight: var(--weight-regular) !important;
+  line-height: 1.85 !important;
+}
+
+/* Category headings and project names share the same reading rhythm in every hall. */
+body.category-exhibit .hall-intro h1,
+body[data-case] .case-gallery-copy h1 {
+  font-size: clamp(28px, 3vw, 36px) !important;
+  font-weight: var(--weight-semibold) !important;
+  line-height: 1.3 !important;
+}
+
+body.category-exhibit .hall-tagline {
+  font-size: 15px !important;
+  font-weight: var(--weight-regular) !important;
+}
+
+body.category-exhibit .hall-section-heading h2,
+body[data-case] .category-collection-heading h2 {
+  font-size: var(--type-section) !important;
+  font-weight: var(--weight-semibold) !important;
+  line-height: 1.4 !important;
+}
+
+body.category-exhibit .hall-project h3 {
+  font-size: 17px !important;
+  font-weight: var(--weight-semibold) !important;
+  line-height: 1.45 !important;
+}
+
+/* The resume uses the same heading weight steps and stable body size. */
+body.resume-page .resume-hero h1 {
+  font-size: clamp(32px, 3vw, 38px) !important;
+  font-weight: var(--weight-semibold) !important;
+}
+
+body.resume-page .resume-section-heading h2 {
+  font-size: 22px !important;
+  font-weight: var(--weight-semibold) !important;
+}
+
+body.resume-page :is(.resume-entry h3, .resume-school h3, .resume-skill h3) {
+  font-weight: var(--weight-semibold) !important;
+}
+
+body.resume-page :is(.resume-entry p, .resume-entry li, .resume-school > p:not(.resume-date-inline), .resume-skill p) {
+  font-size: 13px !important;
+  font-weight: var(--weight-regular) !important;
+  line-height: 1.8 !important;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --type-display: clamp(22px, 5.4vw, 28px);
+    --type-section: 21px;
+    --type-subsection: 17px;
+  }
+
+  body.category-exhibit .hall-intro h1,
+  body[data-case] .case-gallery-copy h1 {
+    font-size: clamp(26px, 6vw, 32px) !important;
+  }
+}
