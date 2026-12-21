@@ -28,7 +28,7 @@
  .study-active-count strong{color:#3d5c80;font-size:15px;font-weight:600}
  .study-main-hint{text-align:center;font-size:10px;line-height:1.7;margin:0;color:#8295ae;letter-spacing:.02em}
  .study-index-rail{min-width:0;position:relative;border:0;padding-left:10px}
- .study-index-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 16px;color:#6983a1;font-size:12px;font-weight:450;line-height:1.5}
+ .study-index-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 16px;color:#6983a1;font-size:12px;font-weight:400;line-height:1.5}
  .study-index-heading small{font-size:8px;font-weight:400;letter-spacing:.09em;color:#93a3b9}
  .study-index-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
  .study-index-thumb{appearance:none;display:grid;grid-template-columns:20px 54px minmax(0,1fr) 6px;align-items:center;column-gap:12px;min-width:0;min-height:44px;margin:0;padding:6px 10px;border:0;border-radius:10px;background:transparent;font:inherit;color:#7b8fa9;cursor:pointer;text-align:left;box-shadow:none;transition:background .18s,color .18s}

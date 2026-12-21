@@ -55,6 +55,7 @@
       const menu = tools.querySelector('.reader-scale-menu');
       const choices = [...menu.querySelectorAll('[role="option"]')];
       const touchDevice = matchMedia('(any-pointer: coarse)');
+      const maxScale = steps[steps.length - 1];
       let scale = 1, panX = 0, panY = 0, fitWidth = 0, fitHeight = 0;
       let frame = 0, gesture = null, suppressClickUntil = 0, lastHelp = '';
       const points = new Map();
@@ -77,12 +78,20 @@
         reader.style.setProperty('--image-pan-y', panY + 'px');
         reader.style.setProperty('--image-fit-width', fitWidth + 'px');
         reader.style.setProperty('--image-fit-height', fitHeight + 'px');
+        // Paint the decoded source at the requested size. Scaling a fitted
+        // compositor layer makes fine text and artwork look soft when zoomed.
+        reader.style.setProperty('--image-render-width', fitWidth * scale + 'px');
+        reader.style.setProperty('--image-render-height', fitHeight * scale + 'px');
         value.textContent = Math.round(scale * 100) + '%';
         trigger.setAttribute('aria-label', '缩放比例：' + value.textContent + (zoomed ? '' : '，适应屏幕'));
         minus.disabled = !zoomed;
         fit.disabled = !zoomed;
-        plus.disabled = scale >= 3.999;
-        choices.forEach(button => button.setAttribute('aria-selected', String(Math.abs(Number(button.dataset.scale) - scale) < .005)));
+        plus.disabled = scale >= maxScale - .005;
+        plus.title = plus.disabled ? '已到最大放大比例' : '放大图片';
+        choices.forEach(button => {
+          button.disabled = Number(button.dataset.scale) > maxScale + .005;
+          button.setAttribute('aria-selected', String(Math.abs(Number(button.dataset.scale) - scale) < .005));
+        });
         const baseHint = touchDevice.matches ? '双指捏合缩放' : '选择比例或双击放大';
         const navigationHint = onStep ? (touchDevice.matches ? ' · 左右滑动翻页' : ' · 方向键翻页') : '';
         const hint = zoomed
@@ -92,8 +101,8 @@
         viewport.setAttribute('aria-label', `作品图像，当前${Math.round(scale * 100)}%。${hint}`);
       }
       function measure() {
-        const width = Number(image.getAttribute('width')) || image.naturalWidth;
-        const height = Number(image.getAttribute('height')) || image.naturalHeight;
+        const width = image.naturalWidth || Number(image.getAttribute('width'));
+        const height = image.naturalHeight || Number(image.getAttribute('height'));
         if (!reader.open || !width || !height || !viewport.clientWidth || !viewport.clientHeight) return;
         const ratio = Math.min(Math.max(1, viewport.clientWidth - 16) / width, Math.max(1, viewport.clientHeight - 16) / height);
         fitWidth = width * ratio;
@@ -117,7 +126,7 @@
       }
       function setScale(next, anchor = { x: 0, y: 0 }) {
         measure();
-        const limited = clamp(next, 1, 4), ratio = limited / scale;
+        const limited = clamp(next, 1, maxScale), ratio = limited / scale;
         panX = anchor.x - (anchor.x - panX) * ratio;
         panY = anchor.y - (anchor.y - panY) * ratio;
         scale = limited;
@@ -125,7 +134,7 @@
       }
       function stepScale(direction) {
         const next = direction > 0 ? steps.find(n => n > scale + .005) : [...steps].reverse().find(n => n < scale - .005);
-        if (next) setScale(next);
+        if (next) setScale(direction > 0 ? Math.min(next, maxScale) : next);
         closeMenu();
       }
       function openMenu() {
@@ -179,7 +188,7 @@
           if (gesture.mode !== 'pinch') beginPinch();
           const [a, b] = [...points.values()];
           const mid = centerAt((a.x + b.x) / 2, (a.y + b.y) / 2);
-          scale = clamp(gesture.startScale * Math.hypot(a.x - b.x, a.y - b.y) / gesture.distance, 1, 4);
+          scale = clamp(gesture.startScale * Math.hypot(a.x - b.x, a.y - b.y) / gesture.distance, 1, maxScale);
           panX = mid.x - gesture.anchorX * scale; panY = mid.y - gesture.anchorY * scale;
           render(); return;
         }

@@ -12,12 +12,14 @@
 .reader-scale-option { display:flex; justify-content:space-between; align-items:center; width:100%; min-height:40px; border:0; border-radius:8px; background:none; padding:8px 12px; color:#526e8f; font:500 12px/1.4 system-ui,"PingFang SC","Microsoft YaHei",sans-serif; text-align:left; cursor:pointer; }
 .reader-scale-option small { font-size:10px; color:#8091a9; }
 .reader-scale-option[aria-selected="true"] { background:#dfebfa; color:#304f79; }
+.reader-scale-option:disabled { opacity:.38; cursor:not-allowed; }
 .reader-scale-option:hover { background:#e8eef9; }
+.reader-scale-option:disabled:hover { background:none; }
 .reader-scale-option:focus-visible,.reader-scale-trigger:focus-visible,.reader-scale-step:focus-visible { outline:2px solid #749dc8; outline-offset:-3px; border-radius:9px; }
 .has-image-zoom .reader-header { position:relative; z-index:5; }
 .has-image-zoom .reader-image-viewport { position:relative; overflow:hidden; touch-action:none; -webkit-user-select:none; user-select:none; }
 .art-reader.has-image-zoom .reader-artboard { position:absolute; inset:0; display:block; width:100%; height:100%; min-height:0; padding:0; margin:0; }
-.art-reader.has-image-zoom .reader-image { position:absolute; left:50%; top:50%; display:block; width:var(--image-fit-width,0px); height:var(--image-fit-height,0px); max-width:none; max-height:none; object-fit:contain; transform:translate(calc(-50% + var(--image-pan-x,0px)),calc(-50% + var(--image-pan-y,0px))) scale(var(--image-scale,1)); transform-origin:center; transition:none; cursor:zoom-in; }
+.art-reader.has-image-zoom .reader-image { position:absolute; left:50%; top:50%; display:block; width:var(--image-render-width,0px); height:var(--image-render-height,0px); max-width:none; max-height:none; object-fit:contain; transform:translate(calc(-50% + var(--image-pan-x,0px)),calc(-50% + var(--image-pan-y,0px))); transform-origin:center; transition:none; cursor:zoom-in; }
 .art-reader.has-image-zoom[data-zoomed="true"] .reader-image { cursor:grab; }
 .art-reader.has-image-zoom .is-panning .reader-image { cursor:grabbing; }
 .has-image-zoom .reader-help { font-size:10px; }

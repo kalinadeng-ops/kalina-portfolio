@@ -59,7 +59,7 @@
  :is(body.gallery-curated-page[data-mobile-exhibit="album"], .project-site-photos[data-field-layout="album"]) .album-stage-number {
   color:#506b8d;
   font-size:9px;
-  font-weight:550;
+  font-weight:500;
   font-variant-numeric:tabular-nums;
  }
  :is(body.gallery-curated-page[data-mobile-exhibit="album"], .project-site-photos[data-field-layout="album"]) .album-stage-meta svg {

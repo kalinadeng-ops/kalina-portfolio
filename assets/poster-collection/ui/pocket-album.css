@@ -59,7 +59,7 @@
  body.gallery-curated-page[data-mobile-exhibit="album"] .album-stage-number {
   color:#506b8d;
   font-size:9px;
-  font-weight:550;
+  font-weight:500;
   font-variant-numeric:tabular-nums;
  }
  body.gallery-curated-page[data-mobile-exhibit="album"] .album-stage-meta svg {

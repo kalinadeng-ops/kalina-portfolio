@@ -1,4 +1,4 @@
-/* Five exhibit labels share the poster card's proportions and internal alignment. */
+/* Exhibit labels share the poster card's proportions and internal alignment. */
 .gallery-home .inspiration-stage {
   --card-width: clamp(179px, 23vw, 304px);
   --card-height: calc(var(--card-width) / 1.92);
@@ -169,4 +169,38 @@
   .gallery-home .inspiration-stage .category-card .category-copy strong { font-size: clamp(16px, 4.5vw, 21px); }
   .gallery-home .inspiration-stage .category-card .category-copy p { font-size: clamp(8px, 2.45vw, 10px); }
   .gallery-home .inspiration-stage .category-card .category-meta { font-size: clamp(5.7px, 1.65vw, 7px); }
+}
+
+/* Six halls: a pair of labels above the character, with its moving area clear. */
+.gallery-home .hero-split .inspiration-stage:has(.category-ip-design) .category-posters {
+  left: calc(50% - var(--card-width) - 18px);
+}
+.gallery-home .hero-split .inspiration-stage .category-ip-design {
+  --base-angle: 3deg;
+  left: calc(50% + 18px);
+  right: auto;
+  top: var(--poster-top);
+  background: linear-gradient(135deg, #fff7fc, #f4d5ea 58%, #d5e6fb);
+  animation-delay: -3.5s;
+  animation-duration: 12s;
+}
+.gallery-home .inspiration-stage .category-ip-design .category-object {
+  --optical-scale: 1.08;
+}
+.category-ip-design .object-character img {
+  display: block;
+  width: 86px;
+  height: 86px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 3px #8d8eae26);
+}
+@media (max-width: 739px) {
+  .gallery-home .hero-split .inspiration-stage:has(.category-ip-design) .category-posters {
+    left: var(--card-side);
+  }
+  .gallery-home .hero-split .inspiration-stage .category-ip-design {
+    left: auto;
+    right: var(--card-side);
+    top: calc(var(--lower-row-top) + var(--card-height) + 45px);
+  }
 }

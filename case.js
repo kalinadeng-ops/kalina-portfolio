@@ -34,8 +34,10 @@ const cases = {
     evidence: ['活动背景与传播目标', '主视觉与各物料原稿', '现场照片与本人职责'],
     application: '海报、邀请物、指引、空间与数字传播物料',
     projects: [
+      { slug: 'dongguan-women-tech', name: '东莞市妇联女科技工作者活动', en: 'Women in Science & Technology', type: '活动视觉与物料设计', cover: '/assets/projects/dongguan-women-tech/preview/01.webp', alt: '东莞市妇联女科技工作者活动设计方案封面' },
+      { slug: 'houjie-three-down', name: '让非遗飞起来', en: 'Houjie Summer Community Practice', type: '厚街镇大学生三下乡活动视觉与物料设计', cover: '/assets/projects/houjie-three-down/preview/01.webp', alt: '让非遗飞起来活动设计方案封面' },
       { slug: 'songshanhu-qingma', name: '松山湖青马班', en: 'Event Visual Design', type: '活动视觉与物料设计', cover: '/assets/projects/songshanhu-qingma/001.webp', alt: '松山湖青马班活动视觉设计方案' },
-      { slug: 'graduation-exhibition-space', name: '毕业展主题空间设计', en: 'Exhibition Design', type: '主题展览空间设计', cover: "/assets/projects/graduation-exhibition-space/boards/preview/key-visual.webp", alt: "主题主视觉：毕业展竖版主海报" }
+      { slug: 'graduation-exhibition-space', name: '毕业展主题空间设计', en: 'Exhibition Design', type: '主题展览空间设计', cover: "/assets/projects/graduation-exhibition-space/boards/preview/cover-v2.webp", alt: "毕业展主题空间设计横版主视觉项目封面" }
     ]
   },
   illustration: {
@@ -51,7 +53,7 @@ const cases = {
       {"slug":"toward-a-greener-future","name":"向绿而生","en":"Toward a Greener Future","type":"能源转型主题插画与场景应用","cover":"/assets/projects/toward-a-greener-future/preview/original-illustration.webp","alt":"向绿而生原创插画，蓝绿色卷曲带状结构连接工业设施、光伏板、植物与水中生命，粉色花朵点缀其间"}]
   },
   posters: {
-    number: '05', name: '海报设计', en: 'Poster Design', next: 'packaging', nextName: '包装设计',
+    number: '05', name: '海报设计', en: 'Poster Design', next: 'ip-design', nextName: 'IP设计',
     intro: '一张画面，亮出灵感。',
     evidence: ['设计主题与传播目标', '高清海报原稿', '系列关系与应用照片'],
     application: '单张海报、系列编排、印刷与场景呈现',
@@ -66,6 +68,16 @@ const cases = {
       { slug: 'centenary-art-poster', name: "奋斗百年添华彩　续写时代新征程", en: "Commemorative Poster", type: "纪念主题海报", cover: '/assets/projects/centenary-art-poster/preview/001.webp', alt: "两列红色题字沿左边展开，右侧的日轮、青山和长城向下延伸至华表与殿宇，右上标注1921与2021。" }
     ]
   }
+};
+
+cases['ip-design'] = {
+  number: '06', name: 'IP设计', en: 'IP Design', next: 'packaging', nextName: '包装设计',
+  intro: '让想象，拥有鲜活的个性。',
+  evidence: ['角色构思与性格设定', '形象设计与延展体系', '角色故事与场景应用'],
+  application: '角色形象、表情动作、延展物料与场景应用',
+  projects: [
+    { slug: 'xiaojuaner', name: '小卷耳 · 东莞街巷手记', en: 'Little Curl', type: '城市文化IP形象与文创设计', cover: '/assets/projects/xiaojuaner/preview/01.webp', alt: '小卷耳东莞街巷手记封面，蓝色折纸角色抱着采访本，红色纸角与纸飞机呼应' }
+  ]
 };
 
 // BEGIN TONGXIN DREAM DIRECTORY

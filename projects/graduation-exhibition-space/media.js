@@ -1,6 +1,15 @@
 window.graduationSpaceMedia = {
   "plan": [
     {
+      "src": "/assets/projects/graduation-exhibition-space/cover-v2.webp",
+      "preview": "/assets/projects/graduation-exhibition-space/boards/preview/cover-v2.webp",
+      "thumb": "/assets/projects/graduation-exhibition-space/boards/thumb/cover-v2.webp",
+      "width": 2400,
+      "height": 1350,
+      "label": "项目封面",
+      "alt": "毕业展主题空间设计项目封面，以美美与共、虚实相生横版主视觉海报呈现"
+    },
+    {
       "src": "/assets/projects/graduation-exhibition-space/boards/key-visual.webp",
       "preview": "/assets/projects/graduation-exhibition-space/boards/preview/key-visual.webp",
       "thumb": "/assets/projects/graduation-exhibition-space/boards/thumb/key-visual.webp",

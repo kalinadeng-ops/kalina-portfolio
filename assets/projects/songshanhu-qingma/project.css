@@ -23,11 +23,11 @@
   color: #365575;
   font-family: inherit;
   font-size: 13px;
-  font-weight: 550;
+  font-weight: 500;
   cursor: pointer;
 }
 .site-recap-open svg { width: 14px; height: 14px; }
-.site-recap-open span { font-size: 11px; font-weight: 450; font-variant-numeric: tabular-nums; color: #637895; }
+.site-recap-open span { font-size: 11px; font-weight: 400; font-variant-numeric: tabular-nums; color: #637895; }
 .site-recap-open:focus-visible { outline: 2px solid #527da8; outline-offset: 4px; }
 .site-recap-open:hover { background: #fffd; }
 html:has(.project-site-photos dialog[open]) { overflow: hidden; }

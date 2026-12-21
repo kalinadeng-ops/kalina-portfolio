@@ -1,0 +1,50 @@
+/* Use the shared exhibition with the original 3:2 page proportions. */
+body[data-project="xiaojuaner"] .book-chapters {
+  display:flex;
+  gap:10px;
+  width:min(1156px,calc(100% - 96px));
+  overflow-x:auto;
+  scrollbar-width:none;
+  margin:16px auto 22px;
+  padding:3px 0 10px;
+  scroll-padding-inline:12px;
+}
+body[data-project="xiaojuaner"] .book-chapters::-webkit-scrollbar {display:none;}
+body[data-project="xiaojuaner"] .book-chapters a {
+  flex:0 0 auto;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-height:44px;
+  padding:10px 16px;
+  border:1px solid rgba(255,255,255,.8);
+  border-radius:999px;
+  background:rgba(255,255,255,.24);
+  color:#657e99;
+  font:inherit;
+  font-size:12px;
+  white-space:nowrap;
+  transition:background 150ms ease-out,box-shadow 150ms ease-out;
+}
+body[data-project="xiaojuaner"] .book-chapters a[aria-current] {
+  color:#365477;
+  background:rgba(255,255,255,.65);
+  box-shadow:0 4px 14px rgba(94,123,164,.09);
+}
+body[data-project="xiaojuaner"] .book-chapters small {font-size:9px;color:#8498af;letter-spacing:.04em;}
+body[data-project="xiaojuaner"] .curated-count {display:inline-flex;align-items:baseline;gap:4px;white-space:nowrap;}
+body[data-project="xiaojuaner"] .curated-count span {display:inline;white-space:nowrap;}
+body[data-project="xiaojuaner"] [data-book-section] {scroll-margin-top:96px;}
+body[data-project="xiaojuaner"] .book-closing :is(.coffee-design-heading,.depth-controls,.depth-thumbs,.depth-hint,.album-stage-meta,.album-controls,.album-thumbs,.album-hint,.curated-light) {display:none;}
+body[data-project="xiaojuaner"] .book-closing .depth-stage {margin-bottom:0;}
+body.gallery-curated-page[data-project="xiaojuaner"][data-mobile-exhibit="album"] .album-stage {aspect-ratio:3/2;}
+body[data-project="xiaojuaner"] .album-art-area {overflow:hidden;}
+@media(max-width:1023px) {
+  body[data-project="xiaojuaner"] .coffee-information-inner {grid-template-columns:minmax(0,1fr);row-gap:22px;}
+  body[data-project="xiaojuaner"] .coffee-information-row {transform:none;}
+}
+@media(max-width:760px) {
+  body[data-project="xiaojuaner"] .book-chapters {width:calc(100% - 40px);gap:8px;margin:12px auto 14px;}
+  body[data-project="xiaojuaner"] .book-chapters a {gap:8px;padding-inline:13px;font-size:11px;}
+  body[data-project="xiaojuaner"] .book-chapters small {font-size:8px;}
+}
