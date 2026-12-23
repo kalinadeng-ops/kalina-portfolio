@@ -23,7 +23,7 @@ const cases = {
     projects: [
       { slug: 'probiotic-lozenges', name: 'Probiotic Lozenges', en: 'Brand Identity', type: '品牌设计', cover: "/assets/projects/probiotic-lozenges/006.webp", alt: "Probiotic Lozenges 品牌设计，源文件 06.jpg" },
       { slug: 'miaoxing-tea', name: '喵星茶事', en: 'Tea Brand Identity', type: '茶饮品牌形象设计', cover: '/assets/projects/miaoxing-tea/001.webp', alt: '喵星茶事猫咪吉祥物与茶饮品牌封面' },
-      { slug: 'luminaere', name: 'LUMINAERE 雾光星眸', en: 'Brand Identity', type: '品牌视觉与包装设计', cover: "/assets/projects/luminaere/005.jpg", alt: "LUMINAERE 雾光星眸，3.jpg" },
+      { slug: 'luminaere', name: 'LUMINAERE 雾光星眸', en: 'Brand Identity', type: '美瞳品牌视觉识别与应用设计', cover: '/projects/luminaere/identity/cover.webp', alt: '雾光星眸品牌主视觉，深蓝字标与粉紫光晕' },
       { slug: 'prismora', name: 'PRISMORA', en: 'Brand Identity', type: '品牌视觉与系列应用', cover: '/assets/projects/prismora-cover.webp', alt: 'PRISMORA 系列包装并列展示的效果图' },
       { slug: 'voyager-coffee', name: 'VOYAGER COFFEE ROASTERS', en: 'Brand Identity', type: '咖啡品牌与包装设计', cover: "/assets/projects/voyager-coffee/011.webp", alt: "VOYAGER COFFEE ROASTERS 黑白字标与字体视觉语言" }
     ]
