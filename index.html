@@ -75,6 +75,7 @@
 <link rel="stylesheet" href="./scroll-reveal.css?v=20261130-release">
 <script src="./scroll-reveal.js?v=20261130-release" defer></script>
   <link rel="stylesheet" href="/typography-system.css?v=font-20261203-1">
+  <link rel="stylesheet" href="./contact-scan.css?v=2">
 </head>
 <body class="gallery-home">
   <a class="skip-link" href="#main">跳至主要内容</a>
@@ -228,24 +229,28 @@
         <svg class="contact-host-star" viewBox="0 0 32 32" aria-hidden="true"><use href="#about-rounded-star"/></svg>
       </figure>
     </div>
-    <div class="contact-tickets" aria-label="联系方式，二维码及主页链接待补充">
+    <div class="contact-tickets" aria-label="联系方式">
       <article class="contact-ticket ticket-wechat">
         <div class="ticket-top"><span>01 / LET’S TALK</span><i aria-hidden="true"></i></div>
-        <div class="ticket-main"><div class="ticket-copy"><h3>微信<small>WECHAT</small></h3><p>项目沟通与合作洽谈</p></div><div class="contact-qr-space"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 22V10h12M42 10h12v12M54 42v12H42M22 54H10V42"/><path class="qr-message" d="M23 24h18v13H31l-6 5v-5h-2Z"/></svg><span>二维码待补充</span></div></div>
-        <div class="ticket-bottom"><span>灵感联络处</span><span>即将开放</span></div>
+        <div class="ticket-main">
+          <div class="ticket-copy"><h3>微信<small>WECHAT</small></h3><p>项目沟通与合作洽谈</p></div>
+          <button type="button" class="scan-open" aria-label="放大微信二维码" aria-haspopup="dialog" aria-controls="scan-dialog" data-name="微信">
+            <span class="scan-code scan-wechat"><img src="./assets/scan-wechat.png" alt="微信二维码" loading="lazy"></span>
+          </button>
+        </div>
+        <div class="ticket-bottom"><span>灵感联络处</span><span>点击放大扫码 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></span></div>
       </article>
       <article class="contact-ticket ticket-xiaohongshu">
         <div class="ticket-top"><span>02 / LITTLE INSPIRATIONS</span><i aria-hidden="true"></i></div>
-        <div class="ticket-main"><div class="ticket-copy"><h3>小红书<small>REDNOTE</small></h3><p>灵感片段与视觉日常</p></div><div class="contact-qr-space"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 22V10h12M42 10h12v12M54 42v12H42M22 54H10V42"/><path class="qr-message" d="M24 23h17v19H24zM28 29h9M28 34h6"/></svg><span>主页待补充</span></div></div>
-        <div class="ticket-bottom"><span>灵感联络处</span><span>即将开放</span></div>
-      </article>
-      <article class="contact-ticket ticket-zcool">
-        <div class="ticket-top"><span>03 / DESIGN CONNECTIONS</span><i aria-hidden="true"></i></div>
-        <div class="ticket-main"><div class="ticket-copy"><h3>站酷<small>ZCOOL</small></h3><p>完整项目与设计呈现</p></div><div class="contact-qr-space"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 22V10h12M42 10h12v12M54 42v12H42M22 54H10V42"/><path class="qr-message" d="M24 24h17v17H24zM25 35l5-5 5 5 3-3 3 3"/></svg><span>主页待补充</span></div></div>
-        <div class="ticket-bottom"><span>灵感联络处</span><span>即将开放</span></div>
+        <div class="ticket-main">
+          <div class="ticket-copy"><h3>小红书<small>REDNOTE</small></h3><p>灵感片段与视觉日常</p></div>
+          <button type="button" class="scan-open" aria-label="放大小红书二维码" aria-haspopup="dialog" aria-controls="scan-dialog" data-name="小红书">
+            <span class="scan-code scan-rednote"><img src="./assets/scan-rednote.png" alt="小红书二维码" loading="lazy"></span>
+          </button>
+        </div>
+        <div class="ticket-bottom"><span>灵感联络处</span><span>点击放大扫码 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></span></div>
       </article>
     </div>
-    <p class="contact-pending-note">联系入口正在布置中，二维码与主页链接稍后开放。</p>
     <footer class="contact-footer"><span>© 2026 KALINA<span class="footer-divider"> / </span>灵感持续展出</span><a href="#work-exhibition">再逛一次展场 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></footer>
   </div>
 </section>
@@ -332,5 +337,12 @@
   mobile.addEventListener?.('change', layout);
 })()</script>
 <script>(()=>{const sections=document.querySelectorAll('.v3-wall,.v3-bridge');if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{for(const entry of entries)entry.target.classList.toggle('v3-lights-visible',entry.isIntersecting)},{rootMargin:'40px'});for(const svg of sections)observer.observe(svg)}else{for(const svg of sections)svg.classList.add('v3-lights-visible')}})();</script>
+<dialog id="scan-dialog" aria-labelledby="scan-title" aria-describedby="scan-note">
+  <form method="dialog"><button autofocus aria-label="关闭二维码"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form>
+  <h2 id="scan-title"></h2>
+  <div class="scan-frame"></div>
+  <p id="scan-note"></p>
+</dialog>
+<script src="./contact-scan.js?v=1"></script>
 </body>
 </html>
