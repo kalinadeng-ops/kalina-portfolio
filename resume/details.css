@@ -1,0 +1,37 @@
+
+.resume-page .resume-entry{grid-template-columns:148px minmax(0,1fr);gap:clamp(20px,3vw,42px);padding:26px 30px}
+.resume-page .resume-entry-heading{margin:0 0 15px}
+.resume-page .resume-entry-heading>span{font-size:11px;color:#607894}
+.resume-page .resume-entry h3{font-size:17px}
+.resume-page .resume-date{font-size:12px;font-variant-numeric:tabular-nums;color:#547291}
+.resume-page .resume-date small{font-size:9px;color:#687e9b}
+.resume-page .resume-date .stage-note{display:block;margin-top:12px;font-size:10.5px;color:#627995;white-space:normal}
+.resume-duties{margin:0;display:grid;gap:14px}
+.resume-duties>div{display:grid;grid-template-columns:9.75em minmax(0,1fr);column-gap:16px;font-size:13px;line-height:1.85}
+.resume-duties dt{font-weight:600;color:#445f83}
+.resume-duties dd{margin:0;color:#4c6787;max-width:52em;text-wrap:pretty;overflow-wrap:anywhere}
+.resume-page .resume-skill{display:flex;flex-direction:column}
+.resume-page .resume-skill p{margin-bottom:16px;color:#4c6787}
+.resume-page .resume-skill .resume-mini-tags{margin-top:auto}
+.resume-page .resume-intro{color:#506f90}
+@media(max-width:1100px){
+ .resume-page .resume-entry{grid-template-columns:136px minmax(0,1fr);gap:18px;padding:23px}
+ .resume-duties>div{grid-template-columns:1fr;row-gap:2px}
+ .resume-duties{gap:12px}
+ .resume-page .resume-entry-heading{margin-bottom:12px}
+}
+@media(max-width:760px){
+ .resume-page .header-gallery-title{font-size:clamp(7px,2.2vw,8.5px);white-space:nowrap;max-width:none;letter-spacing:.045em;gap:6px}
+ .resume-page .resume-entry{grid-template-columns:1fr;gap:9px;padding:20px}
+ .resume-page .resume-date{font-size:11px;gap:2px 12px;flex-wrap:wrap}
+ .resume-page .resume-date small{font-size:8px}
+ .resume-page .resume-date .stage-note{margin:0;flex-basis:100%}
+ .resume-page .resume-entry h3{font-size:16px}
+ .resume-page .resume-entry-heading>span{margin-top:2px}
+ .resume-page .resume-index{gap:8px 14px}
+ .resume-page .resume-host figcaption{left:max(-90px, calc(226px - 100vw))}
+}
+@font-face{font-family:"Kalina Sans";font-weight:400;font-style:normal;font-display:swap;src:url("./extra-400.woff2") format("woff2");unicode-range:U+4ED8,U+4F30,U+51B5,U+5951,U+5F52,U+6388,U+6743,U+6E20,U+7B5B,U+7EFC,U+8BA2,U+8BC4,U+8D8B,U+8E2A,U+8FA9,U+9488,U+9988}
+@font-face{font-family:"Kalina Sans";font-weight:500;font-style:normal;font-display:swap;src:url("./extra-500.woff2") format("woff2");unicode-range:U+4ED8,U+4F30,U+51B5,U+5951,U+5F52,U+6388,U+6743,U+6E20,U+7B5B,U+7EFC,U+8BA2,U+8BC4,U+8D8B,U+8E2A,U+8FA9,U+9488,U+9988}
+@font-face{font-family:"Kalina Sans";font-weight:600;font-style:normal;font-display:swap;src:url("./extra-600.woff2") format("woff2");unicode-range:U+4ED8,U+4F30,U+51B5,U+5951,U+5F52,U+6388,U+6743,U+6E20,U+7B5B,U+7EFC,U+8BA2,U+8BC4,U+8D8B,U+8E2A,U+8FA9,U+9488,U+9988}
+@font-face{font-family:"Kalina Sans";font-weight:700;font-style:normal;font-display:swap;src:url("./extra-700.woff2") format("woff2");unicode-range:U+4ED8,U+4F30,U+51B5,U+5951,U+5F52,U+6388,U+6743,U+6E20,U+7B5B,U+7EFC,U+8BA2,U+8BC4,U+8D8B,U+8E2A,U+8FA9,U+9488,U+9988}
