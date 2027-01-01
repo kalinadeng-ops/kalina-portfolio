@@ -14,6 +14,11 @@ if (root && project) {
   document.title = `${pageTitle}｜KALINA 作品集`;
   if (project.exhibit || key === 'prismora' || key === 'hanging-coffee' || key === 'craft-beer' || key === 'luminaere' || key === 'lumirose-atoll' || key === 'tianjingsha' || key === 'miaoxing-tea' || key === 'probiotic-lozenges' || key === 'guanyi-blossoms' || key === 'voyager-coffee') {
     const exhibit = project.exhibit || {"tianjingsha":{"heading":"天净沙文创","kicker":"白朴《天净沙》四季诗词 · 插画设计","subtitle":"寓情于景，绘景抒情","note":"跟我一起，走进诗中的四季。","number":"01","discipline":"ILLUSTRATION","coverCaption":"白朴《天净沙》系列 · 诗词文创礼盒","noFilm":true,"film":null,"labels":[["项目介绍","PROJECT INTRODUCTION"],["设计理念","DESIGN CONCEPT"],["文创延展","CULTURAL APPLICATIONS"]],"info":["本套文创礼盒设计以白朴《天净沙》四首小令为灵感，围绕诗中描绘的春、夏、秋、冬四季之景展开插画创作，并延伸至系列文创产品，将诗词意境融入日常使用场景。","提取诗中具有代表性的景物元素，以国潮风格再现四季之景。通过花鸟、植物、建筑、人物与山水的组合，连接传统诗词之美与现代插画表达，寓情于景，绘景抒情。","四季主视觉延伸至杯垫、徽章、帆布袋、便利贴、鼠标垫、信封、信纸、U盘、书签及邮票等文创设计，以统一的系列插画连接不同载体，让诗中的四季进入生活。"]},"guanyi-blossoms":{"heading":"莞邑花开","kicker":"城市文化的插画表达 · 插画设计","subtitle":"东莞城市符号插画展 · 展览设计方案","note":"跟我一起，发现城市里的灵感。","number":"02","discipline":"ILLUSTRATION","coverCaption":"莞邑花开 · 展览设计方案封面","noFilm":true,"film":null,"labels":[["项目介绍","PROJECT INTRODUCTION"],["设计理念","DESIGN CONCEPT"],["展览视觉体系","EXHIBITION VISUAL SYSTEM"]],"info":["「莞邑花开」东莞城市符号插画展以东莞的城市文化为创作主题，将城市记忆转化为插画语言。本项目为展览设计方案，围绕城市符号展开主视觉、宣传物料、导视、空间效果图与文创应用的整体设计。","以插画艺术对东莞城市符号进行「有形转有形」的视觉语言转化，将艺术、文化与空间相结合。画面采用扁平风格与分镜插画组合，选取纽带雕塑、玉兰花、虎门大桥、龙舟、金鳌洲塔等城市元素，以明艳活泼的色彩呈现轻松有趣的视觉效果。","以统一的主视觉、标准色彩和城市插画贯穿展览各类触点，延展至海报、门票、证件、导视、展区地图及互动打卡装置，并通过空间效果图呈现应用方式。明信片、台历与徽章等文创设计进一步连接展览主题与日常生活。"]}}[key];
+    const cover = document.body.dataset.coverBase;
+    if (cover) {
+      project.cover = cover + 'full.webp';
+      project.coverDetails = { width: 2400, height: 1350, preview: cover + 'preview.webp', thumb: cover + 'thumb.webp' };
+    }
     const slides = [
       { src: project.cover, alt: project.coverAlt, caption: exhibit.coverCaption, ...project.coverDetails },
       ...groups.flatMap(group => group.items)
@@ -24,7 +29,7 @@ if (root && project) {
       const alt = first || slide.preview ? slide.alt : `${project.title}设计图：${slide.caption}`;
       const dimensions = hasDimensions ? `width="${slide.width}" height="${slide.height}"` : '';
       const thumb = slide.thumb ? `data-thumb-src="${window.kalinaSiteURL(slide.thumb)}"` : '';
-      return `<figure class="coffee-slide" aria-hidden="${!first}"><a href="${slide.src}" target="_blank" rel="noopener" aria-label="查看第 ${index + 1} 张设计图大图" tabindex="${first ? 0 : -1}"><img src="${slide.preview || slide.src}" alt="${escapeHTML(alt)}" ${dimensions} ${thumb} loading="${first ? 'eager' : 'lazy'}" decoding="async"></a></figure>`;
+      return `<figure class="coffee-slide" aria-hidden="${!first}"><a href="${slide.src}" target="_blank" rel="noopener" aria-label="查看第 ${index + 1} 张设计图大图" tabindex="${first ? 0 : -1}"><img src="${slide.preview || slide.src}" alt="${escapeHTML(alt)}" ${dimensions} ${thumb} loading="lazy" decoding="async"></a></figure>`;
     }).join('');
     const seriesTitle = projectIntro && /^(「[^」]+」)(.+)$/.exec(exhibit.heading);
     const projectName = seriesTitle
@@ -62,12 +67,8 @@ if (root && project) {
         <section class="project-top coffee-top">
         <div class="project-topline"><a href="${directoryHref}">← 返回${project.category}</a><span>${exhibit.discipline || 'PACKAGING DESIGN'} / ${exhibit.number}</span></div>
         ${heroTitles}
-        <figure class="coffee-guide" data-ip-motion>
-          <img class="ip-motion-poster" src="/assets/kalina-opening-poster-v4.png" alt="KALINA 画家 IP 举起画笔，为设计项目作介绍" width="480" height="480">
-          <canvas class="ip-motion-canvas" width="480" height="480" role="img" aria-label="KALINA 画家 IP 挥动画笔、小跳并洒落星星的动画"></canvas>
-          <video class="ip-motion-source" autoplay loop muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="/assets/kalina-opening-rgb-alpha-v4.mp4" type="video/mp4"></video>
+        <figure class="coffee-guide">
           <figcaption>${exhibit.note}<span aria-hidden="true">✦</span></figcaption>
-          <span class="motion-sr-only" role="status" aria-live="polite">画家 IP 动画自动播放。</span>
         </figure>
         </section>
       </div>

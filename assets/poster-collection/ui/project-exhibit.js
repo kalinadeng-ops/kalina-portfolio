@@ -1,6 +1,12 @@
 /* Responsive exhibition for the project detail pages. */
 (() => {
 const orders = {"hanging-coffee":[[[2,"/assets/projects/coffee-graphics-white.jpg",10417,6695],[1,"/assets/projects/coffee-cover.lossless.webp",2000,1321],[3,"/assets/projects/all/coffee-002.webp",2000,1321],[5,"/assets/projects/all/coffee-004.webp",2000,1321],[6,"/assets/projects/all/coffee-005.webp",2000,1321],[7,"/assets/projects/all/coffee-006.webp",3000,1928],[8,"/assets/projects/coffee-detail.lossless.webp",3000,1928],[11,"/assets/projects/all/coffee-010.webp",2000,1321],[10,"/assets/projects/all/coffee-009.webp",3000,1928],[9,"/assets/projects/all/coffee-008.webp",3000,1928],[4,"/assets/projects/coffee-scene.lossless.webp",3000,1928]]],"craft-beer":[[[1,"/assets/projects/juxi/001.lossless.webp",1588,991],[2,"/assets/projects/juxi/002.lossless.webp",3200,3200],[6,"/assets/projects/all/craft-face-008.webp",3000,4000],[5,"/assets/projects/all/craft-face-006.webp",3000,4000],[7,"/assets/projects/all/craft-face-010.webp",3000,4000],[4,"/assets/projects/all/craft-face-004.webp",3000,4000],[3,"/assets/projects/all/craft-face-002.webp",3000,4000],[13,"/assets/projects/all/craft-main-007.webp",3000,4000],[34,"/assets/projects/all/craft-main-030.webp",3000,4000],[24,"/assets/projects/all/craft-main-019.webp",3000,4000],[29,"/assets/projects/all/craft-main-024.webp",3000,4000],[14,"/assets/projects/all/craft-main-008.webp",3000,4000],[15,"/assets/projects/all/craft-main-009.webp",3000,4000],[35,"/assets/projects/all/craft-main-031.webp",3000,4000],[8,"/assets/projects/all/craft-main-001.webp",3000,4000],[16,"/assets/projects/all/craft-main-010.webp",3000,4000],[37,"/assets/projects/all/craft-main-035.webp",3000,4000],[9,"/assets/projects/all/craft-main-003.webp",3000,4000],[20,"/assets/projects/all/craft-main-016.webp",3000,4000],[31,"/assets/projects/all/craft-main-026.webp",3000,4000],[28,"/assets/projects/all/craft-main-023.webp",3000,4000],[17,"/assets/projects/all/craft-new-005.webp",3000,4000],[22,"/assets/projects/craft-blue-box.lossless.webp",3000,4000],[12,"/assets/projects/all/craft-new-002.webp",3000,4000],[32,"/assets/projects/craft-yellow-box.lossless.webp",3000,4000],[10,"/assets/projects/all/craft-new-001.webp",3000,4000],[19,"/assets/projects/all/craft-main-012.webp",3000,4000],[27,"/assets/projects/all/craft-main-022.webp",3000,4000],[38,"/assets/projects/all/craft-main-036.webp",3000,4000],[25,"/assets/projects/craft-boxes.lossless.webp",3000,4000],[26,"/assets/projects/all/craft-main-021.webp",3000,4000],[30,"/assets/projects/all/craft-main-025.webp",3000,4000],[23,"/assets/projects/all/craft-main-018.webp",3000,4000],[33,"/assets/projects/all/craft-main-029.webp",3000,4000],[40,"/assets/projects/all/craft-main-039.webp",3000,4000],[18,"/assets/projects/all/craft-main-011.webp",3200,3200],[39,"/assets/projects/all/craft-main-038.webp",3200,3200],[36,"/assets/projects/all/craft-main-034.webp",3200,3200],[11,"/assets/projects/all/craft-main-005.webp",3200,3200],[21,"/assets/projects/all/craft-main-017.webp",3200,3200]]],"lumirose-atoll":[[[1,"/assets/projects/lumirose-atoll/001.jpg",2000,2642],[7,"/assets/projects/lumirose-atoll/007.jpg",2000,2642],[2,"/assets/projects/lumirose-atoll/002.jpg",2000,2642],[3,"/assets/projects/lumirose-atoll/003.jpg",2000,2642],[4,"/assets/projects/lumirose-atoll/004.jpg",2000,2642],[5,"/assets/projects/lumirose-atoll/005.jpg",2000,2642],[6,"/assets/projects/lumirose-atoll/006.jpg",2000,2642],[8,"/assets/projects/lumirose-atoll/008.jpg",2000,2642],[9,"/assets/projects/lumirose-atoll/009.webp",1400,1781]]],"prismora":[[[1,"/assets/projects/prismora-cover.webp",2000,1321],[16,"/assets/projects/all/prismora-016.webp",2000,1321],[14,"/assets/projects/all/prismora-013.webp",2000,1321],[2,"/assets/projects/prismora-system.webp",2600,1463],[6,"/assets/projects/prismora-range.webp",2600,1463],[4,"/assets/projects/all/prismora-003.webp",4000,2250],[8,"/assets/projects/all/prismora-007.webp",4000,2250],[13,"/assets/projects/prismora-packaging.webp",2000,1321],[10,"/assets/projects/all/prismora-009.webp",2000,1321],[11,"/assets/projects/all/prismora-010.webp",2000,1321],[7,"/assets/projects/all/prismora-006.webp",2000,1321],[5,"/assets/projects/all/prismora-004.webp",2000,1321],[12,"/assets/projects/all/prismora-011.webp",2000,2642],[3,"/assets/projects/all/prismora-002.webp",2000,2642],[9,"/assets/projects/all/prismora-008.webp",2000,2642],[15,"/assets/projects/all/prismora-015.webp",2000,2642],[17,"/assets/projects/all/prismora-017.webp",2000,2642]]],"luminaere":[[[5,"/assets/projects/luminaere/005.jpg",2000,1321],[1,"/assets/projects/luminaere/001.lossless.webp",6667,3750],[2,"/assets/projects/luminaere/002.lossless.webp",1672,941],[7,"/assets/projects/luminaere/007.jpg",2000,1321],[3,"/assets/projects/luminaere/003.jpg",2000,1321],[4,"/assets/projects/luminaere/004.jpg",2000,1321],[6,"/assets/projects/luminaere/006.jpg",2000,1321],[11,"/assets/projects/luminaere/011.jpg",2000,1321],[9,"/assets/projects/luminaere/009.jpg",2000,2642],[8,"/assets/projects/luminaere/008.jpg",2000,2642],[10,"/assets/projects/luminaere/010.jpg",2000,2642],[12,"/assets/projects/luminaere/012.webp",4000,2250],[13,"/assets/projects/luminaere/013.webp",4000,2250]]],"miaoxing-tea":[[[1,"/assets/projects/miaoxing-tea/001.webp",3840,2560],[2,"/assets/projects/miaoxing-tea/002.webp",3840,2560],[4,"/assets/projects/miaoxing-tea/004.webp",3840,2560],[8,"/assets/projects/miaoxing-tea/008.webp",3840,2560],[9,"/assets/projects/miaoxing-tea/009.webp",3840,2560],[10,"/assets/projects/miaoxing-tea/010.webp",3840,2560],[5,"/assets/projects/miaoxing-tea/005.webp",3840,2560],[11,"/assets/projects/miaoxing-tea/011.webp",3840,2560],[12,"/assets/projects/miaoxing-tea/012.webp",3840,2560],[13,"/assets/projects/miaoxing-tea/013.webp",3840,2560],[14,"/assets/projects/miaoxing-tea/014.webp",3840,2560],[15,"/assets/projects/miaoxing-tea/015.webp",3840,2560],[16,"/assets/projects/miaoxing-tea/016.webp",3840,2560],[6,"/assets/projects/miaoxing-tea/006.webp",3840,2560],[18,"/assets/projects/miaoxing-tea/018.webp",3840,2560],[7,"/assets/projects/miaoxing-tea/007.webp",3840,2560],[17,"/assets/projects/miaoxing-tea/017.webp",3840,2560],[3,"/assets/projects/miaoxing-tea/003.webp",3840,2560]]],"probiotic-lozenges":[[[6,"/assets/projects/probiotic-lozenges/006.webp",3840,2304],[1,"/assets/projects/probiotic-lozenges/001.webp",3840,2304],[2,"/assets/projects/probiotic-lozenges/002.webp",3840,2304],[8,"/assets/projects/probiotic-lozenges/008.webp",3840,2536],[11,"/assets/projects/probiotic-lozenges/011.webp",3840,2537],[3,"/assets/projects/probiotic-lozenges/003.webp",3840,2304],[9,"/assets/projects/probiotic-lozenges/009.webp",3840,2536],[5,"/assets/projects/probiotic-lozenges/005.webp",3840,2304],[7,"/assets/projects/probiotic-lozenges/007.webp",3840,2304],[12,"/assets/projects/probiotic-lozenges/012.webp",2304,3840],[4,"/assets/projects/probiotic-lozenges/004.webp",3200,3840],[13,"/assets/projects/probiotic-lozenges/013.webp",2906,3840],[10,"/assets/projects/probiotic-lozenges/010.webp",2906,3840]]],"tianjingsha":[[[1,"/assets/projects/tianjingsha/001.webp",4961,3508],[2,"/assets/projects/tianjingsha/002.webp",4961,3508],[4,"/assets/projects/tianjingsha/004.webp",4961,3508],[3,"/assets/projects/tianjingsha/003.webp",4961,3508],[6,"/assets/projects/tianjingsha/006.webp",4961,3508],[5,"/assets/projects/tianjingsha/005.webp",4961,3508],[8,"/assets/projects/tianjingsha/008.webp",4961,3508],[7,"/assets/projects/tianjingsha/007.webp",4961,3508],[10,"/assets/projects/tianjingsha/010.webp",4961,3508],[9,"/assets/projects/tianjingsha/009.webp",4961,3508],[11,"/assets/projects/tianjingsha/011.webp",4961,3508],[12,"/assets/projects/tianjingsha/012.webp",4961,3508],[13,"/assets/projects/tianjingsha/013.webp",4961,3508],[14,"/assets/projects/tianjingsha/014.webp",4961,3508],[15,"/assets/projects/tianjingsha/015.webp",4961,3508]]],"guanyi-blossoms":[[[1,"/assets/projects/guanyi-blossoms/001.webp",3000,1688],[4,"/assets/projects/guanyi-blossoms/004.webp",3000,1688],[6,"/assets/projects/guanyi-blossoms/006.webp",3000,1688],[5,"/assets/projects/guanyi-blossoms/005.webp",3000,1688],[2,"/assets/projects/guanyi-blossoms/002.webp",3000,1688],[3,"/assets/projects/guanyi-blossoms/003.webp",3000,1688],[7,"/assets/projects/guanyi-blossoms/007.webp",3000,1688],[12,"/assets/projects/guanyi-blossoms/012.webp",3000,1688],[8,"/assets/projects/guanyi-blossoms/008.webp",3000,1688],[13,"/assets/projects/guanyi-blossoms/013.webp",3000,1688],[14,"/assets/projects/guanyi-blossoms/014.webp",3000,1688],[15,"/assets/projects/guanyi-blossoms/015.webp",3000,1688],[16,"/assets/projects/guanyi-blossoms/016.webp",3000,1688],[17,"/assets/projects/guanyi-blossoms/017.webp",3000,1688],[9,"/assets/projects/guanyi-blossoms/009.webp",3000,1688],[10,"/assets/projects/guanyi-blossoms/010.webp",3000,1688],[11,"/assets/projects/guanyi-blossoms/011.webp",3000,1688],[18,"/assets/projects/guanyi-blossoms/018.webp",3000,1688],[19,"/assets/projects/guanyi-blossoms/019.webp",3000,1688],[20,"/assets/projects/guanyi-blossoms/020.webp",3000,1688],[21,"/assets/projects/guanyi-blossoms/021.webp",3000,1688],[22,"/assets/projects/guanyi-blossoms/022.webp",3000,1688],[23,"/assets/projects/guanyi-blossoms/023.webp",3000,1688],[24,"/assets/projects/guanyi-blossoms/024.webp",3000,1688],[25,"/assets/projects/guanyi-blossoms/025.webp",3000,1688],[26,"/assets/projects/guanyi-blossoms/026.webp",3000,1688],[27,"/assets/projects/guanyi-blossoms/027.webp",3000,1688],[28,"/assets/projects/guanyi-blossoms/028.webp",3000,1688],[29,"/assets/projects/guanyi-blossoms/029.webp",3000,1688],[30,"/assets/projects/guanyi-blossoms/030.webp",3000,1688],[31,"/assets/projects/guanyi-blossoms/031.webp",3000,1688],[32,"/assets/projects/guanyi-blossoms/032.webp",3000,1688],[33,"/assets/projects/guanyi-blossoms/033.webp",3000,1688],[34,"/assets/projects/guanyi-blossoms/034.webp",3000,1688],[35,"/assets/projects/guanyi-blossoms/035.webp",3000,1688],[36,"/assets/projects/guanyi-blossoms/036.webp",3000,1688],[37,"/assets/projects/guanyi-blossoms/037.webp",3000,1688]]],"wanjiang-bookmarks":[[[1,"/assets/projects/wanjiang-bookmarks/001.webp",2600,1463],[2,"/assets/projects/wanjiang-bookmarks/003.webp",2600,1463],[3,"/assets/projects/wanjiang-bookmarks/004.webp",2600,1463],[4,"/assets/projects/wanjiang-bookmarks/005.webp",2600,1463],[5,"/assets/projects/wanjiang-bookmarks/006.webp",2600,1463],[6,"/assets/projects/wanjiang-bookmarks/007.webp",2600,1463],[7,"/assets/projects/wanjiang-bookmarks/002.webp",2600,1463]],[[5,"/assets/projects/wanjiang-bookmarks/012.webp",2600,1954],[2,"/assets/projects/wanjiang-bookmarks/009.webp",2600,1954],[4,"/assets/projects/wanjiang-bookmarks/011.webp",2600,1977],[3,"/assets/projects/wanjiang-bookmarks/010.webp",2600,1954],[1,"/assets/projects/wanjiang-bookmarks/008.webp",2600,1954],[6,"/assets/projects/wanjiang-bookmarks/013.jpg",1280,959]]]};
+function makeThumbnail(url) {
+  const small = new Image();
+  Object.assign(small,{alt:'',loading:'lazy',decoding:'async',draggable:false});
+  small.src = window.kalinaDisplayURL(url,'thumb');
+  return small;
+}
 function setPageLabel(counter, index, total, term) {
   const position = `第 ${index+1} 张，共 ${total} 张`;
   counter.setAttribute('aria-label', term ? position + '，' + term : position);
@@ -53,7 +59,7 @@ function createReader(sources, title, id, group, selectTerm) {
       button.title = source.label;
       button.setAttribute('aria-label', `查看第 ${index+1} 张，${source.label}`);
     }
-    const img=document.createElement('img');Object.assign(img,{src:source.thumb || source.src,alt:'',loading:'lazy',draggable:false});
+    const img=makeThumbnail(source.thumb || source.src);
     button.append(img);thumbs.append(button);thumbButtons.push(button);button.addEventListener('click',()=>show(index));
   });
   function show(index){
@@ -94,18 +100,16 @@ function createReader(sources, title, id, group, selectTerm) {
   return {reader, openReader};
 }
 function createDepth(section, images, reader, openReader, id, selectTerm) {
- const desktop=matchMedia('(min-width:1024px)');
+ const compact=matchMedia(window.KalinaArtworkMotion.albumQuery);
  const pad=n=>String(n+1).padStart(2,'0');
  const items=images;
  const labels=images.map((image,index)=>image.dataset.label || `展品 ${pad(index)}`);
  let returnTo;
  const inspect=(index,trigger)=>{returnTo=trigger;openReader(index,trigger);};
  reader.addEventListener('close',()=>{
-  if(!returnTo)return;
-  const viewed=reader.querySelector('.reader-image').getAttribute('src');
-  const index=images.findIndex(image=>image.getAttribute('src')===viewed);
-  if(index>=0)depthSelect(index);
-  if(desktop.matches)cards[depthActive].focus({preventScroll:true});
+  if(!returnTo && compact.matches)return;
+  depthSelect(Number(reader.dataset.activeIndex));
+  if(!compact.matches && !section.hidden)cards[depthActive].focus({preventScroll:true});
   returnTo=null;
  });
  const depthPanel=document.createElement('section');depthPanel.className='study-depth';depthPanel.setAttribute('aria-label','景深展台');
@@ -131,7 +135,7 @@ function createDepth(section, images, reader, openReader, id, selectTerm) {
   card.addEventListener('click',()=>{if(index===depthActive)inspect(index,card);else if(Math.abs(index-depthActive)===1)depthSelect(index);});
   depthStage.append(card);cards.push(card);
   const thumb=document.createElement('button');thumb.type='button';thumb.className='depth-thumb';thumb.setAttribute('aria-label',`选择第 ${index+1} 件景深展品：${labels[index]}`);thumb.setAttribute('title',labels[index]);thumb.setAttribute('aria-pressed','false');
-  const tiny=img.cloneNode(true);if(img.dataset.thumb)tiny.src=img.dataset.thumb;tiny.alt='';tiny.loading='lazy';tiny.draggable=false;
+  const tiny=makeThumbnail(img.dataset.thumb || img.src);
   const number=document.createElement('span');number.textContent=pad(index);thumb.append(tiny,number);
   thumb.addEventListener('click',()=>depthSelect(index));depthThumbRail.append(thumb);depthThumbs.push(thumb);
  });
@@ -142,6 +146,7 @@ function createDepth(section, images, reader, openReader, id, selectTerm) {
   const moveCardFocus=cards.some(card=>card===document.activeElement);
   clearTimeout(depthLayerTimer);
   depthActive=Math.max(0,index);
+  if (!compact.matches) section.dataset.printIndex = String(depthActive);
   depthStage.style.setProperty('--depth-current-ratio',String(imageRatio(images[depthActive])));
   cards.forEach((card,i)=>{
    const offset=i-depthActive;
@@ -149,7 +154,7 @@ function createDepth(section, images, reader, openReader, id, selectTerm) {
    card.setAttribute('aria-hidden',String(Math.abs(offset)>1));card.tabIndex=Math.abs(offset)<=1?0:-1;
    card.setAttribute('aria-label',offset===0?`细看第 ${i+1} 件景深展品`:`切换到第 ${i+1} 件景深展品`);
    if(offset===0)card.setAttribute('aria-haspopup','dialog');else card.removeAttribute('aria-haspopup');
-   if(desktop.matches && Math.abs(offset)<=1){const art=card.querySelector('img');art.loading='eager';if(!art.hasAttribute('src'))art.src=images[i].getAttribute('src');}
+   if(!compact.matches && Math.abs(offset)<=1){const art=card.querySelector('img');window.kalinaLoadArtwork(art,images[i].getAttribute('src'));}
    depthThumbs[i].setAttribute('aria-pressed',String(offset===0));
   });
   if(oldActive!==depthActive&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
@@ -179,11 +184,11 @@ function createDepth(section, images, reader, openReader, id, selectTerm) {
  });
  section.append(depthPanel);
  depthSelect(0);
- desktop.addEventListener('change',()=>{if(desktop.matches)depthSelect(depthActive);});
+ compact.addEventListener('change',()=>{if(!compact.matches)depthSelect(Number(section.dataset.printIndex ?? depthActive));});
  return depthSelect;
 }
 function createAlbum(gallery, sources, reader, openReader, id, selectTerm) {
-  const compact = matchMedia('(max-width:1023px)');
+  const compact = matchMedia(window.KalinaArtworkMotion.albumQuery);
   const reduced = matchMedia('(prefers-reduced-motion:reduce)');
   const pad = index => String(index + 1).padStart(2, '0');
   let active = 0;
@@ -253,11 +258,7 @@ function createAlbum(gallery, sources, reader, openReader, id, selectTerm) {
       thumb.title = source.dataset.label;
       thumb.setAttribute('aria-label', `查看第 ${index+1} 张，${source.dataset.label}`);
     }
-    const tiny = source.cloneNode(true);
-    if (source.dataset.thumb) tiny.src = source.dataset.thumb;
-    tiny.alt = '';
-    tiny.draggable = false;
-    tiny.loading = 'lazy';
+    const tiny = makeThumbnail(source.dataset.thumb || source.src);
     const label = document.createElement('span');
     label.textContent = pad(index);
     thumb.append(tiny, label);
@@ -285,6 +286,7 @@ function createAlbum(gallery, sources, reader, openReader, id, selectTerm) {
     notice.hidden = true;
     const focusArt = artButtons.includes(document.activeElement);
     active = Math.max(0, index);
+    if (compact.matches) gallery.dataset.printIndex = String(active);
     artButtons.forEach((button, i) => {
       const current = i === active;
       button.setAttribute('aria-hidden', String(!current));
@@ -292,8 +294,7 @@ function createAlbum(gallery, sources, reader, openReader, id, selectTerm) {
       thumbButtons[i].setAttribute('aria-pressed', String(current));
       if (compact.matches && Math.abs(i - active) <= 1) {
         const art = button.querySelector('img');
-        art.loading = 'eager';
-        if (!art.hasAttribute('src')) art.src = sources[i].getAttribute('src');
+        window.kalinaLoadArtwork(art,sources[i].getAttribute('src'));
       }
     });
     showAlbumArt(active, smooth);
@@ -321,11 +322,9 @@ function createAlbum(gallery, sources, reader, openReader, id, selectTerm) {
     }
   });
   reader.addEventListener('close', () => {
-    if (!readerOpened) return;
+    if (!readerOpened && !compact.matches) return;
     readerOpened = false;
-    const viewed = reader.querySelector('.reader-image')?.getAttribute('src');
-    const index = sources.findIndex(source => source.getAttribute('src') === viewed);
-    if (index >= 0) select(index, false);
+    select(Number(reader.dataset.activeIndex), false);
     if (compact.matches) artButtons[active].focus({ preventScroll: true });
   });
 
@@ -364,7 +363,7 @@ function createAlbum(gallery, sources, reader, openReader, id, selectTerm) {
   }, true);
 
   select(0, false);
-  compact.addEventListener('change', () => { finishGesture(); if (compact.matches) select(active, false); });
+  compact.addEventListener('change', () => { finishGesture(); if (compact.matches) select(Number(gallery.dataset.printIndex ?? active), false); });
   return select;
 }
 
@@ -391,7 +390,7 @@ if (galleries.some(gallery => !gallery)) return;
 document.body.classList.add('gallery-curated-page','story-first','project-exhibition');
 document.body.dataset.desktopLayout='depth';
 document.body.dataset.studyFocus='true';
-const compact=matchMedia('(max-width:1023px)');
+const compact=matchMedia(window.KalinaArtworkMotion.albumQuery);
 function applyPresentation() {
   document.body.dataset.mobileExhibit=compact.matches?'album':'';
   root.querySelectorAll('.curated-count').forEach(count => {
@@ -426,7 +425,7 @@ original.forEach((carousel, index) => {
   section.className='curated-gallery';
   section.id=id===1?'curated-gallery':`curated-gallery-${id}`;
   section.setAttribute('aria-label',heading);
-  section.innerHTML=`<svg class="curated-light" viewBox="0 0 1440 1300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="curated-thread"><stop stop-color="#99c6ed"/><stop offset=".5" stop-color="#b7afe1"/><stop offset="1" stop-color="#e7abc8"/></linearGradient></defs><path class="curated-thread-base" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-flow" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-thread-base" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/><path class="curated-flow" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/></svg><div class="curated-intro"><div class="curated-guide"><img src="/assets/character-3d-v2.png" alt="KALINA 画家 IP 为你导览作品" width="100" height="100"><p>走近一点，看看设计的细节。</p></div><div><p class="curated-count">${count} 件作品 <span>／ 策展总览</span></p></div></div>`;
+  section.innerHTML=`<svg class="curated-light" viewBox="0 0 1440 1300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="curated-thread"><stop stop-color="#99c6ed"/><stop offset=".5" stop-color="#b7afe1"/><stop offset="1" stop-color="#e7abc8"/></linearGradient></defs><path class="curated-thread-base" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-flow" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-thread-base" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/><path class="curated-flow" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/></svg><div class="curated-intro"><div class="curated-guide"><img loading="lazy" src="/assets/character-3d-v2.png" alt="KALINA 画家 IP 为你导览作品" width="100" height="100"><p>走近一点，看看设计的细节。</p></div><div><p class="curated-count">${count} 件作品 <span>／ 策展总览</span></p></div></div>`;
 
   if(id>1){
     section.querySelector('.curated-light [id]').id+=`-${id}`;
@@ -435,7 +434,8 @@ original.forEach((carousel, index) => {
   }
   const images=sources.map(({src,alt,width,height,label,thumb}) => {
     const image=document.createElement('img');
-    Object.assign(image,{src,alt,width,height,loading:'lazy',decoding:'async',draggable:false});
+    Object.assign(image,{alt,width,height,loading:'lazy',decoding:'async',draggable:false});
+    image.src=src;
     if (label) image.dataset.label=label;
     if (thumb) image.dataset.thumb=thumb;
     return image;

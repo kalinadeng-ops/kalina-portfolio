@@ -51,7 +51,7 @@
       <div class="project-topline"><a href="/work/illustration/">← 返回插画设计</a><span>ILLUSTRATION</span></div>
       <div class="heritage-brand-signature">${brandLogo}</div>
       <h1>一味一传</h1><p class="project-subtitle">非遗美食插画 · A Taste of Heritage</p>
-      <figure class="coffee-guide"><img src="/assets/character-3d-v2.png" alt="KALINA 画家 IP，为非遗美食插画项目作介绍" width="232" height="232"><figcaption>跟我一起，看看八方风味。</figcaption></figure>
+      <figure class="coffee-guide"><img loading="lazy" src="/assets/character-3d-v2.png" alt="KALINA 画家 IP，为非遗美食插画项目作介绍" width="232" height="232"><figcaption>跟我一起，看看八方风味。</figcaption></figure>
     </section></div>
     <section class="coffee-information" aria-labelledby="coffee-information-title"><div class="coffee-information-inner heritage-information-inner"><div class="coffee-information-heading"><span>ABOUT THE PROJECT / 01</span><div class="coffee-title-stack"><h2 id="coffee-information-title">项目资料</h2><small>Project Information</small></div></div>
       <div class="heritage-brand-credit" id="heritage-brand">
@@ -107,6 +107,12 @@
     .heritage-work-stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 26px;margin:18px 0 0}
     .heritage-work-stories dt{margin:0 0 3px;font-size:14px;font-weight:600;line-height:1.5;color:#365477}
     .heritage-work-stories dd{margin:0;color:#526e90;font-size:14px;line-height:1.75}
+    /* This card includes eight descriptions beyond its heading and summary.
+       Keep the full list under the introduction on portrait tablets. */
+    @media(min-width:680px) and (max-width:959px){
+      body.project-page #project-root .heritage-information-inner .heritage-narrative{display:block}
+      .heritage-work-stories{margin-top:20px;gap:20px 32px}
+    }
     @media(min-width:761px){.coffee-exhibit .heritage-information-inner{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(min-width:1101px){.heritage-work-stories{grid-template-columns:repeat(4,minmax(0,1fr))}}
     @media(max-width:600px){
@@ -149,12 +155,23 @@
   const art = processRoot.querySelector('.process-art');
   const openButton = processRoot.querySelector('.process-open');
   let workIndex = 0, stageIndex = 0, processReader;
+  const reduceMotion = matchMedia('(prefers-reduced-motion:reduce)');
+  let changing;
   const url = value => window.kalinaSiteURL(value);
   function renderProcess() {
     const work = processWorks[workIndex], image = work.images[stageIndex];
     processRoot.querySelector('.process-work-title').textContent = work.name;
     processRoot.querySelector('.process-work-count').textContent = String(workIndex + 1).padStart(2, '0') + ' / 08';
-    art.src = url(image.preview || image.src);
+    const source = url(image.preview || image.src);
+    if (art.src !== source) {
+      changing?.cancel();
+      art.onload = () => {
+        if (!reduceMotion.matches && art.animate) {
+          changing = art.animate([{opacity:.55}, {opacity:1}], {duration:190,easing:'ease-out'});
+        }
+      };
+      art.src = source;
+    }
     art.alt = work.name + ' · ' + processLabels[stageIndex];
     processRoot.querySelector('.process-position').textContent = art.alt;
     processRoot.querySelector('.process-note').textContent = work.notes[stageIndex];
@@ -198,6 +215,15 @@
     dialog.innerHTML = `<header class="reader-header"><h2 class="reader-heading" id="heritage-process-reader-title">创作拆解<small>DRAWING PROCESS</small></h2><p class="reader-project"></p><div class="reader-actions"><button type="button" class="reader-button reader-zoom" aria-pressed="false">放大细节</button><button type="button" class="reader-button reader-close" aria-label="关闭细看，返回创作拆解" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div></header><div class="reader-stage"><button type="button" class="reader-arrow reader-prev" aria-label="上一阶段">${arrow}</button><div class="reader-image-viewport" tabindex="0" role="region" aria-label="过程图像，可放大查看"><figure class="reader-artboard"><img class="reader-image" decoding="async" draggable="false"></figure></div><button type="button" class="reader-arrow reader-next" aria-label="下一阶段">${arrow}</button></div><footer class="reader-footer"><div class="reader-footer-top"><span class="reader-pagination" aria-live="polite" aria-atomic="true"><span class="reader-page-star" aria-hidden="true">✦</span><span class="reader-page-current">01</span><span aria-hidden="true">/</span><span>03</span><span class="reader-progress" aria-hidden="true"></span></span><p class="reader-help">选择比例放大 · 拖动画面查看细节</p></div><div class="reader-thumbnails" role="group" aria-label="绘画阶段导航"></div></footer>`;
     document.body.append(dialog);
     const previous = dialog.querySelector('.reader-prev'), next = dialog.querySelector('.reader-next');
+    const slot = document.createElement('div');
+    slot.className = 'reader-notice-slot';
+    slot.setAttribute('role', 'status');
+    slot.innerHTML = '<div class="gallery-end-notice" hidden><span class="gallery-end-spark" aria-hidden="true">✦</span><span>已经是最后一张啦~</span></div>';
+    next.after(slot);
+    const endNote = slot.firstElementChild;
+    let noteTimer;
+    const dismiss = () => {clearTimeout(noteTimer);endNote.hidden = true;};
+    dialog.addEventListener('close', dismiss);
     const thumbs = dialog.querySelector('.reader-thumbnails');
     const zoom = window.KalinaImageZoom.attach(dialog, {onStep: delta => show(stageIndex + delta)});
     let overflow, padding, rootOverflow;
@@ -209,6 +235,14 @@
       return button;
     });
     function show(index) {
+      if (index >= processLabels.length) {
+        if (endNote.hidden) {
+          endNote.hidden = false;
+          noteTimer = setTimeout(dismiss, 1500);
+        }
+        return;
+      }
+      dismiss();
       stageIndex = Math.max(0, Math.min(2, index));
       const work = processWorks[workIndex], image = work.images[stageIndex];
       dialog.dataset.activeIndex = String(stageIndex);
@@ -216,7 +250,8 @@
       zoom.showImage({src:url(image.preview || image.src), fullSrc:url(image.src), width:image.width, height:image.height, alt:work.name + ' · ' + processLabels[stageIndex]}, stageIndex);
       dialog.querySelector('.reader-page-current').textContent = String(stageIndex + 1).padStart(2, '0');
       dialog.querySelector('.reader-pagination').style.setProperty('--reader-progress', String((stageIndex + 1) / 3));
-      previous.disabled = stageIndex === 0;next.disabled = stageIndex === 2;
+      previous.disabled = stageIndex === 0;
+      next.setAttribute('aria-disabled', String(stageIndex === processLabels.length - 1));
       thumbButtons.forEach((button, index) => {button.setAttribute('aria-pressed', String(index === stageIndex));button.querySelector('img').src = url(work.images[index].thumb || work.images[index].src);});
     }
     previous.addEventListener('click', () => show(stageIndex - 1));

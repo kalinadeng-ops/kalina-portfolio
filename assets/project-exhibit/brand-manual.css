@@ -1,0 +1,85 @@
+body[data-book] .book-chapters {
+  width:min(1156px, calc(100% - 96px));
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:2px clamp(26px,4.1vw,60px);
+  margin:0 auto 24px;
+  position:relative;
+  z-index:2;
+  padding:0 0 7px;
+}
+.book-chapters a {
+  display:inline-flex;
+  align-items:baseline;
+  gap:10px;
+  padding:12px 0;
+  min-height:44px;
+  font-size:14px;
+  font-weight:500;
+  color:#405677;
+  line-height:1.55;
+  text-decoration:none;
+  text-underline-offset:7px;
+}
+.book-chapters a span {font-size:11px;color:#63789a;letter-spacing:.06em}
+.book-chapters a:is(:hover,:focus-visible,[aria-current]) {text-decoration:underline;text-decoration-color:#be81a3;text-decoration-thickness:1.5px}
+body[data-book] :is([data-identity],#project-information) {scroll-margin-top:80px}
+body[data-book] [data-identity] :is(.depth-hint,.album-hint) {text-wrap:balance}
+body[data-book] .packaging-overview dd {text-wrap:pretty}
+body[data-book] .coffee-design-heading--with-count .curated-count {
+  display:block;
+  white-space:nowrap;
+}
+body[data-book] .coffee-design-heading--with-count .curated-count span {display:inline}
+body[data-book] .reader-arrow svg {fill:#789bc8}
+/* The three horizontal chapters need less vertical clearance than the mixed packaging gallery. */
+body[data-book] [data-identity][data-wide] .album-stage {
+  aspect-ratio:auto;
+  height:auto;
+}
+body[data-book] [data-identity][data-wide] .album-stage::before {
+  content:"";
+  display:block;
+  padding-top:calc(65% + 48px);
+}
+@media (min-width:1024px) {
+  body[data-book][data-desktop-layout="depth"] [data-identity][data-wide] .study-depth {
+    width:min(100%,1156px);
+    container-type:inline-size;
+  }
+  body[data-book][data-desktop-layout="depth"] [data-identity][data-wide] .depth-stage {
+    --depth-stage-height:min(calc(47cqw + 74px), max(410px, 57svh));
+    --depth-main-width:min(74cqw, calc((var(--depth-stage-height) - 74px) * var(--depth-current-ratio)));
+    --depth-reveal:min(10cqw,116px);
+  }
+  body[data-book][data-desktop-layout="depth"] [data-identity][data-wide] .depth-card {
+    --depth-card-width:min(74cqw, calc((var(--depth-stage-height) - 74px) * var(--depth-ratio)));
+  }
+}
+@media(min-width:1024px) and (max-width:1400px) and (any-pointer:coarse) {
+  body[data-book][data-desktop-layout="depth"] [data-identity][data-wide] .depth-stage {
+    --depth-stage-height:min(calc(53cqw + 40px), 69svh);
+    --depth-main-width:min(84cqw, calc((var(--depth-stage-height) - 40px) * var(--depth-current-ratio)));
+    --depth-reveal:6.8cqw;
+  }
+  body[data-book][data-desktop-layout="depth"] [data-identity][data-wide] .depth-card {
+    --depth-card-width:min(84cqw, calc((var(--depth-stage-height) - 40px) * var(--depth-ratio)));
+  }
+}
+@media(max-width:760px) {
+  body[data-book] .book-chapters {width:calc(100% - 40px);margin-bottom:16px;gap:0;justify-content:space-between}
+  .book-chapters a {font-size:13px;gap:6px}
+}
+@media(max-width:490px) {
+  body[data-book] .book-chapters {display:grid;grid-template-columns:1fr 1fr;margin-top:-6px}
+  .book-chapters a {padding-left:12px;gap:9px}
+}
+
+@media(min-width:761px){body[data-book] .book-chapters{gap:2px clamp(16px,3vw,47px)}}
+@media(min-width:491px) and (max-width:760px){body[data-book] .book-chapters{display:grid;grid-template-columns:repeat(3,1fr)}}
+@media(max-width:375px){.book-chapters a{font-size:12px;gap:5px}body[data-book] .book-chapters a{padding-left:3px}}
+@font-face{font-family:"Kalina Sans";font-style:normal;font-weight:400;font-display:swap;src:url("./book-fonts/characters-400.woff2") format("woff2");unicode-range:U+4F19,U+4F59,U+5238,U+552F,U+68EE,U+6CBE,U+722A,U+8036,U+80F8,U+83F2,U+8E2A,U+8FFD,U+90A3,U+9488,U+9CA4}
+@font-face{font-family:"Kalina Sans";font-style:normal;font-weight:500;font-display:swap;src:url("./book-fonts/characters-500.woff2") format("woff2");unicode-range:U+4F19,U+4F59,U+5238,U+552F,U+68EE,U+6CBE,U+722A,U+8036,U+80F8,U+83F2,U+8E2A,U+8FFD,U+90A3,U+9488,U+9CA4}
+@font-face{font-family:"Kalina Sans";font-style:normal;font-weight:600;font-display:swap;src:url("./book-fonts/characters-600.woff2") format("woff2");unicode-range:U+4F19,U+4F59,U+5238,U+552F,U+68EE,U+6CBE,U+722A,U+8036,U+80F8,U+83F2,U+8E2A,U+8FFD,U+90A3,U+9488,U+9CA4}
+@font-face{font-family:"Kalina Sans";font-style:normal;font-weight:700;font-display:swap;src:url("./book-fonts/characters-700.woff2") format("woff2");unicode-range:U+4F19,U+4F59,U+5238,U+552F,U+68EE,U+6CBE,U+722A,U+8036,U+80F8,U+83F2,U+8E2A,U+8FFD,U+90A3,U+9488,U+9CA4}

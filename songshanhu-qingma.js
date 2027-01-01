@@ -35,7 +35,7 @@
       <section class="project-top coffee-top">
         <div class="project-topline"><a href="/work/event-materials/">← 返回活动物料设计</a><span>EVENT VISUAL DESIGN / 01</span></div>
         <p class="project-kicker">活动视觉与物料设计</p><h1>松山湖青马班</h1><p class="project-subtitle">走在前列 建新功</p>
-        <figure class="coffee-guide"><img src="/assets/character-3d-v2.png" alt="KALINA 画家 IP 为松山湖青马班项目作介绍" width="232" height="232"><figcaption>跟我一起，走进这场设计。</figcaption></figure>
+        <figure class="coffee-guide"><img loading="lazy" src="/assets/character-3d-v2.png" alt="KALINA 画家 IP 为松山湖青马班项目作介绍" width="232" height="232"><figcaption>跟我一起，走进这场设计。</figcaption></figure>
       </section>
     </div>
     <section class="coffee-information" aria-labelledby="coffee-information-title"><div class="coffee-information-inner">

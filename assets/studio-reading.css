@@ -1,0 +1,370 @@
+/* The cards have a fixed relationship to the animated canvas. Allow for
+   the full drift arc at both ends, including short laptop and phone screens. */
+.gallery-home .hero.hero-split .hero-after a {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  gap:7px;
+  font-size:13px;
+  line-height:1.45;
+  color:var(--gallery-text);
+}
+.gallery-home .hero-split .inspiration-stage .exhibition-caption {
+  color:var(--gallery-note);line-height:1.55;
+}
+.gallery-home .hero-split .inspiration-stage .category-meta {
+  color:#496380;
+  font-size:clamp(9.5px,.8vw,11px);
+  letter-spacing:.05em;
+}
+.gallery-home .hero-split .inspiration-stage .category-copy p {
+  color:#455e7e;
+  font-size:clamp(11px,.96vw,13px);
+}
+.gallery-home .hero-ip.is-ready .ip-motion-canvas {
+  mask-image:linear-gradient(to bottom,black 0%,black 93%,rgba(0,0,0,.86) 96%,transparent 100%);
+  -webkit-mask-image:linear-gradient(to bottom,black 0%,black 93%,rgba(0,0,0,.86) 96%,transparent 100%);
+}
+@media(min-width:740px) and (orientation:landscape) {
+  .gallery-home .hero-split .inspiration-stage {
+    --composition-h:max(620px,calc(100svh - var(--gallery-header-height)));
+    --headroom:clamp(38px,5.1svh,56px);
+    --card-width:clamp(180px,min(22.5vw,36svh),304px);
+    --poster-gap:clamp(26px,3.7svh,39px);
+    --picture-width:min(43vw,calc(var(--composition-h) * .615),540px,calc(var(--composition-h) - var(--headroom) - var(--card-height) - var(--poster-gap) - 86px));
+    --row-offset:clamp(84px,min(11vw,12.7svh),134px);
+    --cluster-center:max(53%,calc(var(--headroom) + var(--card-height) + var(--poster-gap) + var(--picture-width) / 2));
+  }
+}
+@media(min-width:740px) and (max-width:1099px) {
+  .gallery-home .hero-split .inspiration-stage .category-copy p {font-size:clamp(10px,1.22vw,12px)}
+}
+@media(min-width:740px) and (orientation:portrait) {
+  .gallery-home .hero-split .inspiration-stage {--headroom:40px;--drift-y:12px}
+}
+@media(max-width:1100px),(max-height:650px) {
+  .gallery-home .category-meta .meta-prefix {display:none}
+}
+@media(max-width:739px) {
+  .gallery-home .hero-split .inspiration-stage {
+    --card-width:min(44.6vw,246px);
+    --card-height:clamp(90px,min(25.3vw,11.6svh),131px);
+    --card-side:max(3vw,calc((100% - 2 * var(--card-width) - clamp(14px,4.2vw,24px)) / 2));
+    --card-inset:clamp(9px,2.7vw,14px);
+    --art-column:clamp(25px,7.6vw,38px);
+    --art-scale:.36;
+    --mobile-ip-size:min(77vw,max(218px,calc(100svh - 228px - var(--upper-row-top) - 3 * var(--card-height))),326px);
+    --upper-row-top:clamp(22px,3.1svh,34px);
+    --mobile-ip-top:calc(var(--upper-row-top) + var(--card-height) + 19px);
+    --lower-row-top:calc(var(--mobile-ip-top) + var(--mobile-ip-size) + 19px);
+    --drift-y:9px;
+    height:calc(var(--lower-row-top) + 2 * var(--card-height) + 110px);
+  }
+  .gallery-home .hero-split .inspiration-stage .category-card .category-meta {font-size:clamp(8.5px,2.35vw,10.5px);letter-spacing:.04em}
+  .gallery-home .hero-split .inspiration-stage .category-copy {
+    position:absolute;
+    left:var(--card-inset);
+    top:35%;
+    right:calc(var(--card-inset) + var(--art-column) + 4px);
+  }
+  .gallery-home .hero-split .inspiration-stage .category-copy strong {font-size:clamp(16px,4.5vw,22px)}
+  .gallery-home .hero-split .inspiration-stage .category-card .category-copy p {
+    font-size:clamp(10.25px,2.82vw,13px);letter-spacing:0;
+    margin:5px 0 0;
+    white-space:normal;
+    text-wrap:balance;
+    line-height:1.35;
+  }
+  .gallery-home .hero-split .inspiration-stage .exhibition-caption {
+    left:max(5.1vw,calc(50% - 243px));bottom:21px;
+    font-size:12px;line-height:20px;
+    translate:none;transform:none;
+  }
+  .gallery-home .hero.hero-split .hero-after {right:max(5.1vw,calc(50% - 243px));bottom:9px}
+  .gallery-home .hero.hero-split .hero-after a {font-size:12px;gap:4px}
+}
+/* Let punctuation take a half space on narrow cards. Keep full-size glyphs
+   and allow two balanced lines on the smallest phones. */
+@media(max-width:739px) and (min-height:551px) {
+  .gallery-home .hero-split .inspiration-stage .category-card .category-copy p {
+    font-feature-settings:"halt" 1;
+    letter-spacing:-.017em;
+    margin-inline-end:-3px;
+  }
+}
+@media(max-width:374px) {
+  .gallery-home .hero-split .inspiration-stage {--art-scale:.3;--arrow-size:19px}
+  .gallery-home .hero-split .inspiration-stage .exhibition-caption {font-size:11px}
+}
+@media(min-width:560px) and (max-height:550px) and (orientation:landscape) {
+  .gallery-home .hero.hero-split {
+    min-height:0;
+    height:auto;
+  }
+  .gallery-home .hero.hero-split .inspiration-stage {
+    --card-width:min(28.8vw,calc(var(--card-height) * 2.42));
+    --card-height:clamp(74px,calc((100svh - 201px) / 3),96px);
+    --card-inset:9px;
+    --art-column:24px;
+    --art-scale:.29;
+    --arrow-size:20px;
+    --drift-y:5px;
+    --drift-x:2.5px;
+    --card-side:max(2.8vw,calc(50% - var(--card-width) - min(22vw,180px)));
+    --picture-width:min(35vw,calc(100svh - 135px),324px);
+    --mobile-ip-size:var(--picture-width);
+    --cluster-center:calc(50% - 18px);
+    min-height:0;
+    height:max(346px,calc(100svh - 80px));
+  }
+  .gallery-home .hero.hero-split .inspiration-stage .hero-ip.hero-motion {
+    width:var(--picture-width);
+    height:var(--picture-width);
+    top:var(--cluster-center);
+  }
+  .gallery-home .hero.hero-split .inspiration-stage .category-card .category-copy {
+    position:static;
+    margin:0;
+    width:auto;
+  }
+  .gallery-home .hero.hero-split .inspiration-stage .category-card .category-copy strong {font-size:16px}
+  .gallery-home .hero.hero-split .inspiration-stage .category-card .category-copy p {font-size:10px;white-space:nowrap;line-height:1.25;margin-top:3px;letter-spacing:0}
+  .gallery-home .hero.hero-split .inspiration-stage .category-ip-design .category-copy p {letter-spacing:-.025em}
+  .gallery-home .hero.hero-split .inspiration-stage .category-card .category-meta {font-size:8.5px}
+  .gallery-home .hero.hero-split .inspiration-stage .category-card:is(.category-packaging,.category-branding) {top:16px}
+  .gallery-home .hero.hero-split .inspiration-stage .category-card:is(.category-event-materials,.category-illustration) {top:calc(50% - 23px - var(--card-height) / 2)}
+  .gallery-home .hero.hero-split .inspiration-stage .category-card:is(.category-posters,.category-ip-design) {top:calc(100% - var(--card-height) - 62px)}
+  .gallery-home .hero.hero-split .inspiration-stage .category-card.category-posters {left:var(--card-side);right:auto}
+  .gallery-home .hero.hero-split .inspiration-stage .category-card.category-ip-design {right:var(--card-side);left:auto}
+  .gallery-home .hero.hero-split .hero-after {bottom:2px}
+  .gallery-home .hero.hero-split .inspiration-stage .exhibition-caption {bottom:12px;font-size:11px;line-height:20px;padding-block:0}
+}
+@media(prefers-reduced-motion:reduce) {
+  .gallery-home .hero-split .inspiration-stage .category-card {animation:none!important}
+}
+
+
+@media(max-width:739px) and (min-height:551px), (max-width:559px) {
+  .gallery-home .hero.hero-split .inspiration-stage .category-card.category-posters {top:calc(var(--lower-row-top) + var(--card-height) + 31px)}
+  .gallery-home .hero.hero-split .inspiration-stage .category-card.category-ip-design {top:calc(var(--lower-row-top) + var(--card-height) + 37px)}
+}
+@media(min-width:740px) and (min-height:551px) and (max-height:720px) and (orientation:landscape) {
+  .gallery-home .hero.hero-split .inspiration-stage {
+    height:var(--composition-h);
+    --art-column:38px;
+    --card-inset:clamp(12px,1.9svh,16px);
+    --art-scale:.43;
+    --arrow-size:22px;
+    --drift-y:12px;
+  }
+  .gallery-home .hero-split .inspiration-stage .category-card .category-copy strong {font-size:clamp(18px,3.12svh,23px)}
+  .gallery-home .hero-split .inspiration-stage .category-card .category-copy p {font-size:clamp(10px,1.63svh,12px)}
+  .gallery-home .hero-split .inspiration-stage .category-meta .meta-prefix {display:none}
+}
+
+/* Titles and labels on the photo wall, presenter and contact tickets. */
+body.gallery-home .work-room .room-heading .eyebrow {font-size:11px;color:var(--gallery-note)}
+body.gallery-home .work-room .room-heading .heading-note {font-size:14px;line-height:1.7;color:var(--gallery-note)}
+body.gallery-home .work-room .replay {min-height:44px;min-width:44px}
+body.gallery-home .work-room .photo-topline {font-size:10.5px;color:#546b8b}
+body.gallery-home .work-room .photo-caption h2 {color:var(--gallery-text);font-size:13px;line-height:1.44;text-wrap:pretty}
+body.gallery-home .exhibition-rooms :is(.presenter-note,.contact-bubble) {font-size:12px;line-height:1.6;color:var(--gallery-note)}
+body.gallery-home .work-room .presenter-label {font-size:10px;color:var(--gallery-note)}
+body.gallery-home .about-exhibit .creator-intro {color:var(--gallery-note);line-height:1.93;font-size:15px}
+body.gallery-home .about-exhibit .direction-copy small {font-size:13px;color:var(--gallery-note)}
+body.gallery-home .about-exhibit .direction-number {font-size:12px;color:var(--gallery-note)}
+body.gallery-home .about-exhibit .creator-role span {font-size:11px;color:var(--gallery-note)}
+body.gallery-home .about-exhibit .creator-resume-actions a {font-size:13px;min-height:44px}
+body.gallery-home .about-exhibit .creator-scene-note {font-size:12px;color:var(--gallery-note)}
+body.gallery-home #contact :is(.contact-kicker,.ticket-top,.ticket-bottom span,.ticket-copy h3 small,.contact-footer) {font-size:11px;color:var(--gallery-note)}
+body.gallery-home #contact .contact-description {font-size:14px;line-height:1.8;color:var(--gallery-note);text-wrap:pretty}
+body.gallery-home #contact .ticket-copy p {font-size:13px;color:var(--gallery-text)}
+body.gallery-home #contact .contact-footer a {display:inline-flex;align-items:center;min-height:44px;font-size:12px;color:var(--gallery-note)}
+body.gallery-home #contact .contact-ticket {overflow:clip}
+body.gallery-home #contact .ticket-bottom {align-items:center;padding-top:4px}
+body.gallery-home #contact .ticket-bottom span:last-child {
+  display:inline-flex;place-items:center;justify-content:flex-end;gap:6px;
+  min-height:44px;padding:0; border:none;background:transparent;
+  color:var(--gallery-text);font:inherit;font-size:13px;cursor:pointer;
+}
+body.gallery-home #contact .contact-ticket:is(:hover,:focus-within) .ticket-bottom span:last-child {color:#3a5f99}
+body.gallery-home #contact .ticket-bottom svg {transition:transform .18s ease-out}
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  body.gallery-home #contact .contact-ticket:hover .ticket-bottom svg {transform:scale(1.15)}
+}
+@media(max-width:959px) {
+  body.gallery-home .work-room .photo-topline {font-size:9px}
+  body.gallery-home .work-room .photo-caption h2 {font-size:11.5px;line-height:1.4}
+  body.gallery-home .work-room .room-heading .heading-note {font-size:12.5px}
+  body.gallery-home .about-exhibit .creator-intro {font-size:14px}
+  body.gallery-home .about-exhibit .direction-copy small {font-size:12px}
+  body.gallery-home #contact .contact-description {font-size:13px}
+}
+@media(max-width:760px) {
+  body.gallery-home .work-room .room-heading > div {max-width:calc(100% - 56px)}
+  body.gallery-home .work-room .room-heading .heading-note {text-wrap:pretty;line-height:1.75}
+  body.gallery-home .exhibition-rooms :is(.presenter-note,.contact-bubble) {font-size:11px;white-space:nowrap}
+  body.gallery-home .about-exhibit .creator-role {font-size:13px}
+  body.gallery-home .about-exhibit .creator-role span {font-size:10px}
+  body.gallery-home .about-exhibit .direction-copy strong {font-size:15px}
+  body.gallery-home .about-exhibit .creator-resume-actions {gap:8px 15px}
+  body.gallery-home .about-exhibit .creator-resume-actions a {font-size:12px}
+  body.gallery-home .about-exhibit .creator-scene-note {font-size:11px}
+  body.gallery-home #contact .ticket-copy p {font-size:12px}
+  body.gallery-home #contact .contact-footer span {font-size:11px;color:inherit}
+  body.gallery-home #contact .contact-footer {gap:8px}
+}
+@media(max-width:365px) {
+  body.gallery-home .work-room .photo-caption {padding-right:18px}
+  body.gallery-home .work-room .photo-caption h2 {font-size:10.5px}
+  body.gallery-home .about-exhibit .creator-resume-actions a {font-size:11px}
+  body.gallery-home .about-exhibit .creator-resume-actions .creator-resume-link {padding-inline:10px}
+  body.gallery-home #contact .ticket-main {gap:10px}
+  body.gallery-home #contact .contact-description {font-size:12px}
+  body.gallery-home #contact .contact-footer span {font-size:10px}
+  body.gallery-home #contact .contact-footer a {font-size:11px}
+}
+@media(max-height:512px) and (orientation:landscape) {
+  body.gallery-home #scan-dialog[open] {
+    --qr-edge:min(calc(100dvh - 76px),50vw,340px);
+    display:grid;
+    grid-template-columns:var(--qr-edge) minmax(0,1fr);
+    grid-template-rows:1fr 1fr;
+    gap:8px 20px;
+    align-items:center;
+    padding:16px 24px 16px 16px;
+    width:min(calc(100vw - 64px),calc(var(--qr-edge) + 246px));
+  }
+  body.gallery-home #scan-dialog form {position:absolute;top:0;right:0}
+  body.gallery-home #scan-dialog .scan-frame {grid-row:1/-1;grid-column:1}
+  body.gallery-home #scan-title {align-self:end;text-align:left;line-height:1.45}
+  body.gallery-home #scan-note {align-self:start;text-align:left;text-wrap:balance;margin-top:0}
+}
+@media(min-width:445px) and (max-width:739px) and (min-height:551px) {
+  .gallery-home .hero.hero-split .inspiration-stage {--card-height:clamp(99px,13svh,131px)}
+  .gallery-home .hero.hero-split .inspiration-stage .category-copy {top:37%}
+  .gallery-home .hero.hero-split .inspiration-stage .category-card .category-meta {
+    position:absolute;left:var(--card-inset);top:12%;line-height:1.35;
+  }
+}
+
+/* The contents sit below the shrinking gallery header as the reader moves
+   between the five long sections. Keep short landscape windows open. */
+body.resume-page .resume-main {overflow:clip}
+.resume-page .resume-topline a, .resume-page .resume-footer a,
+.resume-page .resume-outro-links a {min-height:44px;display:inline-flex;align-items:center;font-size:13px;color:var(--gallery-text)}
+.resume-page .resume-topline {align-items:center;padding-top:clamp(4px,1.6vw,24px)}
+.resume-page .resume-topline span, .resume-page .resume-eyebrow, .resume-page .resume-profession span,
+.resume-page .resume-outro>div>span {color:var(--gallery-note);font-size:11.5px}
+.resume-page .resume-profession {font-size:16px}
+.resume-page .resume-intro {font-size:15.5px;line-height:1.9;color:#435e80;text-wrap:pretty}
+.resume-page .resume-hero-tags span, .resume-page .resume-mini-tags span,
+.resume-page .resume-host figcaption {font-size:12px;color:var(--gallery-note)}
+.resume-page .resume-host figcaption {white-space:nowrap;z-index:1}
+.resume-page .resume-index {
+  align-items:center;
+  gap:clamp(24px,3vw,44px);
+  padding-block:4px;
+  z-index:12;
+  margin-bottom:clamp(25px,2.5vw,38px);
+}
+.resume-page .resume-index a {
+  display:flex;
+  position:relative;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  color:var(--gallery-note);
+  font-size:14px;
+  font-weight:500;
+  white-space:nowrap;
+}
+.resume-page .resume-index a::after {
+  position:absolute;content:"";
+  inset:auto 9% 2px;height:2px;
+  background:linear-gradient(95deg,#90afd9,#cb96b5);
+  opacity:0;
+  transform:scaleX(.36);
+  transition:transform .18s ease-out,opacity .18s ease-out;
+}
+.resume-page .resume-index a:is([aria-current],:hover,:focus-visible) {color:#2f5076}
+.resume-page .resume-index a:is([aria-current],:focus-visible)::after {opacity:1;transform:none}
+@media(min-height:620px) {
+  .resume-page .resume-index {position:sticky;top:64px}
+  .resume-page .resume-index::before {
+    content:"";position:absolute;inset:-1px -5vw;z-index:-1;
+    background:linear-gradient(90deg,#e3f1ffe8,#efefffeb,#fceaf4eb);
+    border-bottom:1px solid #ffffffc2;
+    -webkit-backdrop-filter:blur(13px);backdrop-filter:blur(13px);
+    box-shadow:0 7px 22px #4459850a;
+    opacity:0;transition:opacity .2s ease-out;
+  }
+  .resume-page .resume-index.is-pinned::before {opacity:1}
+  .resume-page .resume-section {scroll-margin-top:139px}
+}
+.resume-page .resume-section-heading>div span {font-size:12px;color:var(--gallery-note)}
+.resume-page .resume-section-heading>div small {font-size:11.5px;line-height:1.65;color:var(--gallery-note)}
+.resume-page .resume-date, .resume-page .resume-entry-heading>span {font-size:13px;color:var(--gallery-note)}
+.resume-page .resume-date small, .resume-page .resume-date .stage-note,
+.resume-page .resume-date-inline, .resume-page .resume-card-no, .resume-page .resume-academic dt {font-size:11px;color:var(--gallery-note)}
+.resume-page .resume-entry h3, .resume-page .resume-skill h3 {font-size:18px;line-height:1.55;text-wrap:pretty}
+.resume-page .resume-entry-heading {margin-bottom:18px}
+.resume-page .resume-duties {gap:16px}
+.resume-page .resume-duties>div {font-size:15px;line-height:1.8;row-gap:4px}
+.resume-page .resume-duties dt {color:var(--gallery-text);font-weight:600}
+.resume-page .resume-duties dd, .resume-page .resume-courses p, .resume-page .resume-skill p {
+  font-size:inherit;color:#435d7d;line-height:1.86;text-wrap:pretty;
+}
+.resume-page .resume-courses, .resume-page .resume-skill {font-size:15px}
+.resume-page .resume-school>p:not(.resume-date-inline), .resume-page .resume-courses h4 {font-size:14px;color:var(--gallery-text)}
+.resume-page .resume-award h3 {font-size:14px;line-height:1.7}
+.resume-page .resume-award>span {font-size:12px}
+.resume-page .resume-other-honors, .resume-page .resume-other-honors strong {font-size:13px;color:var(--gallery-note)}
+.resume-page .resume-outro-links>a:last-child {font-size:13px;color:var(--gallery-note)}
+.resume-page .resume-footer {align-items:center;color:var(--gallery-note);font-size:11px;gap:8px}
+@media(min-width:1101px) {
+  .resume-page .resume-entry {grid-template-columns:160px minmax(0,1fr);gap:clamp(24px,2.6vw,46px);padding:32px}
+  .resume-page .resume-duties>div {grid-template-columns:9em minmax(0,1fr);column-gap:18px}
+}
+@media(max-width:1100px) {
+  .resume-page .resume-date, .resume-page .resume-entry-heading>span {font-size:12px}
+  .resume-page .resume-duties>div, .resume-page .resume-skill, .resume-page .resume-courses {font-size:14px}
+  .resume-page .resume-entry h3, .resume-page .resume-skill h3 {font-size:17px}
+  .resume-page .resume-intro {font-size:14.5px}
+  .resume-page .resume-mini-tags span, .resume-page .resume-hero-tags span, .resume-page .resume-host figcaption {font-size:11px}
+}
+@media(max-width:760px) {
+  .resume-page .resume-topline span, .resume-page .resume-eyebrow, .resume-page .resume-profession span {font-size:10.5px}
+  .resume-page .resume-profession {font-size:14px}
+  .resume-page .resume-topline a {font-size:12px}
+  .resume-page .resume-host figcaption {left:max(-100px,calc(218px - 100vw));top:28px;font-size:10px;padding:8px}
+  .resume-page .resume-index {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding-block:1px}
+  .resume-page .resume-index a {font-size:clamp(11.5px,3.28vw,14px)}
+  .resume-page .resume-index a::after {inset-inline:18%}
+  .resume-page .resume-section-heading>div span {font-size:11px}
+  .resume-page .resume-section-heading>div small {font-size:10px}
+  .resume-page .resume-date small {font-size:10px}
+  .resume-page .resume-entry-heading>span {line-height:1.7;display:block}
+  .resume-page .resume-entry-heading {margin-bottom:14px}
+  .resume-page .resume-outro-links {gap:16px}
+  .resume-page .resume-outro-links a, .resume-page .resume-outro-links>a:last-child {font-size:12px}
+  .resume-page .resume-footer a {font-size:11px}
+  .resume-page .resume-footer span {font-size:10.5px}
+}
+@media(max-width:367px) {
+  .resume-page .resume-hero-tags span, .resume-page .resume-mini-tags span {font-size:10px;padding-inline:5px}
+  .resume-page .resume-host figcaption {top:14px;font-size:11px;left:calc(253px - 100vw);width:calc(100vw - 204px);white-space:normal;text-wrap:balance;line-height:1.6}
+  .resume-page .resume-section-heading>div small {font-size:9px}
+  .resume-page .resume-award h3 {font-size:13px}
+  .resume-page .resume-footer span {font-size:9.5px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .resume-page .resume-index::before,.resume-page .resume-index a::after {transition:none}
+}
+body.gallery-home .exhibition-rooms .about-exhibit .mini-skill small {
+  font-size:clamp(6.5px,.56vw,8px);letter-spacing:0;opacity:.92;
+}
+@media(min-width:761px) and (max-width:1099px) {
+  body.gallery-home .exhibition-rooms .about-exhibit .mini-skill {padding-inline:8px}
+}

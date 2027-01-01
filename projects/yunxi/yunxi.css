@@ -1,0 +1,111 @@
+/* Three direct links fit even on a small screen. */
+.project-page #project-root .manual-section-nav.chapter-options {
+  width:var(--exhibit-measure);
+  margin:0 auto 15px;
+}
+@media(max-width:760px) {
+  .project-page #project-root .manual-section-nav.chapter-options {
+    justify-content:space-between;
+    gap:0;
+    margin-bottom:10px;
+  }
+  .project-page #project-root .manual-section-nav.chapter-options a {
+    white-space:nowrap;
+    flex-direction:row;
+    align-items:center;
+  }
+}
+@media(max-width:359px) {
+  #project-root .manual-section-nav.chapter-options small {display:none}
+}
+/* Pair related motion studies under the artwork. */
+#project-root .yunxi-motion {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  width:var(--exhibit-measure);
+  gap:clamp(20px,2.4vw,32px);
+  margin:clamp(14px,1.5vw,24px) auto clamp(22px,2.2vw,34px);
+}
+#project-root .yunxi-film {
+  position:relative;
+  min-width:0;
+  margin:0;
+  scroll-margin-top:85px;
+  color:var(--exhibit-ink);
+}
+#project-root .yunxi-frame {position:relative}
+#project-root .yunxi-start:not([hidden]) {
+  position:absolute;inset:0;margin:auto;
+  width:clamp(52px,5.2vw,70px);height:clamp(52px,5.2vw,70px);
+  padding:0;display:grid;place-items:center;border-radius:50%;
+  color:white;border:1px solid #ffffffbd;background:rgba(20,62,63,.66);
+  backdrop-filter:blur(8px);box-shadow:0 5px 22px #17393536;
+}
+#project-root .yunxi-start svg {width:45%;height:auto;display:block}
+#project-root .yunxi-start:focus-visible {outline:3px solid white;outline-offset:4px}
+#project-root .yunxi-start[hidden],#project-root .yunxi-toggle[hidden] {display:none!important}
+#project-root .yunxi-film figcaption {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-height:30px;
+  margin:0 0 12px;
+  padding:0;
+  color:inherit;
+}
+#project-root .yunxi-film h3 {
+  margin:0;
+  font:600 clamp(16px,1.28vw,20px)/1.5 var(--sans);
+  color:inherit;
+  letter-spacing:.02em;
+}
+#project-root .yunxi-film time {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--exhibit-caption);
+  font-size:12px;
+  font-variant-numeric:tabular-nums;
+  letter-spacing:.055em;
+}
+#project-root .yunxi-film time::before {
+  content:"";width:24px;height:1px;
+  background:currentColor;opacity:.4;
+}
+#project-root .yunxi-toggle:not([hidden]) {
+  display:grid;place-items:center;position:relative;margin:-7px -6px -7px auto;
+  width:42px;height:42px;padding:0;background:none;border:0;
+  color:var(--exhibit-ink);border-radius:50%;
+}
+#project-root .yunxi-toggle::before {
+  content:"";position:absolute;inset:6px;border-radius:50%;
+  background:#ffffff75;border:1px solid #ffffffb0;
+}
+#project-root .yunxi-toggle::after {
+  content:"";position:relative;box-sizing:content-box;width:4px;height:10px;
+  border-inline:2px solid currentColor;
+}
+#project-root .yunxi-toggle.is-paused::after {
+  width:0;height:0;border:6px solid transparent;
+  border-left:9px solid currentColor;border-right:0;margin-left:2px;
+}
+#project-root .yunxi-film video {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16/9;
+  object-fit:contain;
+  border-radius:clamp(10px,1.2vw,16px);
+  background:#d7e3e2;
+  box-shadow:0 12px 32px rgba(37,73,94,.11);
+}
+#project-root .yunxi-credits {width:var(--exhibit-measure); margin:12px auto 28px; color:var(--exhibit-caption);font-size:14px}
+#project-root .yunxi-credits summary {width:fit-content;padding:12px 0;font-weight:500}
+#project-root .yunxi-credits p {font-size:14px; line-height:1.95; margin:6px 0;max-width:68em}
+@media(max-width:959px) {
+  #project-root .yunxi-motion {grid-template-columns:minmax(0,1fr);gap:24px}
+}
+@media(max-width:760px) {
+  #project-root .yunxi-film figcaption {margin-bottom:9px}
+  #project-root .yunxi-motion {margin-top:12px}
+}

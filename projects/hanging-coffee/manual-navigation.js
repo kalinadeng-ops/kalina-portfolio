@@ -6,7 +6,7 @@
   const manual = state.manifest;
   const root = document.getElementById('project-root');
   const information = root.querySelector('#project-information');
-  const compact = matchMedia('(max-width:1023px)');
+  const compact = matchMedia(window.KalinaArtworkMotion.albumQuery);
   const reduced = matchMedia('(prefers-reduced-motion:reduce)');
   const storageKey = 'kalina:coffee:sections-v1:' + manual.sections.map(group => group.id + group.pageCount).join('|');
   let remembered = {};
@@ -35,7 +35,7 @@
       const topics = document.createElement('div');
       topics.className = 'manual-detail-topics';
       topics.setAttribute('role', 'group');
-      topics.setAttribute('aria-label', '选择插画细节主题');
+      topics.setAttribute('aria-label', group.title + '，选择内容');
       for (const topic of group.topics) {
         const button = document.createElement('button');
         button.type = 'button';
@@ -147,9 +147,9 @@
   const navigation = document.createElement('nav');
   navigation.className = 'manual-section-nav';
   navigation.setAttribute('aria-label', 'Emotional Hanging Coffee项目栏目');
-  const destinations = groups.filter(group => !group.isArchive && !group.isClosing).map(group => ({title: group.title, target: group.section}));
-  if (archive) destinations.push({title: '完整图录', target: archive});
-  destinations.push({title: '设计阐述', target: information});
+  const destinations = groups.filter(group => !group.isArchive && !group.isClosing).map(group => ({title: group.label || group.title, target: group.section}));
+  navigation.classList.add('chapter-options');
+  navigation.setAttribute('data-reading-index','');
   for (const destination of destinations) {
     const link = document.createElement('a');
     link.href = '#' + destination.target.id;
@@ -181,7 +181,16 @@
   }, {rootMargin: '-96px 0px -65% 0px'});
   destinations.forEach(item => observer.observe(item.target));
   updateCurrentLink(destinations[0].target);
+  const previousSections = new Map([["manual-flat",["overview",2]],["manual-can-scenes",["scenes",0]],["manual-bag-scenes",["scenes",3]],["manual-box-scenes",["scenes",7]],["manual-combination",["scenes",10]]]);
   const hashTarget = () => {
+    const old = previousSections.get(location.hash.slice(1));
+    if (old) {
+      const group = groups.find(group => group.id === old[0]);
+      group.synchronize(old[1]);
+      history.replaceState(history.state, "", "#" + group.section.id);
+      revealTarget(group.section);
+      return;
+    }
     const target = document.getElementById(location.hash.slice(1));
     if (target && (target.matches('[data-manual-section], #manual-archives') || target.closest('[data-manual-section]'))) revealTarget(target);
   };

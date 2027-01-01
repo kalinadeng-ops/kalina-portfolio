@@ -705,7 +705,7 @@ if (root && project) {
       const alt = first || slide.preview ? slide.alt : `${project.title}设计图：${slide.caption}`;
       const dimensions = hasDimensions ? `width="${slide.width}" height="${slide.height}"` : '';
       const thumb = slide.thumb ? `data-thumb-src="${window.kalinaSiteURL(slide.thumb)}"` : '';
-      return `<figure class="coffee-slide" aria-hidden="${!first}"><a href="${slide.src}" target="_blank" rel="noopener" aria-label="查看第 ${index + 1} 张设计图大图" tabindex="${first ? 0 : -1}"><img src="${slide.preview || slide.src}" alt="${escapeHTML(alt)}" ${dimensions} ${thumb} loading="${first ? 'eager' : 'lazy'}" decoding="async"></a></figure>`;
+      return `<figure class="coffee-slide" aria-hidden="${!first}"><a href="${slide.src}" target="_blank" rel="noopener" aria-label="查看第 ${index + 1} 张设计图大图" tabindex="${first ? 0 : -1}"><img ${window.kalinaArtworkAttributes(slide.preview || slide.src)}src="${slide.preview || slide.src}" alt="${escapeHTML(alt)}" ${dimensions} ${thumb} loading="lazy" decoding="async"></a></figure>`;
     }).join('');
     const seriesTitle = projectIntro && /^(「[^」]+」)(.+)$/.exec(exhibit.heading);
     const projectName = seriesTitle
@@ -743,12 +743,8 @@ if (root && project) {
         <section class="project-top coffee-top">
         <div class="project-topline"><a href="${directoryHref}">← 返回${project.category}</a><span>${exhibit.discipline || 'PACKAGING DESIGN'} / ${exhibit.number}</span></div>
         ${heroTitles}
-        <figure class="coffee-guide" data-ip-motion>
-          <img class="ip-motion-poster" src="/assets/kalina-opening-poster-v4.png" alt="KALINA 画家 IP 举起画笔，为设计项目作介绍" width="480" height="480">
-          <canvas class="ip-motion-canvas" width="480" height="480" role="img" aria-label="KALINA 画家 IP 挥动画笔、小跳并洒落星星的动画"></canvas>
-          <video class="ip-motion-source" autoplay loop muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="/assets/kalina-opening-rgb-alpha-v4.mp4" type="video/mp4"></video>
+        <figure class="coffee-guide">
           <figcaption>${exhibit.note}<span aria-hidden="true">✦</span></figcaption>
-          <span class="motion-sr-only" role="status" aria-live="polite">画家 IP 动画自动播放。</span>
         </figure>
         </section>
       </div>

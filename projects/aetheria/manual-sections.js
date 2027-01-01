@@ -5,6 +5,9 @@
   if (!template || originalFigures.length !== manual.pageCount) throw new Error('Aetheria manual source page count differs');
   const sourceURLs = originalFigures.map(figure => figure.querySelector('a')?.href);
   if (new Set(sourceURLs).size !== manual.pageCount) throw new Error('Aetheria manual contains duplicate source pages');
+  // Partition the source figures once. A deep copy of all artwork per chapter
+  // starts downloads even for material that stays inside the closed archive.
+  template.querySelector('.coffee-carousel-track').replaceChildren();
   const fragment = document.createDocumentFragment();
   for (const group of manual.sections) {
     const section = template.cloneNode(true);
@@ -28,7 +31,7 @@
     const track = carousel.querySelector('.coffee-carousel-track');
     track.replaceChildren();
     for (const [localIndex, pageNumber] of group.pageNumbers.entries()) {
-      const figure = originalFigures[pageNumber - 1].cloneNode(true);
+      const figure = originalFigures[pageNumber - 1];
       figure.dataset.manualPage = String(pageNumber);
       figure.setAttribute('aria-hidden', String(localIndex !== 0));
       figure.querySelector('a').tabIndex = localIndex === 0 ? 0 : -1;

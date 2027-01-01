@@ -21,6 +21,9 @@
         displayed = index;
       };
       const incoming = pages[index].querySelector('img');
+      // A jump can target a hidden, never-downloaded slide. Decode must not
+      // wait for lazy loading to see the slide that it is about to reveal.
+      if (smooth && displayed !== index) incoming.loading = 'eager';
       if (smooth && displayed >= 0 && !incoming.complete && incoming.decode) incoming.decode().then(reveal, reveal);
       else reveal();
     };
@@ -32,7 +35,9 @@
     const cancel = () => { outgoing.remove(); arriving.cancel(); departing.cancel(); };
     return {cancel, finished:Promise.allSettled([arriving.finished, departing.finished]).then(cancel)};
   }
-  window.KalinaArtworkMotion = {albumSlide, slidePair};
+  // Use the same breakpoint for album behavior and artwork loading across all book types.
+  const albumQuery = '(max-width:1023px), (orientation:portrait) and (any-pointer:coarse)';
+  window.KalinaArtworkMotion = {albumSlide, slidePair, albumQuery};
   window.KalinaImageZoom = {
     attach(reader, { onStep } = {}) {
       const viewport = reader.querySelector('.reader-image-viewport');
@@ -271,7 +276,21 @@
         }
       });
       new MutationObserver(reset).observe(image, { attributes: true, attributeFilter: ['src', 'width', 'height'] });
-      new MutationObserver(() => { if (reader.open) scheduleMeasure(); else reset(); }).observe(reader, { attributes: true, attributeFilter: ['open'] });
+      // A dialog has zero-width rails until it opens. Center the selected
+      // thumbnail after layout, including when the viewport rotates.
+      const rail = reader.querySelector('.reader-thumbnails');
+      function frameSelection() {
+        if (!reader.open || !rail?.clientWidth) return;
+        const selected = rail.querySelector('[aria-pressed="true"]');
+        if (!selected) return;
+        const bounds = rail.getBoundingClientRect(), item = selected.getBoundingClientRect();
+        rail.scrollLeft += item.left - bounds.left + (item.width - bounds.width) / 2;
+      }
+      if (rail) new ResizeObserver(frameSelection).observe(rail);
+      new MutationObserver(() => {
+        if (reader.open) { scheduleMeasure(); requestAnimationFrame(frameSelection); }
+        else reset();
+      }).observe(reader, { attributes: true, attributeFilter: ['open'] });
       new ResizeObserver(() => {
         if (reader.open) {
           scale = 1; panX = 0; panY = 0; points.clear(); gesture = null;
@@ -279,7 +298,71 @@
           scheduleMeasure();
         }
       }).observe(viewport);
-      image.addEventListener('load', scheduleMeasure);
+      // Keep the decoded exhibit on screen while the larger original arrives.
+      // No second request is needed for a full-size print already in cache.
+      let loadingTimer, preview;
+      const status = document.createElement('span');
+      status.className = 'reader-load-status';
+      status.setAttribute('role','status');
+      status.hidden = true;
+      viewport.append(status);
+      function clearFeedback() {
+        clearTimeout(loadingTimer);
+        status.hidden = true;
+        status.replaceChildren();
+        viewport.removeAttribute('aria-busy');
+        preview?.remove();
+        preview = null;
+      }
+      function waitForPrint(source) {
+        clearFeedback();
+        if (image.complete && image.naturalWidth) return;
+        const url = new URL(source.src, document.baseURI).href;
+        const displayedPrint = [...document.querySelectorAll('main .album-art.is-current img, main .depth-current img, main .single-poster-art img, main .poster-details img, main .site-photo-open img')]
+          .find(el => el.src === url && el.currentSrc && el.naturalWidth && el.offsetWidth);
+        if (displayedPrint && displayedPrint.currentSrc !== image.src) {
+          preview = new Image();
+          preview.className = 'reader-instant-preview';
+          preview.alt = '';
+          preview.draggable = false;
+          preview.setAttribute('aria-hidden','true');
+          preview.src = displayedPrint.currentSrc;
+          board.append(preview);
+        }
+        viewport.setAttribute('aria-busy','true');
+        loadingTimer = setTimeout(() => {
+          if (!reader.open || image.complete) return;
+          status.textContent = '高清图加载中';
+          status.hidden = false;
+        },390);
+      }
+      image.addEventListener('load',() => {
+        if (!image.naturalWidth) return;
+        clearFeedback();
+        scheduleMeasure();
+      });
+      image.addEventListener('error',() => {
+        if (!reader.open || !image.getAttribute('src')) return;
+        clearTimeout(loadingTimer);
+        viewport.removeAttribute('aria-busy');
+        const retry = document.createElement('button');
+        retry.type = 'button';
+        retry.textContent = '重新加载';
+        retry.addEventListener('pointerdown',e => e.stopPropagation());
+        retry.addEventListener('click',event => {
+          event.stopPropagation();
+          // WebKit may cache the failed request. A deliberate retry must
+          // revalidate the same file without discarding its existing version.
+          const url = new URL(image.src);
+          url.searchParams.set('retry', Date.now().toString(36));
+          status.textContent = '高清图加载中';
+          viewport.setAttribute('aria-busy','true');
+          viewport.focus({preventScroll:true});
+          image.src = url.href;
+        });
+        status.replaceChildren('高清图暂未载入',retry);
+        status.hidden = false;
+      });
       touchDevice.addEventListener?.('change', render);
       function showImage(source, index) {
         const version = ++imageRequest;
@@ -304,6 +387,7 @@
           displayed = index;
           reset();
           Object.assign(image, {width:source.width, height:source.height, alt:source.alt, src:url});
+          waitForPrint(source);
           measure();
           if (!oldImage) return;
           const distance = direction * viewport.clientWidth;
@@ -317,7 +401,7 @@
         if (!nextImage.complete && nextImage.decode) nextImage.decode().then(reveal, reveal);
         else reveal();
       }
-      reader.addEventListener('close', () => { ++imageRequest; displayed = -1; slide?.cancel(); slide = null; });
+      reader.addEventListener('close', () => { ++imageRequest; displayed = -1; slide?.cancel(); slide = null; clearFeedback(); });
       reset();
       return { reset, showImage };
     }

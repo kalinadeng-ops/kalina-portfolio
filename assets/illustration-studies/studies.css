@@ -1,6 +1,45 @@
 /* Drawing studies share the established gallery, with a quieter process exhibit. */
 body.illustration-study .illustration-process-gallery .curated-light { display: none; }
 body.illustration-study .illustration-process-gallery { padding-top: 32px; }
+/* Show a two-stage study together, with the original reader for close inspection. */
+body.illustration-study #project-root .has-study-pair {padding-block:12px 24px}
+body.illustration-study #project-root .has-study-pair .coffee-design-heading {display:none}
+#project-root .study-compare {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(12px,2vw,26px);
+  width:min(var(--exhibit-measure),900px);
+  margin-inline:auto;
+}
+body[data-project="dongguan-impressions"] #project-root .study-compare {
+  width:min(var(--exhibit-measure),610px);
+}
+#project-root .study-compare button {
+  padding:0;
+  background:none;
+  border:0;
+  cursor:zoom-in;
+  color:var(--exhibit-caption);
+  font:500 13px/1.6 var(--sans);
+  text-align:center;
+}
+#project-root .study-compare img {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:1.42;
+  object-fit:contain;
+  background:white;
+  border-radius:8px;
+  box-shadow:0 8px 20px #41597412;
+  margin-bottom:9px;
+}
+body[data-project="dongguan-impressions"] #project-root .study-compare img {aspect-ratio:.75}
+#project-root .study-compare button:focus-visible {outline:2px solid var(--exhibit-ink);outline-offset:4px}
+@media(max-width:580px) {
+  #project-root .study-compare {gap:10px}
+  #project-root .study-compare button {font-size:12px}
+}
 body.illustration-study .coffee-information-label {
   grid-template-columns: minmax(0, 1fr) minmax(60px, 30%);
   column-gap: 14px;

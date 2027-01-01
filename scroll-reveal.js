@@ -81,6 +81,9 @@
       const lastStart = groupStarts.get(group[0].group);
       let start = lastStart === undefined ? now : Math.max(now, lastStart + 80);
       group.forEach(record => {
+        // A fast flick may pass several rows while earlier ones are still
+        // animating. Don't leave the destination hidden behind a long queue.
+        start = Math.min(start, now + 320);
         play(record, Math.round(start - now));
         groupStarts.set(record.group, start);
         start += 80;

@@ -6,7 +6,7 @@
   const manual = state.manifest;
   const root = document.getElementById('project-root');
   const information = root.querySelector('#project-information');
-  const compact = matchMedia('(max-width:1023px)');
+  const compact = matchMedia(window.KalinaArtworkMotion.albumQuery);
   const reduced = matchMedia('(prefers-reduced-motion:reduce)');
   const storageKey = 'kalina:aetheria:sections-v1:' + manual.sections.map(group => group.id + group.pageCount).join('|');
   let remembered = {};

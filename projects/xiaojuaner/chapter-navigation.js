@@ -15,10 +15,13 @@
     const text = document.createElement('span');
     text.textContent = section.title;
     const range = document.createElement('small');
-    range.textContent = `${String(section.start).padStart(2,'0')}—${String(section.end).padStart(2,'0')}`;
+    const first = String(section.start).padStart(2,'0');
+    range.textContent = section.start === section.end ? first : first + '—' + String(section.end).padStart(2,'0');
     link.append(text,range);
-    navigation.append(link);
-    destinations.push({link,gallery});
+    if (!section.closing) {
+      navigation.append(link);
+      destinations.push({link,gallery});
+    }
     reader.querySelector('.reader-heading').firstChild.textContent = section.title;
     const rails = ['depth','album'].map(kind=>({element:gallery.querySelector(`.${kind}-thumbs`),buttons:[...gallery.querySelectorAll(`.${kind}-thumb`)]}));
     const readerButtons = [...reader.querySelectorAll('.reader-thumb')];

@@ -29,7 +29,7 @@
       <section class="project-top coffee-top">
         <div class="project-topline"><a href="/work/event-materials/">← 返回活动物料设计</a><span>EVENT VISUAL DESIGN / 04</span></div>
         <p class="project-kicker">厚街镇大学生暑期三下乡活动</p><h1>让非遗飞起来</h1><p class="project-subtitle">活动主视觉与现场物料设计</p>
-        <figure class="coffee-guide"><img src="/assets/character-3d-v2.png" alt="KALINA 画家 IP 导览项目" width="232" height="232"><figcaption>一起走进这场活动设计。</figcaption></figure>
+        <figure class="coffee-guide"><img loading="lazy" src="/assets/character-3d-v2.png" alt="KALINA 画家 IP 导览项目" width="232" height="232"><figcaption>一起走进这场活动设计。</figcaption></figure>
       </section>
     </div>
     <section class="coffee-design-gallery" aria-labelledby="houjie-gallery-title"><div class="coffee-design-inner">

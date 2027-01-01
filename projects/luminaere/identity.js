@@ -46,6 +46,8 @@
   const nav = document.createElement('nav');
   nav.className = 'lum-chapters';
   nav.setAttribute('aria-label', '品牌手册目录');
+  // Only the layout is reused. The new chapters supply their own images.
+  template.querySelector('.coffee-carousel-track').replaceChildren();
   const fragment = document.createDocumentFragment();
   const asset = file => window.kalinaSiteURL('/projects/luminaere/identity/' + file + '.webp');
   const pad = n => String(n).padStart(2,'0');
@@ -104,7 +106,7 @@
     const sections = [...root.querySelectorAll('[data-identity]')];
     if (!sections.every(section => section.querySelector('.curated-gallery'))) return;
     const links = [...nav.querySelectorAll('a')];
-    const compact = matchMedia('(max-width:1023px)');
+    const compact = matchMedia(window.KalinaArtworkMotion.albumQuery);
     const refresh = () => {
       for (const [i, section] of sections.entries()) {
         const [,,english, entries] = chapters[i];

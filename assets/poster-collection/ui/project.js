@@ -89,7 +89,7 @@ if (root && project) {
         <div class="coffee-design-inner">
           <div class="coffee-design-heading"><span>${english.toUpperCase()} / ${slides.length} ${slides.length === 1 ? 'IMAGE' : 'IMAGES'}</span><div class="coffee-title-stack"><h2 id="${headingId}">${title}</h2><small>${english}</small></div><p>${slides.length === 1 ? '点击图片查看大图。' : '使用左右箭头切换图片，点击图片查看大图。'}</p></div>
           <div class="coffee-carousel" aria-roledescription="轮播图" aria-label="${project.title} ${title}">
-            <div class="coffee-carousel-window"><div class="coffee-carousel-track">${slides.map((slide, index) => `<figure class="coffee-slide" aria-hidden="${index !== 0}"><a href="${slide.src}" target="_blank" rel="noopener" aria-label="查看第 ${index + 1} 张${title}大图" tabindex="${index === 0 ? 0 : -1}"><img src="${slide.src}" alt="${escapeHTML(posterGalleries || index === 0 ? slide.alt : `${project.title}设计图：${slide.caption}`)}" loading="${groupIndex === 0 && index === 0 ? 'eager' : 'lazy'}" decoding="async"></a></figure>`).join('')}</div></div>
+            <div class="coffee-carousel-window"><div class="coffee-carousel-track">${slides.map((slide, index) => `<figure class="coffee-slide" aria-hidden="${index !== 0}"><a href="${slide.src}" target="_blank" rel="noopener" aria-label="查看第 ${index + 1} 张${title}大图" tabindex="${index === 0 ? 0 : -1}"><img ${window.kalinaArtworkAttributes(slide.src)}src="${slide.src}" alt="${escapeHTML(posterGalleries || index === 0 ? slide.alt : `${project.title}设计图：${slide.caption}`)}" loading="lazy" decoding="async"></a></figure>`).join('')}</div></div>
             <button class="coffee-carousel-arrow coffee-carousel-prev" type="button" aria-label="上一张${title}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 4.1 21 12 4.5 19.9 10.2 12Z"/></svg></button>
             <button class="coffee-carousel-arrow coffee-carousel-next" type="button" aria-label="下一张${title}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 4.1 21 12 4.5 19.9 10.2 12Z"/></svg></button>
           </div>
@@ -106,12 +106,8 @@ if (root && project) {
         <p class="project-kicker">${exhibit.kicker}</p>
         <h1>${exhibit.heading}</h1>
         <p class="project-subtitle">${exhibit.subtitle}</p>
-        <figure class="coffee-guide" data-ip-motion>
-          <img class="ip-motion-poster" src="/assets/kalina-opening-poster-v4.png" alt="KALINA 画家 IP 举起画笔，为设计项目作介绍" width="480" height="480">
-          <canvas class="ip-motion-canvas" width="480" height="480" role="img" aria-label="KALINA 画家 IP 挥动画笔、小跳并洒落星星的动画"></canvas>
-          <video class="ip-motion-source" autoplay loop muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"><source src="/assets/kalina-opening-rgb-alpha-v4.mp4" type="video/mp4"></video>
+        <figure class="coffee-guide">
           <figcaption>${exhibit.note}<span aria-hidden="true">✦</span></figcaption>
-          <span class="motion-sr-only" role="status" aria-live="polite">画家 IP 动画自动播放。</span>
         </figure>
         </section>
       </div>

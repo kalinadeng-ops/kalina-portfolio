@@ -8,8 +8,8 @@ const cases = {
     projects: [
       { slug: 'hulu-xiaozao', name: '呼噜小灶', en: 'Hulu Xiaozao', type: '猫粮品牌与包装设计', cover: "/projects/hulu-xiaozao/media/project-cover.webp?v=3", alt: "呼噜小灶项目封面，左侧为猫粮包装正面渲染图，右侧为豆沙色原版标志，猫耳饭碗居中在上，「呼噜小灶」四字横排在下" },
       { slug: 'lumirose-atoll', name: 'LUMIROSE ATOLL 肤屿玫瑰', en: 'Skincare Packaging', type: '护肤系列包装设计', cover: '/assets/projects/lumirose-atoll/009.webp', alt: 'LUMIROSE ATOLL 肤屿玫瑰品牌介绍与品牌理念' },
-      { slug: 'hanging-coffee', name: 'Emotional Hanging Coffee', en: '挂耳咖啡', type: '包装设计效果图', cover: "/assets/projects/coffee-graphics-white.jpg", alt: "挂耳咖啡白底主视觉" },
-      { slug: 'craft-beer', name: '巨喜 JU XI｜绵酿奇遇', en: 'JU XI · Craft Beer Series', type: '系列包装设计', cover: '/assets/projects/juxi/001.lossless.webp', alt: '巨喜 JU XI 绵酿奇遇系列封面，小羊的果味精酿之旅' },
+      { slug: 'hanging-coffee', name: 'Emotional Hanging Coffee', en: '挂耳咖啡', type: '包装设计效果图', cover: "/previews/coffee-manual-v2/preview/01.webp", alt: "Emotional Hanging Coffee｜情绪可以被看见" },
+      { slug: 'craft-beer', name: '巨喜 JU XI｜绵酿奇遇', en: 'JU XI · Craft Beer Series', type: '系列包装设计', cover: '/assets/project-covers/craft-beer/preview.webp', alt: '巨喜 JU XI｜绵酿奇遇，五种风味与羊咪角色系列新封面' },
       { slug: 'cloud-chanson', name: '云端香颂', en: 'Celestial Chantelle', type: '系列香氛包装设计', cover: "/assets/projects/cloud-chanson/preview/010.webp", alt: "云端香颂 · 品牌提案扉页" },
       { slug: 'monet-impressions', name: '莫奈印象', en: 'Lotus Dawn Essence', type: '植萃香薰系列包装设计', cover: '/assets/projects/monet-impressions/preview/001.webp', alt: '莫奈印象蓝绿睡莲肌理香薰系列包装' },
       { slug: 'orion-kit', name: '猎户星域集', en: 'ORION KIT COFFEE', type: '太空咖啡探索礼盒包装设计', cover: '/assets/projects/orion-kit/preview/001.webp', alt: '猎户星域集黑色咖啡礼盒与手提袋，青紫星轨与错位字标' }
@@ -21,11 +21,11 @@ const cases = {
     evidence: ['品牌背景与设计目标', 'Logo 与视觉系统原稿', '品牌应用与过程资料'],
     application: '标志、色彩、字体、图形与真实应用触点',
     projects: [
-      { slug: 'probiotic-lozenges', name: 'Probiotic Lozenges', en: 'Brand Identity', type: '品牌设计', cover: "/assets/projects/probiotic-lozenges/006.webp", alt: "Probiotic Lozenges 品牌设计，源文件 06.jpg" },
-      { slug: 'miaoxing-tea', name: '喵星茶事', en: 'Tea Brand Identity', type: '茶饮品牌形象设计', cover: '/assets/projects/miaoxing-tea/001.webp', alt: '喵星茶事猫咪吉祥物与茶饮品牌封面' },
+      { slug: 'probiotic-lozenges', name: 'Probiotic Lozenges', en: 'Brand Identity', type: "苏打果味含片品牌视觉设计", cover: "/projects/probiotic-lozenges/identity/cover.webp", alt: "果味几何与双眼拼图" },
+      { slug: 'miaoxing-tea', name: '喵星茶事', en: 'Tea Brand Identity', type: "猫主题茶饮品牌形象设计", cover: "/projects/miaoxing-tea/identity/cover.webp", alt: "猫店长的街角茶铺" },
       { slug: 'luminaere', name: 'LUMINAERE 雾光星眸', en: 'Brand Identity', type: '美瞳品牌视觉识别与应用设计', cover: '/projects/luminaere/identity/cover.webp', alt: '雾光星眸品牌主视觉，深蓝字标与粉紫光晕' },
-      { slug: 'prismora', name: 'PRISMORA', en: 'Brand Identity', type: '品牌视觉与系列应用', cover: '/assets/projects/prismora-cover.webp', alt: 'PRISMORA 系列包装并列展示的效果图' },
-      { slug: 'voyager-coffee', name: 'VOYAGER COFFEE ROASTERS', en: 'Brand Identity', type: '咖啡品牌与包装设计', cover: "/assets/projects/voyager-coffee/011.webp", alt: "VOYAGER COFFEE ROASTERS 黑白字标与字体视觉语言" }
+      { slug: 'prismora', name: 'PRISMORA', en: 'Brand Identity', type: "香氛品牌设计与闻香体验", cover: "/projects/prismora/identity/cover.webp", alt: "月下睡莲与金色拱窗" },
+      { slug: 'voyager-coffee', name: 'VOYAGER COFFEE ROASTERS', en: 'Brand Identity', type: "咖啡烘焙品牌识别与门店应用", cover: "/projects/voyager-coffee/identity/cover.webp", alt: "咖啡豆微距与黑白字标" }
     ]
   },
   'event-materials': {
@@ -34,7 +34,7 @@ const cases = {
     evidence: ['活动背景与传播目标', '主视觉与各物料原稿', '现场照片与本人职责'],
     application: '海报、邀请物、指引、空间与数字传播物料',
     projects: [
-      { slug: 'dongguan-women-tech', name: '东莞市妇联女科技工作者活动', en: 'Women in Science & Technology', type: '活动视觉与物料设计', cover: '/assets/projects/dongguan-women-tech/preview/01.webp', alt: '东莞市妇联女科技工作者活动设计方案封面' },
+      { slug: 'dongguan-women-tech', name: '东莞市妇联女科技工作者活动', en: 'Women in Science & Technology', type: '活动视觉与物料设计', cover: '/assets/project-covers/dongguan-women-tech/preview.webp', alt: '东莞市妇联女科技工作者活动设计方案封面' },
       { slug: 'houjie-three-down', name: '让非遗飞起来', en: 'Houjie Summer Community Practice', type: '厚街镇大学生三下乡活动视觉与物料设计', cover: '/assets/projects/houjie-three-down/preview/01.webp', alt: '让非遗飞起来活动设计方案封面' },
       { slug: 'songshanhu-qingma', name: '松山湖青马班', en: 'Event Visual Design', type: '活动视觉与物料设计', cover: '/assets/projects/songshanhu-qingma/001.webp', alt: '松山湖青马班活动视觉设计方案' },
       { slug: 'graduation-exhibition-space', name: '毕业展主题空间设计', en: 'Exhibition Design', type: '主题展览空间设计', cover: "/assets/projects/graduation-exhibition-space/boards/preview/cover-v2.webp", alt: "毕业展主题空间设计横版主视觉项目封面" }
@@ -81,7 +81,7 @@ cases['ip-design'] = {
 };
 
 // BEGIN TONGXIN DREAM DIRECTORY
-cases.branding.projects.push({"slug":"tongxin-dream","name":"童心筑梦","en":"Brand Identity","type":"儿童文创与亲子体验品牌视觉设计","cover":"/assets/projects/tongxin-dream/preview/01.webp","alt":"童心筑梦 VI 手册 · 品牌定位 · 璀璨童心，筑梦未来。"});
+cases.branding.projects.push({"slug":"tongxin-dream","name":"童心筑梦","en":"Brand Identity","type":"儿童文创与亲子体验品牌视觉设计","cover":"/projects/tongxin-dream/identity/cover.webp","alt":"纸飞机与笑脸城堡"});
 // END TONGXIN DREAM DIRECTORY
 
 // BEGIN FUJIA BAYAREA DIRECTORY
@@ -115,8 +115,16 @@ cases.packaging.projects.push({"slug":"hengli-mooncake","name":"嫦娥“犇”�
     "name": "巨喜 JU XI｜酿景成诗",
     "en": "Bottled Poetry",
     "type": "风味精酿啤酒包装设计",
-    "cover": "/previews/juxi-poetry-v1/manual/preview/01.webp",
+    "cover": "/assets/project-covers/juxi-poetry/preview.webp",
     "alt": "巨喜 JU XI「酿景成诗」包装设计：巨喜 JU XI｜酿景成诗"
+  },
+  {
+    "slug": "yunxi",
+    "name": "晏纳 · 云隙",
+    "en": "YUNXI",
+    "type": "长白山天然矿泉水瓶型与礼盒设计",
+    "cover": "/projects/yunxi/media/cover.webp",
+    "alt": "云隙，晏纳长白山天然矿泉水的六瓣玻璃瓶与青玉色瓶底"
   }
 ].forEach(project => {
   if (!cases.packaging.projects.some(item => item.slug === project.slug)) cases.packaging.projects.push(project);

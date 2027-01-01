@@ -8,7 +8,7 @@
     guide.setAttribute('aria-label',`KALINA 画家 IP 轻轻呼吸，介绍${root.querySelector('h1').textContent}项目`);
     guide.replaceChildren();
     const portrait=document.createElement('div');portrait.className='coffee-presenter-body';
-    const img=document.createElement('img');img.src=window.kalinaSiteURL('/assets/character-3d-v2.png');img.alt='KALINA 画家 IP 举起画笔，为设计项目作介绍';img.width=232;img.height=232;portrait.append(img);guide.append(portrait);if(caption)guide.append(caption);
+    const img=document.createElement('img');img.loading='lazy';img.src=window.kalinaSiteURL(window.kalinaDisplayURL('/assets/character-3d-v2.png','figure'));img.alt='KALINA 画家 IP 举起画笔，为设计项目作介绍';img.width=232;img.height=232;portrait.append(img);guide.append(portrait);if(caption)guide.append(caption);
     new IntersectionObserver(([e])=>guide.classList.toggle('is-visible',e.isIntersecting),{threshold:.1}).observe(guide);
   }
   const svg=document.createElementNS(ns,'svg');svg.classList.add('coffee-exhibit-light');svg.setAttribute('viewBox','0 0 1440 2900');svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('aria-hidden','true');

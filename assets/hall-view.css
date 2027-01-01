@@ -1,0 +1,133 @@
+/* A steady exhibition grid, with a larger opening spread for a one-work hall. */
+body.category-exhibit .hall-shell {
+  width:min(1156px,calc(100% - 2 * clamp(24px,4.5vw,48px)));
+}
+.category-exhibit .hall-topline {padding-top:9px; font-size:12px; color:var(--gallery-note)}
+.category-exhibit .hall-topline a {display:inline-flex; align-items:center; min-height:44px}
+.category-exhibit .hall-topline > span {font-size:10.5px;letter-spacing:.045em}
+.category-exhibit:not([data-case="posters"]) .hall-intro {
+  grid-template-columns:minmax(0,1fr) clamp(190px,22vw,264px);
+  gap:40px;
+  padding:0 0 19px;
+  min-height:0;
+}
+.category-exhibit:not([data-case="posters"]) .hall-host {
+  width:clamp(157px,13.4vw,185px);
+  height:auto;
+  aspect-ratio:1/1.02;
+  justify-self:center;
+}
+.category-exhibit .hall-host figcaption {font-size:11px; color:#735f7e; left:-124px}
+.category-exhibit .hall-intro .hall-eyebrow {font-size:11px; color:var(--gallery-note); letter-spacing:.06em; margin:0 0 7px}
+.category-exhibit .hall-tagline {margin:10px 0 4px; color:var(--gallery-text)}
+.category-exhibit .hall-intro-note {font-size:13px; color:var(--gallery-note);line-height:1.65; text-wrap:pretty}
+.category-exhibit .hall-section-heading {align-items:center}
+.category-exhibit .hall-section-heading > div span {font-size:12px; color:var(--gallery-note)}
+.category-exhibit .hall-section-heading > div small {font-size:11px; color:var(--gallery-note); margin-top:3px}
+.category-exhibit .hall-stage {padding:14px 0 28px}
+.category-exhibit .hall-project-grid {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:28px clamp(16px,1.9vw,28px);
+  align-items:stretch;
+}
+@media(min-width:1060px) {
+  .category-exhibit .hall-project-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+.category-exhibit .hall-project-grid .hall-project {--hall-angle:0deg;--hall-lift:0px;transform:none;display:grid}
+.category-exhibit .hall-stage .hall-project-link {
+  display:flex;
+  flex-direction:column;
+  animation:none;
+  padding:14px;
+  color:var(--gallery-text);
+  scroll-margin-top:84px;
+}
+html:has(.hall-project-link:target) {scroll-behavior:auto}
+.category-exhibit .hall-project-link:target {outline:2px solid #8da9d0; outline-offset:4px}
+.category-exhibit .hall-card-top {font-size:10.5px; color:var(--gallery-note); padding:0 3px 10px; letter-spacing:.055em}
+.category-exhibit .hall-stage .hall-project-image {
+  width:100%;
+  height:auto;
+  aspect-ratio:1.5;
+  grid-template:minmax(0,1fr)/minmax(0,1fr);
+}
+.category-exhibit[data-case="posters"] .hall-stage .hall-project-image {aspect-ratio:1.26}
+.category-exhibit[data-case="branding"] .hall-stage .hall-project-image,
+.category-exhibit[data-case="event-materials"] .hall-stage .hall-project-image {aspect-ratio:16/9}
+.category-exhibit .hall-project-image img {object-fit:contain; width:100%;height:100%}
+.category-exhibit .hall-stage .hall-project-meta {
+  padding:15px 3px 0;
+  font-size:12px;
+  gap:12px;
+  color:var(--gallery-note);
+  line-height:1.55;
+}
+.category-exhibit .hall-project-link .hall-project-meta small {
+  color:var(--gallery-note);
+  font-size:11px;
+  text-wrap:balance;
+  letter-spacing:0;
+  line-height:1.55;
+  max-width:46%;
+}
+body.category-exhibit .hall-project-link h3 {
+  margin:7px 3px 14px;
+  font-size:clamp(17px,1.35vw,19px) !important;
+  color:var(--gallery-text);
+  letter-spacing:-.015em;
+  text-wrap:balance;
+}
+.category-exhibit .hall-project-bottom {margin-top:auto;padding:0 3px}
+.category-exhibit .hall-project-bottom>span:first-child {font-size:12px;color:var(--gallery-note)}
+.category-exhibit .hall-project-arrow {width:34px;height:34px}
+.category-exhibit .hall-next small {font-size:11px;color:var(--gallery-note);letter-spacing:.04em}
+.category-exhibit .hall-next a small {font-size:11px;color:var(--gallery-note)}
+@media (min-width:761px) {
+  .category-exhibit .hall-project-grid--1 {grid-template-columns:1fr}
+  .category-exhibit .hall-project-grid--1 .hall-project-link {
+    display:grid;
+    grid-template-columns:minmax(0,1.75fr) minmax(245px,1fr);
+    grid-template-rows:auto 1fr auto 1fr;
+    padding:clamp(16px,1.65vw,24px);
+    column-gap:clamp(22px,3vw,46px);
+  }
+  .category-exhibit .hall-project-grid--1 .hall-project-image {grid-area:1/1/-1/2;align-self:center}
+  .category-exhibit .hall-project-grid--1 .hall-card-top {grid-area:1/2; padding-top:6px}
+  .category-exhibit .hall-project-grid--1 .hall-project-meta {grid-area:2/2;align-self:end; display:grid;gap:5px; font-size:14px}
+  .category-exhibit .hall-project-grid--1 .hall-project-meta small {text-align:left;max-width:none;font-size:13px}
+  body.category-exhibit .hall-project-grid--1 .hall-project-link h3 {grid-area:3/2; font-size:clamp(21px,2vw,28px)!important; margin-top:14px}
+  .category-exhibit .hall-project-grid--1 .hall-project-bottom {grid-area:4/2;padding-bottom:4px}
+}
+@media(max-width:760px) {
+  body.category-exhibit .hall-shell {width:calc(100% - 2 * clamp(16px,5.1vw,24px))}
+  .category-exhibit .hall-topline {padding-top:4px;gap:6px}
+  .category-exhibit .hall-topline > span {font-size:9px;letter-spacing:.01em}
+  .category-exhibit:not([data-case="posters"]) .hall-intro {grid-template-columns:1fr clamp(106px,31vw,150px); gap:10px; padding:12px 0 21px}
+  .category-exhibit:not([data-case="posters"]) .hall-host {width:100%;align-self:center}
+  .category-exhibit .hall-host figcaption {display:none}
+  .category-exhibit .hall-intro .hall-eyebrow {font-size:9.5px;letter-spacing:.015em;gap:7px; line-height:1.5}
+  .category-exhibit .hall-intro .hall-tagline {font-size:14px!important; line-height:1.65; margin:6px 0}
+  .category-exhibit .hall-intro-note {font-size:12px; max-width:100%; line-height:1.6}
+  .category-exhibit .hall-gallery {padding-top:20px}
+  .category-exhibit .hall-section-heading {margin-bottom:0}
+  .category-exhibit .hall-section-heading > div small {display:none}
+  .category-exhibit .hall-stage {padding:16px 0}
+  .category-exhibit .hall-stage .hall-project-link {padding:12px; border-radius:19px}
+  .category-exhibit .hall-project-grid {gap:20px}
+  .category-exhibit .hall-project-meta {gap:8px}
+  .category-exhibit .hall-next {gap:12px}
+  .category-exhibit .hall-next > div small {display:none}
+}
+@media(max-width:660px) {
+  .category-exhibit .hall-project-grid {grid-template-columns:1fr}
+}
+@media(max-width:365px) {
+  .category-exhibit .hall-topline > span {font-size:8.5px}
+  .category-exhibit .hall-intro .hall-eyebrow {font-size:9px;gap:4px}
+  .category-exhibit .hall-intro .hall-eyebrow i {width:10px}
+  .category-exhibit .hall-next > div p {text-wrap:balance}
+}
+@media (prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine) {
+  .category-exhibit .hall-project-arrow svg {transition:transform 180ms ease-out}
+  .category-exhibit .hall-project-link:is(:hover,:focus-visible) .hall-project-arrow svg {transform:translate(1.6px,-1.6px)}
+}

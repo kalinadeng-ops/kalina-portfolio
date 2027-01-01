@@ -118,6 +118,14 @@ if (menuButton && nav) {
     nav.classList.toggle('is-open', !open);
   });
   nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  function dismissOutside(event) {
+    if (menuButton.getAttribute('aria-expanded') !== 'true') return;
+    if (!menuButton.contains(event.target) && !nav.contains(event.target)) closeMenu();
+  }
+  document.addEventListener('pointerdown',dismissOutside,{passive:true});
+  document.addEventListener('focusin',dismissOutside);
+  matchMedia('(max-width:700px)').addEventListener('change',closeMenu);
+  window.addEventListener('pagehide',closeMenu);
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && !event.defaultPrevented) {
       const wasOpen = menuButton.getAttribute('aria-expanded') === 'true';
@@ -127,6 +135,15 @@ if (menuButton && nav) {
   });
 }
 
+// On small labels the number and category are sufficient. Keep the full
+// name in the document so the wider version uses the original lettering.
+for (const meta of document.querySelectorAll('.category-card .category-meta')) {
+  if (!meta.textContent.startsWith('EXHIBIT ')) continue;
+  const lead = document.createElement('span');
+  lead.className = 'meta-prefix';
+  lead.textContent = 'EXHIBIT ';
+  meta.replaceChildren(lead,meta.textContent.slice(8));
+}
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 if (!reducedMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
@@ -152,4 +169,44 @@ if (!reducedMotion && window.matchMedia('(hover: hover) and (pointer: fine)').ma
       el.style.removeProperty('--tilt-y');
     });
   });
+}
+
+// Follow the section in view without adding history entries while scrolling.
+{
+  const index = document.querySelector('.resume-page .resume-index');
+  if (index) {
+    const chapters = Array.from(index.querySelectorAll('a[href^="#"]'), link => ({
+      link, target: document.getElementById(link.hash.slice(1))
+    })).filter(item => item.target);
+    let current, requested = false;
+    const updateIndex = () => {
+      requested = false;
+      const pinned = getComputedStyle(index).position === 'sticky' && index.getBoundingClientRect().top < 65;
+      const threshold = (pinned ? index.offsetHeight : 0) + 109;
+      let active = chapters[0];
+      for (const entry of chapters) {
+        if (entry.target.getBoundingClientRect().top <= threshold) active = entry;
+      }
+      if (window.scrollY + innerHeight >= document.documentElement.scrollHeight - 3) {
+        active = chapters[chapters.length - 1];
+      }
+      index.classList.toggle('is-pinned', pinned);
+      if (current !== active) {
+        current?.link.removeAttribute('aria-current');
+        active?.link.setAttribute('aria-current', 'location');
+        current = active;
+      }
+    };
+    const schedule = () => {
+      if (!requested) {
+        requested = true;
+        requestAnimationFrame(updateIndex);
+      }
+    };
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    window.addEventListener('pageshow', schedule);
+    document.fonts?.ready.then(schedule);
+    schedule();
+  }
 }

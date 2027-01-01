@@ -1,7 +1,7 @@
 /* Local opt-in phone exhibition: one artwork, one stable viewing area. */
 .mobile-album { display:none; }
 
-@media (max-width:1023px) {
+@media (max-width:1023px), (orientation:portrait) and (any-pointer:coarse) {
  body.gallery-curated-page[data-mobile-exhibit="album"] #coffee-gallery-title { scroll-margin-top:88px; }
  body.gallery-curated-page[data-mobile-exhibit="album"] .curated-overview,
  body.gallery-curated-page[data-mobile-exhibit="album"] .desktop-study-switcher,
@@ -370,7 +370,7 @@
 @media (min-width:641px) and (max-width:1023px) {
  body.gallery-curated-page[data-mobile-exhibit="album"] .album-thumbs { justify-content:safe center; }
 }
-@media (max-width:1023px) and (prefers-reduced-motion:reduce) {
+@media (prefers-reduced-motion:reduce) {
  body.gallery-curated-page[data-mobile-exhibit="album"] .album-art,
  body.gallery-curated-page[data-mobile-exhibit="album"] .album-art.is-current,
  body.gallery-curated-page[data-mobile-exhibit="album"] .album-thumb,

@@ -1,0 +1,106 @@
+/* Consistent wayfinding on the exhibition floor, in the halls and in each project. */
+:root {
+  --gallery-note:#526887;
+  --gallery-text:#314b6c;
+  --gallery-focus:#496c9f;
+}
+:where(a,button,summary,[tabindex]):focus-visible {
+  outline:2px solid var(--gallery-focus);
+  outline-offset:4px;
+}
+:where(a,button,[tabindex],summary) {scroll-margin-top:84px}
+:where(a,button,summary) {touch-action:manipulation}
+body .site-header.gallery-header .brand {
+  min-height:44px;
+  font-size:13px;
+  white-space:nowrap;
+  letter-spacing:.09em;
+  color:var(--gallery-text);
+}
+body .site-header.gallery-header .brand-name {white-space:nowrap; color:inherit; font-size:inherit}
+body .site-header.gallery-header .header-gallery-title {
+  display:flex;
+  align-items:center;
+  white-space:nowrap;
+  max-width:none;
+  width:max-content;
+  gap:9px;
+  color:var(--gallery-note);
+  line-height:1.5;
+  font-size:clamp(10px, .86vw, 12px);
+  letter-spacing:.08em;
+}
+.site-header.gallery-header .primary-nav > a,
+.site-header.gallery-header .work-menu-trigger {font-size:13px; font-weight:500; min-height:44px}
+.site-header.gallery-header .primary-nav > a small,
+.site-header.gallery-header .work-menu-trigger small {font-size:11px; color:var(--gallery-note)}
+.gallery-header .primary-nav .work-menu-panel {
+  overscroll-behavior:contain;
+  max-height:calc(100vh - 94px);
+  max-height:calc(100dvh - 94px - env(safe-area-inset-bottom,0px));
+}
+.gallery-header .work-menu-option .work-menu-option-label {font-size:14px}
+.gallery-header .work-menu-option .work-menu-option-label small {font-size:10.5px;letter-spacing:.025em;color:var(--gallery-note)}
+.gallery-header .work-menu-option .work-menu-index {font-size:11px;color:var(--gallery-note)}
+.gallery-header .work-menu-option .work-menu-state {font-size:11px;color:#88647f}
+.gallery-header .work-menu-panel a.work-menu-all {font-size:12px; color:var(--gallery-note); min-height:40px}
+body .site-footer.content-shell {
+  font-size:12px;
+  line-height:1.6;
+  color:var(--gallery-note);
+  align-items:center;
+}
+body .site-footer.content-shell a {
+  display:inline-flex;
+  align-items:center;
+  font-size:12px;
+  min-height:44px;
+  color:var(--gallery-text);
+}
+@media (min-width:701px) and (max-width: 960px) {
+  body .site-header.gallery-header {padding-inline:clamp(14px,2.6vw,24px); gap:10px}
+  body .site-header.gallery-header .header-gallery-title {font-size:clamp(8px,1.15vw,11px);letter-spacing:.035em;gap:6px}
+  .site-header.gallery-header .primary-nav > a, .site-header.gallery-header .work-menu-trigger {padding:7px 10px;font-size:12px}
+  .site-header.gallery-header .primary-nav > a small,.site-header.gallery-header .work-menu-trigger small{font-size:10px}
+}
+@media (max-width:700px) {
+  body .site-header.gallery-header {
+    padding-inline:clamp(14px,4.6vw,24px);
+    grid-template-columns:auto minmax(0,1fr) 44px;
+    gap:clamp(7px,2.2vw,14px);
+  }
+  body .site-header.gallery-header .brand {font-size:12px; gap:7px; letter-spacing:.045em}
+  body .site-header.gallery-header .header-gallery-title {
+    gap:6px;
+    font-size:clamp(8.5px,2.56vw,11px);
+    letter-spacing:.03em;
+  }
+  body .site-header.gallery-header .menu-toggle {
+    width:44px;
+    height:44px;
+    min-width:44px;
+    padding:0;
+  }
+  body .site-header.gallery-header .primary-nav > a,
+  body .site-header.gallery-header .work-menu-trigger {font-size:13px; min-height:44px; padding:9px}
+  body .site-header.gallery-header .primary-nav > a small,
+  body .site-header.gallery-header .work-menu-trigger small {font-size:10px}
+  .gallery-header .primary-nav .work-menu-panel {
+    max-height:calc(100vh - 170px);
+    max-height:calc(100dvh - 170px - env(safe-area-inset-bottom,0px));
+  }
+  body .site-footer.content-shell {font-size:11px; gap:10px;}
+}
+@media (max-width:360px){
+  body .site-header.gallery-header {gap:6px;padding-inline:12px}
+  body .site-header.gallery-header .header-gallery-title {letter-spacing:.01em;font-size:8.5px}
+  body .site-header.gallery-header .brand {gap:5px;font-size:11px}
+  body .site-header.gallery-header .primary-nav > a,
+  body .site-header.gallery-header .work-menu-trigger {padding-inline:5px}
+  body .site-header.gallery-header .primary-nav > a small,
+  body .site-header.gallery-header .work-menu-trigger small {font-size:9px}
+}
+@media(prefers-reduced-motion:reduce) {
+  html:focus-within,html {scroll-behavior:auto !important}
+  body .work-menu-panel,.hall-project-link,.hall-project,.gallery-header .primary-nav {animation:none !important; transition:none !important}
+}

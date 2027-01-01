@@ -4,7 +4,7 @@ const orders = {"hanging-coffee":[[[2,"/assets/projects/coffee-graphics-white.jp
 function createThumbnail(url) {
   const image = document.createElement('img');
   Object.assign(image, {alt: '', loading: 'lazy', decoding: 'async', draggable: false});
-  image.src = url;
+  image.src = window.kalinaDisplayURL(url,'thumb');
   return image;
 }
 
@@ -71,16 +71,15 @@ function createReader(sources, title, id, showSceneLabels = false) {
   return {reader, openReader};
 }
 function createDepth(section, images, reader, openReader, id) {
- const desktop=matchMedia('(min-width:1024px)');
  const pad=n=>String(n+1).padStart(2,'0');
  const items=images;
  const labels=images.map((image,index)=>image.dataset.label || `展品 ${pad(index)}`);
  let returnTo;
  const inspect=(index,trigger)=>{returnTo=trigger;openReader(index,trigger);};
  reader.addEventListener('close',()=>{
-  if(!returnTo)return;
+  if(!returnTo && compact.matches)return;
   depthSelect(Number(reader.dataset.activeIndex));
-  if(desktop.matches)cards[depthActive].focus({preventScroll:true});
+  if(!compact.matches && !section.hidden)cards[depthActive].focus({preventScroll:true});
   returnTo=null;
  });
  const depthPanel=document.createElement('section');depthPanel.className='study-depth';depthPanel.setAttribute('aria-label','景深展台');
@@ -116,6 +115,7 @@ function createDepth(section, images, reader, openReader, id) {
   const moveCardFocus=cards.some(card=>card===document.activeElement);
   clearTimeout(depthLayerTimer);
   depthActive=Math.max(0,index);
+  if (!compact.matches) section.dataset.printIndex = String(depthActive);
   if (images[depthActive].dataset.label) depthPanel.querySelector('.depth-hint').textContent = images[depthActive].dataset.label + ' · 点击照片细看';
   depthStage.style.setProperty('--depth-current-ratio',String(imageRatio(images[depthActive])));
   cards.forEach((card,i)=>{
@@ -124,7 +124,7 @@ function createDepth(section, images, reader, openReader, id) {
    card.setAttribute('aria-hidden',String(Math.abs(offset)>1));card.tabIndex=Math.abs(offset)<=1?0:-1;
    card.setAttribute('aria-label',offset===0?`细看第 ${i+1} 件景深展品`:`切换到第 ${i+1} 件景深展品`);
    if(offset===0)card.setAttribute('aria-haspopup','dialog');else card.removeAttribute('aria-haspopup');
-   if(desktop.matches && Math.abs(offset)<=1){const art=card.querySelector('img');art.loading='eager';if(!art.hasAttribute('src'))art.src=images[i].getAttribute('src');}
+   if(!compact.matches && Math.abs(offset)<=1){const art=card.querySelector('img');window.kalinaLoadArtwork(art,images[i].getAttribute('src'));}
    depthThumbs[i].setAttribute('aria-pressed',String(offset===0));
   });
   if(oldActive!==depthActive&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
@@ -135,7 +135,7 @@ function createDepth(section, images, reader, openReader, id) {
   depthCount.style.setProperty('--depth-progress',String((depthActive+1)/images.length));
   depthPrevious.disabled=depthActive===0;depthNext.setAttribute('aria-disabled',String(depthActive===images.length-1));
   if(moveCardFocus||(depthPrevious.disabled&&document.activeElement===depthPrevious))cards[depthActive].focus({preventScroll:true});
-  centerDepthThumb();
+  centerDepthThumb(oldActive !== depthActive);
  }
  function centerDepthThumb(smooth=false){
   if(!depthThumbRail.clientWidth)return;
@@ -150,7 +150,7 @@ function createDepth(section, images, reader, openReader, id) {
  });
  section.append(depthPanel);
  depthSelect(0);
- desktop.addEventListener('change',()=>{if(desktop.matches)depthSelect(depthActive);});
+ compact.addEventListener('change',()=>{if(!compact.matches)depthSelect(Number(section.dataset.printIndex ?? depthActive));});
 }
 function createPhotoSheet(gallery, images, openReader) {
   const sheet = document.createElement('div');
@@ -266,6 +266,7 @@ function createAlbum(gallery, sources, reader, openReader, id, compact, sheetBut
     notice.hidden = true;
     const focusArt = artButtons.includes(document.activeElement);
     active = Math.max(0, index);
+    if (compact.matches) gallery.dataset.printIndex = String(active);
     if (sources[active].dataset.label) album.querySelector('.album-hint').textContent = sources[active].dataset.label + ' · 左右滑动翻页';
     artButtons.forEach((button, i) => {
       const current = i === active;
@@ -274,8 +275,7 @@ function createAlbum(gallery, sources, reader, openReader, id, compact, sheetBut
       thumbButtons[i].setAttribute('aria-pressed', String(current));
       if (compact.matches && Math.abs(i - active) <= 1) {
         const art = button.querySelector('img');
-        art.loading = 'eager';
-        if (!art.hasAttribute('src')) art.src = sources[i].getAttribute('src');
+        window.kalinaLoadArtwork(art,sources[i].getAttribute('src'));
       }
     });
     showAlbumArt(active, smooth);
@@ -300,7 +300,7 @@ function createAlbum(gallery, sources, reader, openReader, id, compact, sheetBut
     }
   });
   reader.addEventListener('close', () => {
-    if (!readerOpened && !sheetButtons) return;
+    if (!readerOpened && !sheetButtons && !compact.matches) return;
     readerOpened = false;
     select(Number(reader.dataset.activeIndex), false);
     const returnTarget = compact.matches ? artButtons[active] : sheetButtons?.[active];
@@ -342,7 +342,7 @@ function createAlbum(gallery, sources, reader, openReader, id, compact, sheetBut
   }, true);
 
   select(0, false);
-  compact.addEventListener('change', () => { finishGesture(); if (compact.matches) select(active, false); });
+  compact.addEventListener('change', () => { finishGesture(); if (compact.matches) select(Number(gallery.dataset.printIndex ?? active), false); });
 }
 
 function connectPosterScenes(display, title, readerId) {
@@ -551,11 +551,12 @@ const galleries = original.map(carousel => {
   return inputs.map(([i, src, width, height]) => ({src: window.kalinaSiteURL(src), width, height, alt: i===1 && index===0 ? figures[0].alt : `${title.textContent} · ${carousel.closest('section').querySelector('h2').textContent} ${i}`}));
 });
 if (galleries.some(gallery => !gallery)) return;
+window.kalinaApplyBoards?.(galleries);
 
 document.body.classList.add('gallery-curated-page','story-first','project-exhibition');
 document.body.dataset.desktopLayout='depth';
 document.body.dataset.studyFocus='true';
-const compact=matchMedia('(max-width:1023px)');
+const compact=matchMedia(window.KalinaArtworkMotion.albumQuery);
 function applyPresentation() {
   document.body.dataset.mobileExhibit=compact.matches?'album':'';
   root.querySelectorAll('.curated-count').forEach(count => {
@@ -605,7 +606,7 @@ original.forEach((carousel, index) => {
   section.className='curated-gallery';
   section.id=id===1?'curated-gallery':`curated-gallery-${id}`;
   section.setAttribute('aria-label',heading);
-  section.innerHTML=window.kalinaSiteHTML(`<svg class="curated-light" viewBox="0 0 1440 1300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="curated-thread"><stop stop-color="#99c6ed"/><stop offset=".5" stop-color="#b7afe1"/><stop offset="1" stop-color="#e7abc8"/></linearGradient></defs><path class="curated-thread-base" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-flow" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-thread-base" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/><path class="curated-flow" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/></svg><div class="curated-intro"><div class="curated-guide"><img src="/assets/character-3d-v2.png" alt="KALINA 画家 IP 为你导览作品" width="100" height="100"><p>走近一点，看看设计的细节。</p></div><div><p class="curated-count">${count} 件作品 <span>／ 策展总览</span></p></div></div>`);
+  section.innerHTML=window.kalinaSiteHTML(`<svg class="curated-light" viewBox="0 0 1440 1300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="curated-thread"><stop stop-color="#99c6ed"/><stop offset=".5" stop-color="#b7afe1"/><stop offset="1" stop-color="#e7abc8"/></linearGradient></defs><path class="curated-thread-base" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-flow" d="M-100 280 C160 80 380 500 710 310 S1150 180 1540 440"/><path class="curated-thread-base" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/><path class="curated-flow" d="M-80 1020 C240 1230 430 680 800 900 S1210 1110 1540 790"/></svg><div class="curated-intro"><div class="curated-guide"><img loading="lazy" src="/assets/character-3d-v2.png" alt="KALINA 画家 IP 为你导览作品" width="100" height="100"><p>走近一点，看看设计的细节。</p></div><div><p class="curated-count">${count} 件作品 <span>／ 策展总览</span></p></div></div>`);
 
   if(id>1){
     section.querySelector('.curated-light [id]').id+=`-${id}`;
